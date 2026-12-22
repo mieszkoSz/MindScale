@@ -3,26 +3,28 @@ table id,entity name,category,type,relationship to DFII30,predicate,evaluation t
 2,R002: DFII30 MEASURES 30-year real Treasury par yield,Relationship,Structural,wip,MEASURES,na,,
 3,R003: DFII30 DERIVED_FROM TIPS market quotations,Relationship,Mathematical,wip,DERIVED_FROM,Quantitative analysis,Inconclusive - tbc,
 4,R004: DFII30 PUBLISHED_BY U.S. Treasury,Relationship,Institutional,wip,PUBLISHED_BY,na,,
-5,R005: U.S. Treasury ISSUES TIPS,Relationship,Contractual,wip,ISSUES,Judgement,,
-6,R006: TIPS principal DEPENDS_ON Reference CPI,Relationship,Contractual,wip,DEPENDS_ON,Judgement,,
-7,R007: TIPS coupon payments DEPENDS_ON Inflation-adjusted principal,Relationship,Contractual,wip,DEPENDS_ON,Judgement,,
+5,R005: U.S. Treasury ISSUES TIPS,Relationship,Contractual,wip,ISSUES,Judgement,Proved,
+6,R006: TIPS principal DEPENDS_ON Reference CPI,Relationship,Contractual,wip,DEPENDS_ON,Judgement,Proved,
+7,R007: TIPS coupon payments DEPENDS_ON Inflation-adjusted principal,Relationship,Contractual,wip,DEPENDS_ON,Judgement,Proved,
 8,R008: Breakeven inflation DERIVED_FROM Nominal and real Treasury yields,Relationship,Mathematical,wip,DERIVED_FROM,Economical analysis,,
 9,R009: Real bond price EXPOSED_TO Real yield,Relationship,Mathematical,wip,EXPOSED_TO,Quantitative analysis,Inconclusive - tbc,
 10,R010: Real yield-curve slope DERIVED_FROM DFII30 and DFII10,Relationship,Mathematical,wip,DERIVED_FROM,Quantitative analysis,wip,
 11,R011: Expected future real policy rates INFLUENCES DFII30,Relationship,Economic,wip,INFLUENCES,Quantitative analysis,Disproved,"The relationship exists but is not statistically significant, qualitative explanation is simple - policy rates and their expectations afect mostly 3M - 2Y part of all yield curves. Including the TIPS curve. 30Y is definitely more driven by long term inflation expectations AND potentially SWAP curve than by implied policy rates. This is consistent with typical Banking industry approach."
 12,R012: Natural interest rate INFLUENCES Expected future real rates,Relationship,Economic,wip,INFLUENCES,Quantitative analysis,Disproved,"No mean reverting level is established even in regime switching model, thus there is no ""curve level component"" (in Cox-Ingresol understanding) that could correlate with natural interest rate"
 13,R013: Real term premium INFLUENCES DFII30,Relationship,Economic,wip,INFLUENCES,Quantitative analysis,Inconclusive - tbc,"The model was weak due to data tenor (10Y) mismatch with 30Y, thus the result does not disprove the claim. Further study"
-14,R014: TIPS liquidity premium INFLUENCES DFII30,Relationship,Economic,wip,INFLUENCES,Economical analysis,,
-15,R015: Treasury debt supply INFLUENCES Real term premium,Relationship,Economic,wip,INFLUENCES,Economical analysis,,
+14,R014: TIPS liquidity premium INFLUENCES DFII30,Relationship,Economic,wip,INFLUENCES,Economical analysis,Proved,"The Keyness Liquidity Preference theory is generally accepted as applicable for all treasury securities, there is no reason to believe TIPS would be an exception."
+15,R015: Treasury debt supply INFLUENCES Real term premium,Relationship,Economic,wip,INFLUENCES,Economical analysis,Proved,"The Keyness Liquidity Preference theory is generally accepted as applicable for all treasury securities, there is no reason to believe TIPS would be an exception."
 16,R016: Quantitative easing INFLUENCES Long-term real yields,Relationship,Economic,wip,INFLUENCES,Economical analysis,,
 17,R017: Quantitative tightening INFLUENCES Long-term real yields,Relationship,Economic,wip,INFLUENCES,Economical analysis,,
 18,R018: Productivity growth INFLUENCES Equilibrium real rates,Relationship,Economic,wip,INFLUENCES,Economical analysis,,
-19,R019: Fiscal deficit INFLUENCES Treasury debt supply,Relationship,Economic,wip,INFLUENCES,Judgement,,
+19,R019: Fiscal deficit INFLUENCES Treasury debt supply,Relationship,Economic,wip,INFLUENCES,Judgement,Proved,
 20,R020: Institutional demand INFLUENCES TIPS yields,Relationship,Economic,wip,INFLUENCES,Economical analysis,,
-21,R021: Long-term real yields INFLUENCES Cost of capital,Relationship,Economic,wip,INFLUENCES,Judgement,,
-22,R022: Cost of capital INFLUENCES Capital expenditure,Relationship,Economic,wip,INFLUENCES,Judgement,,
+21,R021: Long-term real yields INFLUENCES Cost of capital,Relationship,Economic,wip,INFLUENCES,Judgement,Proved,
+22,R022: Cost of capital INFLUENCES Capital expenditure,Relationship,Economic,wip,INFLUENCES,Judgement,Proved,
 23,R023: Asset duration MODERATES Interest-rate sensitivity,Relationship,Economic,wip,MODERATES,To be improved,,
-24,R024: Economic growth expectations CONFOUNDS Real yield-equity return relationship,Relationship,Economic,wip,CONFOUNDS,Economical analysis,,
+24,R024: Economic growth expectations CONFOUNDS Real yield-equity return relationship,Relationship,Economic,wip,CONFOUNDS,Economical analysis,Proved,"What is meant by ""Real yield - equity return"" relationship is in practice ""market risk premium"". Academic literature cited at the end, while practicioners know that GDP growth outlook has impact on the market risk premium (conditional probability tables for positive, baseline and negative GDP growth scenarios are very common in asset management, banking etc.) Fisher, Adlai, et al. “Macroeconomic Attention and Announcement Risk Premia.” The Review of Financial Studies, vol. 35, no. 11, 2022, pp. 5057–93. JSTOR, https://www.jstor.org/stable/48825446. Accessed 22 Dec. 2026.
+Copy
+chicago"
 25,R025: Credit spreads MODERATES Corporate financing cost transmission,Relationship,Economic,wip,MODERATES,Economical analysis,,
 26,M001: Monetary policy expectations,Causality,Upstream causal mechanism,wip,,,,
 27,M002: Structural productivity growth,Causality,Upstream causal mechanism,wip,,,,
