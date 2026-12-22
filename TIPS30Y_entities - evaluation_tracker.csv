@@ -6,7 +6,7 @@ table id,entity name,category,type,relationship to DFII30,predicate,evaluation t
 5,R005: U.S. Treasury ISSUES TIPS,Relationship,Contractual,wip,ISSUES,Judgement,Proved,
 6,R006: TIPS principal DEPENDS_ON Reference CPI,Relationship,Contractual,wip,DEPENDS_ON,Judgement,Proved,
 7,R007: TIPS coupon payments DEPENDS_ON Inflation-adjusted principal,Relationship,Contractual,wip,DEPENDS_ON,Judgement,Proved,
-8,R008: Breakeven inflation DERIVED_FROM Nominal and real Treasury yields,Relationship,Mathematical,wip,DERIVED_FROM,Economical analysis,,
+8,R008: Breakeven inflation DERIVED_FROM Nominal and real Treasury yields,Relationship,Mathematical,wip,DERIVED_FROM,Judgement,Proved,
 9,R009: Real bond price EXPOSED_TO Real yield,Relationship,Mathematical,wip,EXPOSED_TO,Quantitative analysis,Inconclusive - tbc,
 10,R010: Real yield-curve slope DERIVED_FROM DFII30 and DFII10,Relationship,Mathematical,wip,DERIVED_FROM,Quantitative analysis,wip,
 11,R011: Expected future real policy rates INFLUENCES DFII30,Relationship,Economic,wip,INFLUENCES,Quantitative analysis,Disproved,"The relationship exists but is not statistically significant, qualitative explanation is simple - policy rates and their expectations afect mostly 3M - 2Y part of all yield curves. Including the TIPS curve. 30Y is definitely more driven by long term inflation expectations AND potentially SWAP curve than by implied policy rates. This is consistent with typical Banking industry approach."
@@ -26,21 +26,21 @@ table id,entity name,category,type,relationship to DFII30,predicate,evaluation t
 Copy
 chicago"
 25,R025: Credit spreads MODERATES Corporate financing cost transmission,Relationship,Economic,wip,MODERATES,Economical analysis,,
-26,M001: Monetary policy expectations,Causality,Upstream causal mechanism,wip,,,,
+26,M001: Monetary policy expectations,Causality,Upstream causal mechanism,wip,,Economical analysis,Disproved,"AI is wrong here.Bloomberg Market Concepts emphesize -> policy rates drive short term end of the curve. This is consistent with literature, monetary policy expectations generally affect yield curve up to 2 year tenor (according to practicioners) the 30Y tenor can't be effected by the stated transmission mechanism. "
 27,M002: Structural productivity growth,Causality,Upstream causal mechanism,wip,,,,
 28,M003: Government borrowing and debt supply,Causality,Upstream causal mechanism,wip,,,,
 29,M004: Quantitative easing,Causality,Upstream causal mechanism,wip,,,,
 30,M005: Quantitative tightening,Causality,Upstream causal mechanism,wip,,,,
-31,M006: Liquidity deterioration,Causality,Upstream causal mechanism,wip,,,,
+31,M006: Liquidity deterioration,Causality,Upstream causal mechanism,wip,,Economical analysis,Proved,"The Keyness Liquidity Preference theory is generally accepted as applicable for all treasury securities, there is no reason to believe TIPS would be an exception."
 32,M007: Institutional demand,Causality,Upstream causal mechanism,wip,,,,
-33,M008: Fixed-income valuation,Causality,Downstream causal mechanism,wip,,,,
+33,M008: Fixed-income valuation,Causality,Downstream causal mechanism,wip,,Judgement,Proved,
 34,M009: Equity valuation compression,Causality,Downstream causal mechanism,wip,,,,
-35,M010: Corporate capital expenditure,Causality,Downstream causal mechanism,wip,,,,
-36,M011: Housing market transmission,Causality,Downstream causal mechanism,wip,,,,
+35,M010: Corporate capital expenditure,Causality,Downstream causal mechanism,wip,,Judgement,Proved,"Correct, with caveat - capital expenditure is sticky (in economics understanding) due to managment's internal goals. But overall in extreme case corporate may even decide to return more cash to investors (dividends, share repurchase) with high hurdle rate."
+36,M011: Housing market transmission,Causality,Downstream causal mechanism,wip,,Judgement,Disproved,Nominal yields translate to mortgage rates with less assumptions
 37,M012: Corporate refinancing risk,Causality,Downstream causal mechanism,wip,,,,
-38,M013: Foreign exchange transmission,Causality,Downstream causal mechanism,wip,,,,
-39,M014: Precious metals transmission,Causality,Downstream causal mechanism,wip,,,,
-40,M015: Pension liability valuation,Causality,Downstream causal mechanism,wip,,,,
+38,M013: Foreign exchange transmission,Causality,Downstream causal mechanism,wip,,Economic Analysis,Inconclusive,Universally accepted economic theories for FX NIRD are: The law of one price (CPI linked) AND the Intrest Rate Parity (Swap curves - which are nominal yields). The TIPS yield relates to both but only for the USD and not for the foreign currency of the pair. Thus it is hard to determine how TIPS yields alone could drive FX NIRD
+39,M014: Precious metals transmission,Causality,Downstream causal mechanism,wip,,Economic Analysis,Proved,"""SAXO strats"" gold price vs real rate of intrest on USD and EUR, Academic literature - to be found"
+40,M015: Pension liability valuation,Causality,Downstream causal mechanism,wip,,Economic Analysis,,
 41,C001: DFII30 is increasing,Conditionality,Market state,wip,,,,
 42,C002: DFII30 is decreasing,Conditionality,Market state,wip,,,,
 43,C003: Real yield is positive,Conditionality,Market state,wip,,,,
@@ -59,10 +59,10 @@ chicago"
 56,C016: Corporate pricing power is strong,Conditionality,Moderating condition,wip,,,,
 57,C017: Long-term growth expectations are improving,Conditionality,Structural condition,wip,,,,
 58,C018: Market expectations have not priced the shock,Conditionality,Expectations condition,wip,,,,
-59,RULE001: Equity valuation,Conditionality,Conditional inference rule,wip,,,,
-60,RULE002: Corporate refinancing,Conditionality,Conditional inference rule,wip,,,,
-61,RULE003: Real yield increase due to productivity,Conditionality,Conditional inference rule,wip,,,,
-62,RULE004: Liquidity-driven yield increase,Conditionality,Conditional inference rule,wip,,,,
+59,RULE001: Equity valuation,Conditionality,Conditional inference rule,wip,,Judgement,Proved,"Caveat - ""asset duration"" is not correct to use as a term in Equity context. I understand this was meant to relate to PV of future net operating cash flows but still this is unnecessary, feedback to feed to AI - skip it"
+60,RULE002: Corporate refinancing,Conditionality,Conditional inference rule,wip,,Judgement,Proved,
+61,RULE003: Real yield increase due to productivity,Conditionality,Conditional inference rule,wip,,Judgement,Proved,
+62,RULE004: Liquidity-driven yield increase,Conditionality,Conditional inference rule,wip,,Judgement,Proved,
 63,RULE005: Fiscal pressure,Conditionality,Conditional inference rule,wip,,,,
 64,REG001: Monetary accommodation,Probability,Economic regime,wip,,,,
 65,REG002: Monetary tightening,Probability,Economic regime,wip,,,,
