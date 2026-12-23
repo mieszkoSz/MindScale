@@ -1,0 +1,11 @@
+{
+  "entity_id": "SC004",
+  "category": "Probability",
+  "title": "Treasury supply expansion",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "8.2",
+    "title": "Conditional scenarios"
+  },
+  "source_text": "SC004 \nTreasury supply expansion \nIncrease, conditional \non demand \nLong-end valuation \ncompression"
+}

@@ -1,0 +1,11 @@
+{
+  "entity_id": "C005",
+  "category": "Conditionality",
+  "title": "Expected real policy rates are",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "2",
+    "title": "𝐶(∆𝑦)"
+  },
+  "source_text": "C005 \nExpected real policy rates are \nincreasing \nINCREASING \nMonetary condition"
+}

@@ -1,0 +1,11 @@
+{
+  "entity_id": "TEMP-7-2",
+  "category": "Temporality",
+  "title": "Temporal storage requirements",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "7.2",
+    "title": "Temporal storage requirements"
+  },
+  "source_text": "7.2 Temporal storage requirements \nField \nInterpretation \nobservation_start Date of underlying market observation \n\nobservation_end \nEnd of observation period \nmarket_quote_tim\ne \nApproximate time underlying market quotations were collected \npublication_time \nTime the observation became publicly available \ningestion_time \nTime the database acquired the observation \nvintage_date \nHistorical dataset version \nvalid_from \nStart of a relationship's applicable period \nvalid_to \nEnd of a relationship's applicable period \nrevision_time \nTime an observation or record was revised \ndecision_time \nTimestamp of the investment decision \nThe Treasury typically collects quotations around 3:30 PM Eastern Time and aims to publish \nrates by 6:00 PM Eastern Time. Actual availability can vary. \nU.S. Department of the Treasury"
+}

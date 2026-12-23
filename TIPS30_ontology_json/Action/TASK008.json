@@ -1,0 +1,11 @@
+{
+  "entity_id": "TASK008",
+  "category": "Action",
+  "title": "Does real yield repricing precede sector",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "13.1",
+    "title": "Research priorities"
+  },
+  "source_text": "TASK008 Does real yield repricing precede sector \nrotation? \nRegime-conditioned lead-\nlag analysis \nHigh"
+}

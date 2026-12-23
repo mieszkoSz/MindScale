@@ -1,0 +1,11 @@
+{
+  "entity_id": "E010",
+  "category": "Existence",
+  "title": "Natural interest rate",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "1.4",
+    "title": "Foundational ontological entities"
+  },
+  "source_text": "E010 \nNatural interest rate \nEconomic \nconcept \nReal short-term rate consistent with \neconomic equilibrium"
+}

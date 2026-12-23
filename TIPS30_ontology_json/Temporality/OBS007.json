@@ -1,0 +1,11 @@
+{
+  "entity_id": "OBS007",
+  "category": "Temporality",
+  "title": "September",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "2.2",
+    "title": "Historical movements"
+  },
+  "source_text": "OBS007 \nSeptember \n2022 \n1.29% \nMonetary tightening"
+}

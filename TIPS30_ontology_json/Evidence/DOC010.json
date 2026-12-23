@@ -1,0 +1,14 @@
+{
+  "entity_id": "DOC010",
+  "category": "Evidence",
+  "title": "Treasury Market",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "11.1",
+    "title": "Primary and academic source repository"
+  },
+  "source_text": "DOC010 \nTreasury Market \nFunctioning During \nCOVID-19 \nFederal Reserve \nBoard \nLiquidity and \nintermediation",
+  "additional_source_text": [
+    "DOC010 Treasury market liquidity deteriorated \nsignificantly in March 2020 \nHistorical empirical \nevidence"
+  ]
+}

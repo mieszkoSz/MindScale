@@ -1,0 +1,11 @@
+{
+  "entity_id": "SERIES-DFII30",
+  "category": "Existence",
+  "title": "Series definition",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "1.1",
+    "title": "Series definition"
+  },
+  "source_text": "1.1 Series definition \nThe 30-Year Real Treasury Par Yield measures the annualized, inflation-adjusted yield on a \nhypothetical U.S. Treasury Inflation-Protected Security (TIPS) with a constant remaining \nmaturity of 30 years, priced at par. \nIt represents a market-based benchmark for the long-term cost of capital in real purchasing-\npower terms. \nUnlike nominal Treasury yields, which incorporate inflation compensation, real Treasury yields \nare derived from securities whose principal and interest payments adjust with consumer price \ninflation. \nThe series is particularly relevant to: \n●​ Long-term economic growth expectations. \n●​ Monetary policy expectations. \n●​ Real discount rates. \n●​ Long-duration asset valuations. \n●​ Government borrowing costs. \n●​ Capital allocation decisions. \n●​ Infrastructure investment. \n●​ Long-term retirement obligations. \n●​ Global financial conditions."
+}

@@ -1,0 +1,11 @@
+{
+  "entity_id": "E016",
+  "category": "Existence",
+  "title": "Economic productivity Economic",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "1.4",
+    "title": "Foundational ontological entities"
+  },
+  "source_text": "E016 \nEconomic productivity Economic \nvariable \nOutput generated per unit of productive \ninput"
+}

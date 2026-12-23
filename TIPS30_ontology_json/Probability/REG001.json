@@ -1,0 +1,11 @@
+{
+  "entity_id": "REG001",
+  "category": "Probability",
+  "title": "Monetary",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "8.1",
+    "title": "Economic regime classification"
+  },
+  "source_text": "REG001 Monetary \naccommodation \nLow or declining \nSupportive liquidity and lower \npolicy expectations"
+}

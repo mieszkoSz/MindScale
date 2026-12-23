@@ -1,0 +1,11 @@
+{
+  "entity_id": "M008",
+  "category": "Causality",
+  "title": "Fixed-income valuation",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "4.2",
+    "title": "Downstream causal mechanisms"
+  },
+  "source_text": "M008 — Fixed-income valuation \nCause: Increased real yields. \nEffect: Lower market value of existing fixed-real-coupon bonds. \n\nThe approximate bond-price sensitivity is: \n \n \n∆𝑃\n𝑃≈−𝐷𝑚𝑜𝑑∆𝑦+ 1\n2 𝐶(∆𝑦)\n2\nWhere: \n●​\n = modified duration. \n𝐷𝑚𝑜𝑑\n●​\n = convexity. \n𝐶\n●​\n = change in yield expressed as a decimal. \n∆𝑦\nIllustrative scenario: A bond with modified duration of 18 experiences a 50-basis-point \nincrease in its yield. \nFirst-order estimated price impact: \n\\[ -18(0.005)=-9\\% \\] \nThis excludes coupon income, inflation accrual and convexity effects. \nEpistemological status: MATHEMATICAL_IDENTITY for the underlying pricing relationship; \nduration is a local approximation."
+}

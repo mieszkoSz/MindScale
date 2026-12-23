@@ -1,0 +1,14 @@
+{
+  "entity_id": "DOC005",
+  "category": "Evidence",
+  "title": "Treasury Inflation-Protected",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "11.1",
+    "title": "Primary and academic source repository"
+  },
+  "source_text": "DOC005 \nTreasury Inflation-Protected \nSecurities \nTreasuryDirect \nContractual mechanics",
+  "additional_source_text": [
+    "DOC005 TIPS principal and coupon payments adjust \nwith CPI \nVerified contractual \nmechanism"
+  ]
+}

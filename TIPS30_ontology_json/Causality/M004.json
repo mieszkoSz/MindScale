@@ -1,0 +1,11 @@
+{
+  "entity_id": "M004",
+  "category": "Causality",
+  "title": "Quantitative easing",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "4.1",
+    "title": "Upstream causal mechanisms"
+  },
+  "source_text": "M004 — Quantitative easing \nCause: Central bank purchases of government securities. \nEffect: Potentially lower long-term real yields. \nTransmission: \nAsset purchases → Reduced duration held by private investors → Portfolio rebalancing → \nLower required term premium → Lower real yields. \nModerators: Purchase composition, policy credibility, market expectations and issuance. \nEpistemological status: THEORETICAL_MECHANISM."
+}

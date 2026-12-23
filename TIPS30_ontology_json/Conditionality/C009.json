@@ -1,0 +1,11 @@
+{
+  "entity_id": "C009",
+  "category": "Conditionality",
+  "title": "Corporate debt requires",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "2",
+    "title": "𝐶(∆𝑦)"
+  },
+  "source_text": "C009 \nCorporate debt requires \nrefinancing \nEXISTS \nNecessary financing \ncondition"
+}

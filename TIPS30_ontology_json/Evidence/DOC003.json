@@ -1,0 +1,11 @@
+{
+  "entity_id": "DOC003",
+  "category": "Evidence",
+  "title": "Treasury Par Real Yield",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "11.1",
+    "title": "Primary and academic source repository"
+  },
+  "source_text": "DOC003 \nTreasury Par Real Yield \nCurve Rates \nU.S. Treasury \nOfficial yield observations"
+}

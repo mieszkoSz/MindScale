@@ -1,0 +1,11 @@
+{
+  "entity_id": "R020",
+  "category": "Relationship",
+  "title": "Institutional demand",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "3.2",
+    "title": "Economic relationships"
+  },
+  "source_text": "R020 \nInstitutional demand \nINFLUENCES TIPS yields \nNegative, ceteris \nparibus"
+}

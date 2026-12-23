@@ -1,0 +1,11 @@
+{
+  "entity_id": "DOC002",
+  "category": "Evidence",
+  "title": "FII30 — Monthly Real",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "11.1",
+    "title": "Primary and academic source repository"
+  },
+  "source_text": "DOC002 \nFII30 — Monthly Real \nTreasury Yield \nFRED / Federal \nReserve Board \nHistorical regime analysis"
+}

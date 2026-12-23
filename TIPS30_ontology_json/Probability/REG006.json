@@ -1,0 +1,11 @@
+{
+  "entity_id": "REG006",
+  "category": "Probability",
+  "title": "Productivity",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "8.1",
+    "title": "Economic regime classification"
+  },
+  "source_text": "REG006 Productivity \nexpansion \nPotentially increasing Stronger investment and growth \nexpectations"
+}

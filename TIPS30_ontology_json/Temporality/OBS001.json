@@ -1,0 +1,11 @@
+{
+  "entity_id": "OBS001",
+  "category": "Temporality",
+  "title": "February 2010 2.16%",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "2.2",
+    "title": "Historical movements"
+  },
+  "source_text": "OBS001 \nFebruary 2010 2.16% \nPost-financial-crisis recovery"
+}

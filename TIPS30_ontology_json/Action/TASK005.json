@@ -1,0 +1,11 @@
+{
+  "entity_id": "TASK005",
+  "category": "Action",
+  "title": "Can the real yield-curve slope predict",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "13.1",
+    "title": "Research priorities"
+  },
+  "source_text": "TASK005 Can the real yield-curve slope predict \nfuture economic growth? \nOut-of-sample predictive \nregression \nHigh"
+}

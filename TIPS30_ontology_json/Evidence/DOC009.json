@@ -1,0 +1,14 @@
+{
+  "entity_id": "DOC009",
+  "category": "Evidence",
+  "title": "The Treasury Tantrum of",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "11.1",
+    "title": "Primary and academic source repository"
+  },
+  "source_text": "DOC009 \nThe Treasury Tantrum of \n2023 \nFederal Reserve \nBoard \nLong-term rate \ndecomposition",
+  "additional_source_text": [
+    "DOC009 \nTerm-premium changes contributed to the \n2023 long-term nominal Treasury yield \nincrease \nModel-based historical \nevidence"
+  ]
+}

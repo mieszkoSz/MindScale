@@ -1,0 +1,11 @@
+{
+  "entity_id": "R024",
+  "category": "Relationship",
+  "title": "Economic growth",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "3.2",
+    "title": "Economic relationships"
+  },
+  "source_text": "R024 \nEconomic growth \nexpectations \nCONFOUNDS Real yield–equity return \nrelationship \nVariable"
+}

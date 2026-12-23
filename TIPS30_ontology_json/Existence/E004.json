@@ -1,0 +1,11 @@
+{
+  "entity_id": "E004",
+  "category": "Existence",
+  "title": "DFII30",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "1.4",
+    "title": "Foundational ontological entities"
+  },
+  "source_text": "E004 \nDFII30 \nTime series \nDaily 30-year real Treasury par yield"
+}

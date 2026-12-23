@@ -1,0 +1,11 @@
+{
+  "entity_id": "PATH001",
+  "category": "Causality",
+  "title": "Equity valuation transmission",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "5.1",
+    "title": "Conditional inference rules"
+  },
+  "source_text": "PATH001 — Equity valuation transmission \nHigher real yields → Higher real discount rates → Lower discounted cash-flow valuations → \nLower valuation multiples → Potential equity price decline. \n\nRelated mechanisms: M008, M009. Required conditions: C001, C008, C012. Transmission \nhorizon: Immediate to weeks."
+}

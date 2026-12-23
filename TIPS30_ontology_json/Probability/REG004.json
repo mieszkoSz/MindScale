@@ -1,0 +1,11 @@
+{
+  "entity_id": "REG004",
+  "category": "Probability",
+  "title": "Recession",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "8.1",
+    "title": "Economic regime classification"
+  },
+  "source_text": "REG004 Recession \nGenerally declining \nLower expected future rates"
+}

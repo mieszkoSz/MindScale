@@ -1,0 +1,11 @@
+{
+  "entity_id": "SC005",
+  "category": "Probability",
+  "title": "Sustained productivity",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "8.2",
+    "title": "Conditional scenarios"
+  },
+  "source_text": "SC005 \nSustained productivity \nacceleration \nPotential increase \nMixed equity valuation \neffects"
+}

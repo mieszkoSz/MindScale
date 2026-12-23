@@ -1,0 +1,11 @@
+{
+  "entity_id": "TEMP-7-1",
+  "category": "Temporality",
+  "title": "Methodological history",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "7.1",
+    "title": "Methodological history"
+  },
+  "source_text": "7.1 Methodological history \nDate \nEvent \nOntological significance \nFebruary 22, \n2010 \nIntroduction of 30-year real constant \nmaturity yield \nStart of official DFII30 \nobservations \nDecember 6, \n2021 \nTransition to monotone convex curve \nmethodology \nStatistical methodology break \nFebruary 18, \n2025 \nUpdated Treasury methodology \ndocumentation \nDocumentation and provenance \nupdate \nThe pre-December 2021 observations remain official, but historical models should account for \nthe change in curve-construction methodology. \nU.S. Department of the Treasury"
+}

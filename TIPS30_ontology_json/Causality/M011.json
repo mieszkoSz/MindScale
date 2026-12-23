@@ -1,0 +1,11 @@
+{
+  "entity_id": "M011",
+  "category": "Causality",
+  "title": "Housing market transmission",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "2",
+    "title": "𝐶(∆𝑦)"
+  },
+  "source_text": "M011 — Housing market transmission \nHigher real yields → Potentially higher nominal mortgage rates → Lower housing affordability → \nReduced housing demand → Lower residential construction activity. \nThis transmission depends on inflation compensation, mortgage spreads, household incomes \nand housing supply. DFII30 is not itself a mortgage borrowing rate."
+}

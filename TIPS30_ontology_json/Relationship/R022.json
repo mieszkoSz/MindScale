@@ -1,0 +1,11 @@
+{
+  "entity_id": "R022",
+  "category": "Relationship",
+  "title": "Cost of capital",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "3.2",
+    "title": "Economic relationships"
+  },
+  "source_text": "R022 \nCost of capital \nINFLUENCES Capital expenditure \nNegative"
+}

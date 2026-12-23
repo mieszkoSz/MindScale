@@ -1,0 +1,14 @@
+{
+  "entity_id": "DOC006",
+  "category": "Evidence",
+  "title": "The TIPS Yield Curve and",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "11.1",
+    "title": "Primary and academic source repository"
+  },
+  "source_text": "DOC006 \nThe TIPS Yield Curve and \nInflation Compensation \nFederal Reserve \nBoard \nInflation compensation \nand liquidity premiums",
+  "additional_source_text": [
+    "DOC006 Inflation compensation is affected by risk \nand liquidity premiums \nSupporting empirical \nevidence"
+  ]
+}

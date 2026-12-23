@@ -1,0 +1,11 @@
+{
+  "entity_id": "PATH005",
+  "category": "Causality",
+  "title": "Productivity-driven offset",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "5.1",
+    "title": "Conditional inference rules"
+  },
+  "source_text": "PATH005 — Productivity-driven offset \nHigher productivity expectations → Higher expected economic growth → Higher demand for \nproductive investment → Potentially higher equilibrium real rates → Higher long-term Treasury \nreal yields. \nSimultaneously: \nHigher productivity expectations → Higher corporate efficiency → Higher expected corporate \ncash flows → Higher equity intrinsic value. \nPath characteristic: Opposing valuation and fundamental effects."
+}

@@ -1,0 +1,11 @@
+{
+  "entity_id": "PATH003",
+  "category": "Causality",
+  "title": "Housing and consumption transmission",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "5.1",
+    "title": "Conditional inference rules"
+  },
+  "source_text": "PATH003 — Housing and consumption transmission \nHigher real yields → Higher mortgage borrowing costs, conditional on nominal rates and \nspreads → Lower housing affordability → Lower housing transactions → Lower demand for \nfurniture, appliances and construction materials → Potentially weaker consumer discretionary \nrevenue. \nRelated mechanism: M011. Transmission horizon: Months to quarters."
+}

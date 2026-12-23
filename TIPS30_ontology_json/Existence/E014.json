@@ -1,0 +1,11 @@
+{
+  "entity_id": "E014",
+  "category": "Existence",
+  "title": "Treasury debt supply Financial",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "1.4",
+    "title": "Foundational ontological entities"
+  },
+  "source_text": "E014 \nTreasury debt supply Financial \nvariable \nQuantity and maturity composition of \ngovernment debt supplied"
+}

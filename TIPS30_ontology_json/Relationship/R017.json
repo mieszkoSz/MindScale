@@ -1,0 +1,11 @@
+{
+  "entity_id": "R017",
+  "category": "Relationship",
+  "title": "Quantitative tightening INFLUENCES Long-term real yields",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "3.2",
+    "title": "Economic relationships"
+  },
+  "source_text": "R017 \nQuantitative tightening INFLUENCES Long-term real yields \nConditionally \npositive"
+}

@@ -1,0 +1,11 @@
+{
+  "entity_id": "PATH004",
+  "category": "Causality",
+  "title": "Credit deterioration",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "5.1",
+    "title": "Conditional inference rules"
+  },
+  "source_text": "PATH004 — Credit deterioration \nHigher real yields → Higher refinancing costs → Higher interest expense → Lower interest \ncoverage ratios → Increased perceived default risk → Wider credit spreads → Further increases \nin financing costs. \nRelated mechanism: M012. Path characteristic: Reinforcing feedback loop. \nThe feedback loop should be time-indexed: refinancing pressure at time t may contribute to \nwider spreads at time t+1, which subsequently increases financing costs at time t+2."
+}

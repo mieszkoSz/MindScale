@@ -1,0 +1,11 @@
+{
+  "entity_id": "E006",
+  "category": "Existence",
+  "title": "U.S. Treasury",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "1.4",
+    "title": "Foundational ontological entities"
+  },
+  "source_text": "E006 \nU.S. Treasury \nGovernment \ninstitution \nIssuer of U.S. federal government debt"
+}

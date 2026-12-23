@@ -1,0 +1,11 @@
+{
+  "entity_id": "E015",
+  "category": "Existence",
+  "title": "Liquidity premium",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "1.4",
+    "title": "Foundational ontological entities"
+  },
+  "source_text": "E015 \nLiquidity premium \nRisk premium \nCompensation associated with trading \nand liquidity constraints"
+}

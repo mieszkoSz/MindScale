@@ -1,0 +1,11 @@
+{
+  "entity_id": "SC003",
+  "category": "Probability",
+  "title": "Recession",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "8.2",
+    "title": "Conditional scenarios"
+  },
+  "source_text": "SC003 \nRecession \nDecrease, absent \nliquidity disruption \nBond appreciation but \nweaker earnings"
+}

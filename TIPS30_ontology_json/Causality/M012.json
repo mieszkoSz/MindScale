@@ -1,0 +1,11 @@
+{
+  "entity_id": "M012",
+  "category": "Causality",
+  "title": "Corporate refinancing risk",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "2",
+    "title": "𝐶(∆𝑦)"
+  },
+  "source_text": "M012 — Corporate refinancing risk \nHigher long-term Treasury benchmarks → Potentially higher corporate borrowing rates → \nHigher refinancing costs → Increased interest expense → Lower net income and free cash flow. \nNecessary condition: The company must issue new debt, refinance existing debt or otherwise \nface funding costs that reprice. \nExisting fixed-rate debt does not automatically incur higher interest expense when DFII30 \nincreases."
+}

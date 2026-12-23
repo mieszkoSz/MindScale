@@ -1,0 +1,11 @@
+{
+  "entity_id": "E009",
+  "category": "Existence",
+  "title": "Real term premium",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "1.4",
+    "title": "Foundational ontological entities"
+  },
+  "source_text": "E009 \nReal term premium \nRisk premium \nAdditional compensation associated with \nlong-term real interest-rate exposure"
+}

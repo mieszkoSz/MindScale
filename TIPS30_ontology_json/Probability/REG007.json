@@ -1,0 +1,11 @@
+{
+  "entity_id": "REG007",
+  "category": "Probability",
+  "title": "Fiscal and duration",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "8.1",
+    "title": "Economic regime classification"
+  },
+  "source_text": "REG007 Fiscal and duration \nrepricing \nPotentially increasing Higher debt supply or term \npremiums \n8.2 Conditional scenarios \nScenario \nID \nOriginating shock \nExpected DFII30 \nmovement \nPotential financial \neffects"
+}

@@ -1,0 +1,11 @@
+{
+  "entity_id": "E013",
+  "category": "Existence",
+  "title": "Breakeven inflation",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "1.4",
+    "title": "Foundational ontological entities"
+  },
+  "source_text": "E013 \nBreakeven inflation \nFinancial \nmeasurement \nInflation compensation implied by \nnominal and real yields"
+}

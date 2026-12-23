@@ -1,0 +1,11 @@
+{
+  "entity_id": "M006",
+  "category": "Causality",
+  "title": "Liquidity deterioration",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "4.1",
+    "title": "Upstream causal mechanisms"
+  },
+  "source_text": "M006 — Liquidity deterioration \nCause: Reduced TIPS market liquidity. \nEffect: Higher observed real yields relative to otherwise comparable securities. \nTransmission: \nForced selling → Reduced market depth → Lower executable security prices → Higher \nobserved yields. \nApplicable regimes: \n●​ Financial crises. \n●​ Leveraged investor deleveraging. \n●​ Dealer balance-sheet constraints. \n●​ Treasury market dysfunction. \nIndicative horizon: Intraday to weeks. \nEpistemological status: THEORETICAL_MECHANISM with supporting historical evidence."
+}

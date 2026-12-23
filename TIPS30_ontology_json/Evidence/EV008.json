@@ -1,0 +1,11 @@
+{
+  "entity_id": "EV008",
+  "category": "Evidence",
+  "title": "EV008",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "2023",
+    "title": "long-term nominal Treasury yield"
+  },
+  "source_text": "EV008"
+}

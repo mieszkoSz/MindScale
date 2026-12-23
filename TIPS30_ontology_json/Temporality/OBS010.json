@@ -1,0 +1,11 @@
+{
+  "entity_id": "OBS010",
+  "category": "Temporality",
+  "title": "December",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "2.2",
+    "title": "Historical movements"
+  },
+  "source_text": "OBS010 \nDecember \n2024 \n2.31% \nPositive real interest-rate environment"
+}

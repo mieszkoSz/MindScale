@@ -1,0 +1,11 @@
+{
+  "entity_id": "R003",
+  "category": "Relationship",
+  "title": "DFII30",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "3.1",
+    "title": "Structural and mathematical relationships"
+  },
+  "source_text": "R003 \nDFII30 \nDERIVED_FROM TIPS market quotations \nMathematical"
+}

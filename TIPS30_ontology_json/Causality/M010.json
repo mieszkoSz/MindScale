@@ -1,0 +1,11 @@
+{
+  "entity_id": "M010",
+  "category": "Causality",
+  "title": "Corporate capital expenditure",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "2",
+    "title": "𝐶(∆𝑦)"
+  },
+  "source_text": "M010 — Corporate capital expenditure \nCause: Increased long-term real financing and required rates of return. \nEffect: Lower investment attractiveness for marginal capital projects. \nTransmission: \n\nHigher cost of capital → Higher investment hurdle rate → Lower project NPV → Fewer \neconomically viable projects → Potentially lower capital expenditure. \nMost exposed businesses: \n●​ Utilities. \n●​ Renewable energy developers. \n●​ Telecommunications. \n●​ Real estate developers. \n●​ Data center operators. \n●​ Infrastructure companies. \nModerators: Contracted revenue, financing structures, government subsidies, project \nprofitability and pricing power. \nIndicative horizon: Quarters to years. \nEpistemological status: THEORETICAL_MECHANISM."
+}

@@ -1,0 +1,11 @@
+{
+  "entity_id": "RULE004",
+  "category": "Conditionality",
+  "title": "Liquidity-driven yield increase",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "5.1",
+    "title": "Conditional inference rules"
+  },
+  "source_text": "RULE004 — Liquidity-driven yield increase \nIF DFII30 increases AND market liquidity deteriorates AND forced asset liquidation increases \nTHEN the movement should not automatically be interpreted as improved economic growth \nexpectations."
+}

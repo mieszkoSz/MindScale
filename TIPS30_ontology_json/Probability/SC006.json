@@ -1,0 +1,11 @@
+{
+  "entity_id": "SC006",
+  "category": "Probability",
+  "title": "Financial market liquidity",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "8.2",
+    "title": "Conditional scenarios"
+  },
+  "source_text": "SC006 \nFinancial market liquidity \ncrisis \nAmbiguous or \ntemporary increase \nForced selling and \nelevated volatility"
+}

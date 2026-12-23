@@ -1,0 +1,11 @@
+{
+  "entity_id": "M013",
+  "category": "Causality",
+  "title": "Foreign exchange transmission",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "2",
+    "title": "𝐶(∆𝑦)"
+  },
+  "source_text": "M013 — Foreign exchange transmission \nHigher U.S. real yields relative to foreign real yields → Greater relative attractiveness of U.S. \nassets → Potential capital inflows → Potential dollar appreciation. \nModerators: Hedging costs, exchange-rate expectations, relative economic growth and \nsovereign risk."
+}

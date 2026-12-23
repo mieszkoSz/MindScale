@@ -1,0 +1,11 @@
+{
+  "entity_id": "REG005",
+  "category": "Probability",
+  "title": "Liquidity crisis",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "8.1",
+    "title": "Economic regime classification"
+  },
+  "source_text": "REG005 Liquidity crisis \nVolatile or temporarily \nincreasing \nForced selling and funding \nconstraints"
+}

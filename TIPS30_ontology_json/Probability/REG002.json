@@ -1,0 +1,11 @@
+{
+  "entity_id": "REG002",
+  "category": "Probability",
+  "title": "Monetary tightening",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "8.1",
+    "title": "Economic regime classification"
+  },
+  "source_text": "REG002 Monetary tightening \nGenerally increasing \nRising expected real policy rates"
+}

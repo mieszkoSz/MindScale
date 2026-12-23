@@ -1,0 +1,11 @@
+{
+  "entity_id": "M015",
+  "category": "Causality",
+  "title": "Pension liability valuation",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "2",
+    "title": "𝐶(∆𝑦)"
+  },
+  "source_text": "M015 — Pension liability valuation \nHigher real discount rates → Lower present value of inflation-linked liabilities → Potential \nimprovement in pension funded status. \nCondition: The decline in liability value must exceed losses on pension assets, and the \napplicable liability discount-rate methodology must respond to the yield movement. \nFor broader monetary transmission mechanisms, see the Federal Reserve's analysis of \ninvestment, asset valuation, exchange rates and financing conditions. \nFederal Reserve Board \n5. Conditionality — Under what \ncircumstances do relationships hold? \nCondition \nID \nCondition \nOperator \nClassification"
+}

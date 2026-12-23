@@ -1,0 +1,11 @@
+{
+  "entity_id": "C012",
+  "category": "Conditionality",
+  "title": "Long-duration asset exposure is",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "2",
+    "title": "𝐶(∆𝑦)"
+  },
+  "source_text": "C012 \nLong-duration asset exposure is \nmaterial \nEXISTS \nPortfolio condition"
+}

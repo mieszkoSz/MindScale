@@ -1,0 +1,14 @@
+{
+  "entity_id": "DOC011",
+  "category": "Evidence",
+  "title": "Monetary Policy",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "11.1",
+    "title": "Primary and academic source repository"
+  },
+  "source_text": "DOC011 \nMonetary Policy \nTransmission \nFederal Reserve \nBoard \nAsset valuations and \nfinancing conditions",
+  "additional_source_text": [
+    "DOC011 \nHigher financing costs and discount rates \naffect investment and asset valuations \nTheoretical and \ninstitutional evidence"
+  ]
+}

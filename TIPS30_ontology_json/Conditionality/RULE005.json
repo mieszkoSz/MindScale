@@ -1,0 +1,11 @@
+{
+  "entity_id": "RULE005",
+  "category": "Conditionality",
+  "title": "Fiscal pressure",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "5.1",
+    "title": "Conditional inference rules"
+  },
+  "source_text": "RULE005 — Fiscal pressure \nIF Treasury net duration supply increases AND institutional demand remains unchanged AND \ndealer absorption capacity is constrained THEN long-term real term premiums may increase. \n6. Transmission paths — How do effects \npropagate?"
+}

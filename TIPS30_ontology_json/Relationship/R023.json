@@ -1,0 +1,11 @@
+{
+  "entity_id": "R023",
+  "category": "Relationship",
+  "title": "Asset duration",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "3.2",
+    "title": "Economic relationships"
+  },
+  "source_text": "R023 \nAsset duration \nMODERATES Interest-rate sensitivity \nPositive"
+}

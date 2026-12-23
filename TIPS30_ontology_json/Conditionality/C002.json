@@ -1,0 +1,11 @@
+{
+  "entity_id": "C002",
+  "category": "Conditionality",
+  "title": "DFII30 is decreasing",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "2",
+    "title": "𝐶(∆𝑦)"
+  },
+  "source_text": "C002 \nDFII30 is decreasing \nDECREASING \nMarket state"
+}

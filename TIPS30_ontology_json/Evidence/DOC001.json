@@ -1,0 +1,14 @@
+{
+  "entity_id": "DOC001",
+  "category": "Evidence",
+  "title": "DFII30 — Daily Real",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "11.1",
+    "title": "Primary and academic source repository"
+  },
+  "source_text": "DOC001 \nDFII30 — Daily Real \nTreasury Yield \nFRED / Federal \nReserve Board \nSeries definition and daily \ndata",
+  "additional_source_text": [
+    "DOC001 DFII30 measures the daily 30-year inflation-\nindexed Treasury constant maturity yield \nVerified definition"
+  ]
+}

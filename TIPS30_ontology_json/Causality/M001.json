@@ -1,0 +1,11 @@
+{
+  "entity_id": "M001",
+  "category": "Causality",
+  "title": "Monetary policy expectations",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "4.1",
+    "title": "Upstream causal mechanisms"
+  },
+  "source_text": "M001 — Monetary policy expectations \nCause: Higher expected future Federal Reserve policy rates relative to expected inflation. \nEffect: Higher long-term real Treasury yields. \nTransmission: \nMonetary policy surprise → Higher expected short-term real interest rates → Higher required \nreturn on long-term TIPS → Higher DFII30. \nApplicable conditions: \n\n●​ The policy change is not fully priced into markets. \n●​ Investors expect the policy effect to persist. \n●​ Term premiums and long-term inflation expectations do not move sufficiently in the \nopposite direction. \nPotential confounders: Economic growth surprises, Treasury supply and inflation \nexpectations. \nIndicative transmission horizon: Minutes to days. \nEpistemological status: THEORETICAL_MECHANISM."
+}

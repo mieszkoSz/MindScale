@@ -1,0 +1,11 @@
+{
+  "entity_id": "TEMP-7-3",
+  "category": "Temporality",
+  "title": "Point-in-time integrity requirements",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "7.3",
+    "title": "Point-in-time integrity requirements"
+  },
+  "source_text": "7.3 Point-in-time integrity requirements \n●​ Preserve original observations and subsequent corrections. \n●​ Do not forward-fill missing observations as if they were actual market quotations. \n●​ Do not use an end-of-day yield in an earlier intraday investment decision. \n●​ Preserve data-provider and publication-time differences. \n●​ Separate historical knowledge from retrospective event explanations. \n●​ Do not backfill the official DFII30 series using unrelated real yield estimates. \n●​ Store model-estimated historical extensions as separate series. \n\n8. Probability and forecasting — What \ncould happen next?"
+}

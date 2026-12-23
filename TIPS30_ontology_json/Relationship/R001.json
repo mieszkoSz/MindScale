@@ -1,0 +1,11 @@
+{
+  "entity_id": "R001",
+  "category": "Relationship",
+  "title": "Long-term real interest",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "3.1",
+    "title": "Structural and mathematical relationships"
+  },
+  "source_text": "R001 \nLong-term real interest \nrate \nIS_A \nReal interest rate \nHierarchical"
+}

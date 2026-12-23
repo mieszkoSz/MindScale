@@ -1,0 +1,11 @@
+{
+  "entity_id": "M014",
+  "category": "Causality",
+  "title": "Precious metals transmission",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "2",
+    "title": "𝐶(∆𝑦)"
+  },
+  "source_text": "M014 — Precious metals transmission \nHigher real yields → Higher opportunity cost of holding non-interest-bearing gold → Potential \ndownward pressure on gold prices. \nInvalidation conditions: Geopolitical risk, central bank gold purchases, dollar depreciation or \ndemand for protection against monetary instability dominate the opportunity-cost effect."
+}

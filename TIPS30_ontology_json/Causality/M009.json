@@ -1,0 +1,11 @@
+{
+  "entity_id": "M009",
+  "category": "Causality",
+  "title": "Equity valuation compression",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "2",
+    "title": "𝐶(∆𝑦)"
+  },
+  "source_text": "M009 — Equity valuation compression \nCause: Higher real discount rates. \nEffect: Lower present value of future real corporate cash flows, holding everything else \nconstant. \n \n \n𝑃𝑉=\n𝑡=1\n𝑇\n∑\n𝐹𝐶𝐹𝑡\n𝑅\n(1+𝑘𝑅)\n𝑡\nWhere \n is the risk-adjusted real discount rate. \n𝑘𝑅\nCompanies whose expected cash flows occur further into the future generally exhibit greater \ndiscount-rate sensitivity. \nIllustration: cash-flow duration and valuation \nPresent value of a single $100 real cash flow at two discount rates \nYear 5 \n\n-4.7% valuation impact \n$86.26 \n$82.19 \nYear 10 \n-9.2% valuation impact \n$74.41 \n$67.56 \nYear 20 \n-17.6% valuation impact \n$55.37 \n$45.64 \nYear 30 \n-25.2% valuation impact \n$41.20 \n$30.83 \n3% discount rate \n4% discount rate \nInvalidation condition for observed equity price declines: Higher expected earnings, \nstronger long-term growth or declining equity risk premiums offset the discount-rate increase. \nEpistemological status: MATHEMATICAL_IDENTITY for present-value mechanics; \nTHEORETICAL_MECHANISM for actual market transmission."
+}

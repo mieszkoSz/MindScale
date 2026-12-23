@@ -1,0 +1,11 @@
+{
+  "entity_id": "R010",
+  "category": "Relationship",
+  "title": "Real yield-curve slope DERIVED_FROM DFII30 and DFII10",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "3.1",
+    "title": "Structural and mathematical relationships"
+  },
+  "source_text": "R010 \nReal yield-curve slope DERIVED_FROM DFII30 and DFII10 \nMathematical \n\nTIPS principal and coupon payments are contractually linked to inflation, with a principal floor at \nmaturity based on original face value. \nTreasuryDirect+1 \n3.2 Economic relationships \nID \nSubject \nPredicate \nObject \nExpected \ndirection"
+}

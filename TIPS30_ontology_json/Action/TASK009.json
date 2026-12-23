@@ -1,0 +1,11 @@
+{
+  "entity_id": "TASK009",
+  "category": "Action",
+  "title": "Are real yield shocks more informative",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "13.1",
+    "title": "Research priorities"
+  },
+  "source_text": "TASK009 \nAre real yield shocks more informative \nthan nominal yield shocks for equity \nvaluation? \nComparative multivariate \nregressions \nHigh"
+}

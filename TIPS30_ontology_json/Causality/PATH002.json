@@ -1,0 +1,11 @@
+{
+  "entity_id": "PATH002",
+  "category": "Causality",
+  "title": "Corporate investment transmission",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "5.1",
+    "title": "Conditional inference rules"
+  },
+  "source_text": "PATH002 — Corporate investment transmission \nHigher real yields → Higher cost of capital → Higher project hurdle rates → Lower capital \nexpenditure → Lower demand for capital goods → Potentially weaker industrial revenue. \nRelated mechanisms: M010, M012. Transmission horizon: Quarters to years."
+}

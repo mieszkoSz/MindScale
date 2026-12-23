@@ -1,0 +1,11 @@
+{
+  "entity_id": "TASK002",
+  "category": "Action",
+  "title": "How sensitive is DFII30 to Treasury",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "13.1",
+    "title": "Research priorities"
+  },
+  "source_text": "TASK002 How sensitive is DFII30 to Treasury \nduration issuance? \nAuction event studies and \nlocal projections \nHigh"
+}

@@ -1,0 +1,14 @@
+{
+  "entity_id": "DOC004",
+  "category": "Evidence",
+  "title": "Treasury Yield Curve",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "11.1",
+    "title": "Primary and academic source repository"
+  },
+  "source_text": "DOC004 \nTreasury Yield Curve \nMethodology \nU.S. Treasury \nStatistical methodology",
+  "additional_source_text": [
+    "DOC004 Treasury uses a fitted curve derived from \nindicative Treasury market quotations \nVerified methodology"
+  ]
+}

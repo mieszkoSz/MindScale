@@ -1,0 +1,11 @@
+{
+  "entity_id": "M003",
+  "category": "Causality",
+  "title": "Government borrowing and debt supply",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "4.1",
+    "title": "Upstream causal mechanisms"
+  },
+  "source_text": "M003 — Government borrowing and debt supply \nCause: Increased supply of long-duration government securities. \nEffect: Potentially higher real term premiums. \n\nTransmission: \nFiscal borrowing requirements → Increased duration supplied to investors → Greater balance-\nsheet and duration absorption requirements → Higher required yields. \nApplicable conditions: \n●​ Net duration supply increases. \n●​ Institutional demand does not increase proportionately. \n●​ The Federal Reserve does not absorb the additional supply. \nPotential opposing effects: Safe-haven demand, foreign reserve accumulation and pension \ndemand. \nIndicative horizon: Days to quarters. \nEpistemological status: THEORETICAL_MECHANISM; empirical attribution requires further \ntesting."
+}

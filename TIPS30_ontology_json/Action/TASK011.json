@@ -1,0 +1,11 @@
+{
+  "entity_id": "TASK011",
+  "category": "Action",
+  "title": "Did the 2021 curve methodology change",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "13.1",
+    "title": "Research priorities"
+  },
+  "source_text": "TASK011 Did the 2021 curve methodology change \nmaterially affect derived features? \nStructural-break testing \nMedium"
+}

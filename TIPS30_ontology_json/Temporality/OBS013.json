@@ -1,0 +1,11 @@
+{
+  "entity_id": "OBS013",
+  "category": "Temporality",
+  "title": "November",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "2.2",
+    "title": "Historical movements"
+  },
+  "source_text": "OBS013 \nNovember \n2026 \n3.17% \nFurther long-duration repricing \nSource: FRED — FII30 historical observations. \nSt. Louis Fed+4 \n2.3 Historical economic events"
+}

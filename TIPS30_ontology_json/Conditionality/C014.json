@@ -1,0 +1,11 @@
+{
+  "entity_id": "C014",
+  "category": "Conditionality",
+  "title": "Expected economic growth is",
+  "source_document": "30Y real Treasury par yield.pdf",
+  "source_section": {
+    "id": "2",
+    "title": "𝐶(∆𝑦)"
+  },
+  "source_text": "C014 \nExpected economic growth is \nweakening \nDECREASING \nMacroeconomic \ncondition"
+}
