@@ -4,6 +4,7 @@ library(ggplot2)
 library(dplyr)
 library(rstudioapi)
 
+setwd(dirname(rstudioapi::getActiveDocumentContext()$path))
 simpRet <- function(df,cols){
   n <- dim(df)[1]
   return((df[2:n,cols]/df[1:n-1,cols])-1)
