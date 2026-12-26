@@ -1,11 +1,37 @@
 {
-  "entity_id": "PATH004",
-  "category": "Causality",
-  "title": "Credit deterioration",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "5.1",
-    "title": "Conditional inference rules"
-  },
-  "source_text": "PATH004 — Credit deterioration \nHigher real yields → Higher refinancing costs → Higher interest expense → Lower interest \ncoverage ratios → Increased perceived default risk → Wider credit spreads → Further increases \nin financing costs. \nRelated mechanism: M012. Path characteristic: Reinforcing feedback loop. \nThe feedback loop should be time-indexed: refinancing pressure at time t may contribute to \nwider spreads at time t+1, which subsequently increases financing costs at time t+2."
+  "mechanism_id": "PATH004",
+  "cause_entity_id": "E002",
+  "effect_entity_id": "",
+  "mechanism_description": "Higher real yields → Higher refinancing costs → Higher interest expense → Lower interest\ncoverage ratios → Increased perceived default risk → Wider credit spreads → Further increases\nin financing costs.\n",
+  "direction": "mixed_or_propagating",
+  "mediators": [
+    "Higher refinancing costs",
+    "Higher interest expense",
+    "Lower interest coverage ratios",
+    "Increased perceived default risk",
+    "Wider credit spreads"
+  ],
+  "moderators": [],
+  "necessary_conditions": [],
+  "sufficient_conditions": [],
+  "applicability_conditions": [],
+  "invalidation_conditions": [],
+  "potential_confounders": [],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "source-described"
 }

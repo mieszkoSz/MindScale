@@ -1,11 +1,25 @@
 {
-  "entity_id": "TASK008",
-  "category": "Action",
-  "title": "Does real yield repricing precede sector",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "13.1",
-    "title": "Research priorities"
-  },
-  "source_text": "TASK008 Does real yield repricing precede sector \nrotation? \nRegime-conditioned lead-\nlag analysis \nHigh"
+  "decision_id": "TASK008",
+  "series_id": "DFII30",
+  "investment_hypothesis": "Does real yield repricing precede sector rotation?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [
+    "M009"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Determines whether real-yield repricing contains timely information about subsequent sector relative performance and whether the relationship is regime dependent.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Use regime-conditioned lead-lag analysis, cross-correlations and predictive regressions; test alternative lags and control for common macroeconomic and market factors.",
+  "investment_horizon": "High",
+  "key_risks": [
+    "Data requirement: Daily or monthly DFII30 changes and levels; sector returns and relative performance; factor returns; market returns; inflation compensation; credit spreads; monetary and growth regime labels"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
 }

@@ -1,11 +1,38 @@
 {
-  "entity_id": "M010",
-  "category": "Causality",
-  "title": "Corporate capital expenditure",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "2",
-    "title": "𝐶(∆𝑦)"
-  },
-  "source_text": "M010 — Corporate capital expenditure \nCause: Increased long-term real financing and required rates of return. \nEffect: Lower investment attractiveness for marginal capital projects. \nTransmission: \n\nHigher cost of capital → Higher investment hurdle rate → Lower project NPV → Fewer \neconomically viable projects → Potentially lower capital expenditure. \nMost exposed businesses: \n●​ Utilities. \n●​ Renewable energy developers. \n●​ Telecommunications. \n●​ Real estate developers. \n●​ Data center operators. \n●​ Infrastructure companies. \nModerators: Contracted revenue, financing structures, government subsidies, project \nprofitability and pricing power. \nIndicative horizon: Quarters to years. \nEpistemological status: THEORETICAL_MECHANISM."
+  "mechanism_id": "M010",
+  "cause_entity_id": "E002",
+  "effect_entity_id": "",
+  "mechanism_description": "Higher cost of capital → Higher investment hurdle rate → Lower project NPV → Fewer\neconomically viable projects → Potentially lower capital expenditure.",
+  "direction": "negative",
+  "mediators": [
+    "Higher investment hurdle rate",
+    "Lower project NPV",
+    "Fewer economically viable projects"
+  ],
+  "moderators": [
+    "Contracted revenue, financing structures, government subsidies, project",
+    "profitability and pricing power."
+  ],
+  "necessary_conditions": [],
+  "sufficient_conditions": [],
+  "applicability_conditions": [],
+  "invalidation_conditions": [],
+  "potential_confounders": [],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "Not identified in source",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "theoretical"
 }

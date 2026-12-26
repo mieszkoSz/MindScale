@@ -1,11 +1,12 @@
 {
-  "entity_id": "R009",
-  "category": "Relationship",
-  "title": "Real bond price",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "3.1",
-    "title": "Structural and mathematical relationships"
-  },
-  "source_text": "R009 \nReal bond price \nEXPOSED_TO \nReal yield \nMathematical"
+  "relationship_id": "R009",
+  "subject": "Real bond price",
+  "predicate": "EXPOSED_TO",
+  "object": "Real yield",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "unverified"
 }

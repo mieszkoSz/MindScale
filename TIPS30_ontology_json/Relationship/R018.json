@@ -1,11 +1,12 @@
 {
-  "entity_id": "R018",
-  "category": "Relationship",
-  "title": "Productivity growth",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "3.2",
-    "title": "Economic relationships"
-  },
-  "source_text": "R018 \nProductivity growth \nINFLUENCES Equilibrium real rates \nConditional"
+  "relationship_id": "R018",
+  "subject": "Productivity growth",
+  "predicate": "INFLUENCES",
+  "object": "Equilibrium real rates",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
 }

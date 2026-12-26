@@ -1,14 +1,15 @@
 {
-  "entity_id": "DOC012",
-  "category": "Evidence",
-  "title": "FOMC Policy Rate History Federal Reserve",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "11.1",
-    "title": "Primary and academic source repository"
-  },
-  "source_text": "DOC012 \nFOMC Policy Rate History Federal Reserve \nBoard \nHistorical policy regimes",
-  "additional_source_text": [
-    "DOC012 The Federal Reserve substantially raised \npolicy rates during 2022 \nVerified historical \nevent"
-  ]
+  "evidence_id": "DOC012",
+  "document_id": "DOC012",
+  "source_location": "Primary and academic source repository",
+  "claim": "Document: FOMC Policy Rate History U.S. Interest Rates and. Research purpose: Historical policy regimes",
+  "claim_type": "source_document",
+  "relevant_entity_ids": [
+    "E007"
+  ],
+  "relevant_mechanism_ids": [],
+  "evidence_direction": "unspecified",
+  "research_methodology": "Federal Reserve Board",
+  "limitations": [],
+  "verification_status": "source-listed"
 }

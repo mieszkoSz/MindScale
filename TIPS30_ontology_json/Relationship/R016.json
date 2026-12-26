@@ -1,11 +1,12 @@
 {
-  "entity_id": "R016",
-  "category": "Relationship",
-  "title": "Quantitative easing",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "3.2",
-    "title": "Economic relationships"
-  },
-  "source_text": "R016 \nQuantitative easing \nINFLUENCES Long-term real yields \nConditionally \nnegative"
+  "relationship_id": "R016",
+  "subject": "Quantitative easing",
+  "predicate": "INFLUENCES",
+  "object": "Long-term real yields",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "unverified"
 }

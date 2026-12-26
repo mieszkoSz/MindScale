@@ -1,14 +1,15 @@
 {
-  "entity_id": "DOC010",
-  "category": "Evidence",
-  "title": "Treasury Market",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "11.1",
-    "title": "Primary and academic source repository"
-  },
-  "source_text": "DOC010 \nTreasury Market \nFunctioning During \nCOVID-19 \nFederal Reserve \nBoard \nLiquidity and \nintermediation",
-  "additional_source_text": [
-    "DOC010 Treasury market liquidity deteriorated \nsignificantly in March 2020 \nHistorical empirical \nevidence"
-  ]
+  "evidence_id": "DOC010",
+  "document_id": "DOC010",
+  "source_location": "Primary and academic source repository",
+  "claim": "Document: Functioning During COVID-19. Research purpose: Liquidity and intermediation",
+  "claim_type": "source_document",
+  "relevant_entity_ids": [
+    "E007"
+  ],
+  "relevant_mechanism_ids": [],
+  "evidence_direction": "unspecified",
+  "research_methodology": "Federal Reserve Board",
+  "limitations": [],
+  "verification_status": "source-listed"
 }

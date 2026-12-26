@@ -1,0 +1,23 @@
+{
+  "scenario_id": "",
+  "series_id": "",
+  "scenario_name": "",
+  "originating_shock": "",
+  "shock_magnitude": null,
+  "shock_unit": "",
+  "condition_ids": [],
+  "causal_path_ids": [],
+  "forecast_origin": null,
+  "forecast_horizon": "",
+  "expected_outcome": "",
+  "expected_value": null,
+  "estimated_probability": null,
+  "lower_bound": null,
+  "upper_bound": null,
+  "probability_method": "",
+  "assumptions": [],
+  "alternative_outcomes": [],
+  "invalidation_conditions": [],
+  "evidence_ids": [],
+  "model_id": null
+}

@@ -1,11 +1,14 @@
 {
-  "entity_id": "OBS012",
-  "category": "Temporality",
-  "title": "June 2026",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "2.2",
-    "title": "Historical movements"
-  },
-  "source_text": "OBS012 \nJune 2026 \n2.72% \nContinued elevation of real yields"
+  "mechanism_id": "OBS012",
+  "cause": "Historical observation; no causal driver asserted.",
+  "effect": "OBS012 June 2026 2.72% Continued elevation of real yields",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
 }

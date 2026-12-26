@@ -1,11 +1,25 @@
 {
-  "entity_id": "TASK004",
-  "category": "Action",
-  "title": "How does productivity growth affect long-",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "13.1",
-    "title": "Research priorities"
-  },
-  "source_text": "TASK004 How does productivity growth affect long-\nterm real yields? \nStructural macroeconomic \nmodeling \nHigh"
+  "decision_id": "TASK004",
+  "series_id": "DFII30",
+  "investment_hypothesis": "How does productivity growth affect long-term real yields?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [
+    "M002"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Clarifies the structural-growth channel behind long-horizon real rates and helps distinguish productivity-driven yield increases from restrictive-policy or risk-premium shocks.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Develop a structural macroeconomic model linking productivity shocks to equilibrium real rates and long-term real yields; test implications with time-series and structural-break analysis.",
+  "investment_horizon": "High",
+  "key_risks": [
+    "Data requirement: Nonfarm business labor productivity and unit labor costs; potential output/productivity estimates; long-term real yields and real forward rates; inflation; real GDP; monetary-policy and regime controls"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
 }

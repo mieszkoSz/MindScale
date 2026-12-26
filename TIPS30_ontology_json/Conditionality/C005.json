@@ -1,11 +1,14 @@
 {
-  "entity_id": "C005",
-  "category": "Conditionality",
-  "title": "Expected real policy rates are",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "2",
-    "title": "𝐶(∆𝑦)"
-  },
-  "source_text": "C005 \nExpected real policy rates are \nincreasing \nINCREASING \nMonetary condition"
+  "condition_id": "C005",
+  "condition_name": "Expected real policy rates are",
+  "variable_entity_id": "E008",
+  "operator": "INCREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "INCREASING",
+  "evaluation_period": "",
+  "condition_type": "Monetary condition",
+  "economic_regime_id": "REG001",
+  "definition": "C005\nExpected real policy rates are\nincreasing\nINCREASING\nMonetary condition",
+  "evidence_ids": []
 }

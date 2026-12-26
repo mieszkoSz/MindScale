@@ -1,11 +1,23 @@
 {
-  "entity_id": "PROB-MODELS",
-  "category": "Probability",
-  "title": "Proposed forecasting models",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "8.3",
-    "title": "Proposed forecasting models"
-  },
-  "source_text": "8.3 Proposed forecasting models \nModel \nObjective \nRandom walk \nEstablish a baseline forecast \nARIMA \nIdentify univariate time-series dynamics \nVAR \nModel interactions with inflation, policy rates and growth \n\nDynamic Nelson–Siegel \nForecast real yield-curve factors \nState-space model \nEstimate latent real-rate components \nMarkov regime-switching \nmodel \nIdentify distinct monetary and financial regimes \nLocal projections \nAnalyze conditional responses to identified macroeconomic \nshocks \nElastic net \nSelect relevant macroeconomic predictors \nGradient boosting \nModel nonlinear interactions \nBayesian model averaging \nIncorporate forecasting and model uncertainty"
+  "scenario_id": "PROB-MODELS",
+  "series_id": "DFII30",
+  "scenario_name": "Proposed forecasting models",
+  "originating_shock": "",
+  "shock_magnitude": null,
+  "shock_unit": "",
+  "condition_ids": [],
+  "causal_path_ids": [],
+  "forecast_origin": null,
+  "forecast_horizon": "",
+  "expected_outcome": "8.3 Proposed forecasting models\nModel Objective\nRandom walk Establish a baseline forecast\nARIMA Identify univariate time-series dynamics\nVAR Model interactions with inflation, policy rates and growth",
+  "expected_value": null,
+  "estimated_probability": null,
+  "lower_bound": null,
+  "upper_bound": null,
+  "probability_method": "Model inventory; not a probability estimate",
+  "assumptions": [],
+  "alternative_outcomes": [],
+  "invalidation_conditions": [],
+  "evidence_ids": [],
+  "model_id": null
 }

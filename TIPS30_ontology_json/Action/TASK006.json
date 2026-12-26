@@ -1,11 +1,25 @@
 {
-  "entity_id": "TASK006",
-  "category": "Action",
-  "title": "How does TIPS liquidity distort observed",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "13.1",
-    "title": "Research priorities"
-  },
-  "source_text": "TASK006 How does TIPS liquidity distort observed \nyield movements? \nLiquidity-adjusted term-\nstructure model \nHigh"
+  "decision_id": "TASK006",
+  "series_id": "DFII30",
+  "investment_hypothesis": "How does TIPS liquidity distort observed yield movements?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [
+    "M006"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Separates liquidity-driven distortions from changes in expected real rates and real term premiums, improving interpretation of DFII30 and historical event attribution.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Estimate a liquidity-adjusted real term-structure model and test liquidity proxies against observed TIPS yields; examine stress episodes and compare adjusted with unadjusted yield changes.",
+  "investment_horizon": "High",
+  "key_risks": [
+    "Data requirement: TIPS bid-ask spreads, trading volumes and market depth; on/off-the-run liquidity measures; Treasury market liquidity indicators; inflation-linked and nominal yields; repo/funding stress measures"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
 }

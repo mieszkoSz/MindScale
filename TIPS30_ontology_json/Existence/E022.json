@@ -1,11 +1,15 @@
 {
   "entity_id": "E022",
-  "category": "Existence",
-  "title": "Asset duration",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "1.4",
-    "title": "Foundational ontological entities"
-  },
-  "source_text": "E022 \nAsset duration \nRisk metric \nSensitivity of asset value to interest-rate \nchanges"
+  "entity_name": "Asset duration",
+  "entity_type": "Risk metric",
+  "parent_class": "Risk metric",
+  "definition": "Sensitivity of asset value to interest-rate changes",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
 }

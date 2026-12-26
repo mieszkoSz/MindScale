@@ -1,14 +1,15 @@
 {
-  "entity_id": "DOC009",
-  "category": "Evidence",
-  "title": "The Treasury Tantrum of",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "11.1",
-    "title": "Primary and academic source repository"
-  },
-  "source_text": "DOC009 \nThe Treasury Tantrum of \n2023 \nFederal Reserve \nBoard \nLong-term rate \ndecomposition",
-  "additional_source_text": [
-    "DOC009 \nTerm-premium changes contributed to the \n2023 long-term nominal Treasury yield \nincrease \nModel-based historical \nevidence"
-  ]
+  "evidence_id": "DOC009",
+  "document_id": "DOC009",
+  "source_location": "Primary and academic source repository",
+  "claim": "Document: The Treasury Tantrum of 2023 Treasury Market. Research purpose: Long-term rate decomposition",
+  "claim_type": "source_document",
+  "relevant_entity_ids": [
+    "E007"
+  ],
+  "relevant_mechanism_ids": [],
+  "evidence_direction": "unspecified",
+  "research_methodology": "Federal Reserve Board",
+  "limitations": [],
+  "verification_status": "source-listed"
 }

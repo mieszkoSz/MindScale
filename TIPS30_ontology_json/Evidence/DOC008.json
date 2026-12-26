@@ -1,14 +1,16 @@
 {
-  "entity_id": "DOC008",
-  "category": "Evidence",
-  "title": "Measuring the Natural Rate",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "11.1",
-    "title": "Primary and academic source repository"
-  },
-  "source_text": "DOC008 \nMeasuring the Natural Rate \nof Interest \nFederal Reserve \nBank of New York \nEquilibrium real interest \nrates",
-  "additional_source_text": [
-    "DOC008 Trend growth contributes to estimates of \nequilibrium real interest rates \nModel-based evidence"
-  ]
+  "evidence_id": "DOC008",
+  "document_id": "DOC008",
+  "source_location": "Primary and academic source repository",
+  "claim": "Document: Measuring the Natural Rate of Interest. Research purpose: Equilibrium real interest rates",
+  "claim_type": "source_document",
+  "relevant_entity_ids": [
+    "E007",
+    "R012"
+  ],
+  "relevant_mechanism_ids": [],
+  "evidence_direction": "unspecified",
+  "research_methodology": "Federal Reserve Bank of New York",
+  "limitations": [],
+  "verification_status": "source-listed"
 }

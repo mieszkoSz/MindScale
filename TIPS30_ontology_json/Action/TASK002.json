@@ -1,11 +1,25 @@
 {
-  "entity_id": "TASK002",
-  "category": "Action",
-  "title": "How sensitive is DFII30 to Treasury",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "13.1",
-    "title": "Research priorities"
-  },
-  "source_text": "TASK002 How sensitive is DFII30 to Treasury \nduration issuance? \nAuction event studies and \nlocal projections \nHigh"
+  "decision_id": "TASK002",
+  "series_id": "DFII30",
+  "investment_hypothesis": "How sensitive is DFII30 to Treasury duration issuance?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [
+    "M003"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Quantifies whether and under what conditions changes in government duration supply contribute to long-term real-yield repricing, informing fiscal-risk and term-premium attribution.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Conduct Treasury auction event studies and local-projection regressions; test announcement and supply shocks, controlling for macroeconomic news, monetary policy and market liquidity.",
+  "investment_horizon": "High",
+  "key_risks": [
+    "Data requirement: Treasury auction announcements and results; issuance by maturity; net duration supply; buybacks; Treasury holdings by investor type; DFII30 and nominal/real curve data; macro and monetary-policy controls"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
 }

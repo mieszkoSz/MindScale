@@ -1,11 +1,19 @@
 {
-  "entity_id": "EVT003",
-  "category": "Temporality",
-  "title": "2022 Monetary tightening cycle",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "2.3",
-    "title": "Historical economic events"
-  },
-  "source_text": "EVT003 — 2022 Monetary tightening cycle \nObservation: The monthly real yield increased from −0.42% in December 2021 to 1.29% in \nSeptember 2022. \nProposed causal mechanisms: \n●​ Federal Reserve interest-rate increases. \n●​ Higher expected future real policy rates. \n●​ Reversal of extraordinary monetary accommodation. \n●​ Repricing of long-duration assets. \nEconomic significance: Higher discount rates can reduce asset valuations independently of \ncontemporaneous corporate earnings. \nSt. Louis Fed+2"
+  "mechanism_id": "EVT003",
+  "cause": "The monthly real yield increased from −0.42% in December 2021 to 1.29% in\nSeptember 2022.",
+  "effect": "Higher discount rates can reduce asset valuations independently of\ncontemporaneous corporate earnings.\nSt. Louis Fed+2",
+  "direction": "historical_event",
+  "mediators": [
+    "Federal Reserve interest-rate increases.",
+    "Higher expected future real policy rates.",
+    "Reversal of extraordinary monetary accommodation.",
+    "Repricing of long-duration assets."
+  ],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "historical_descriptive"
 }

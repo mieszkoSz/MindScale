@@ -1,11 +1,35 @@
 {
-  "entity_id": "M007",
-  "category": "Causality",
-  "title": "Institutional demand",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "4.1",
-    "title": "Upstream causal mechanisms"
-  },
-  "source_text": "M007 — Institutional demand \nCause: Increased demand from pension funds, insurers or other investors seeking inflation-\nprotected duration. \nEffect: Downward pressure on long-term real yields. \nTransmission: \nIncreased demand → Higher TIPS prices → Lower TIPS yields. \nModerators: Issuance, alternative investments and liability structures. \nEpistemological status: THEORETICAL_MECHANISM. \n4.2 Downstream causal mechanisms"
+  "mechanism_id": "M007",
+  "cause_entity_id": "E005",
+  "effect_entity_id": "E002",
+  "mechanism_description": "Increased demand → Higher TIPS prices → Lower TIPS yields.",
+  "direction": "conditional",
+  "mediators": [
+    "Higher TIPS prices"
+  ],
+  "moderators": [
+    "Issuance, alternative investments and liability structures."
+  ],
+  "necessary_conditions": [],
+  "sufficient_conditions": [],
+  "applicability_conditions": [],
+  "invalidation_conditions": [],
+  "potential_confounders": [],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "Not identified in source",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "theoretical"
 }

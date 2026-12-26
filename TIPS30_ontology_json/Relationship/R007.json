@@ -1,11 +1,12 @@
 {
-  "entity_id": "R007",
-  "category": "Relationship",
-  "title": "TIPS coupon",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "3.1",
-    "title": "Structural and mathematical relationships"
-  },
-  "source_text": "R007 \nTIPS coupon \npayments \nDEPENDS_ON \nInflation-adjusted principal Contractual"
+  "relationship_id": "R007",
+  "subject": "TIPS coupon payments",
+  "predicate": "DEPENDS_ON",
+  "object": "Inflation-adjusted principal",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
 }

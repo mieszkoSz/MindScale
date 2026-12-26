@@ -1,11 +1,12 @@
 {
-  "entity_id": "R019",
-  "category": "Relationship",
-  "title": "Fiscal deficit",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "3.2",
-    "title": "Economic relationships"
-  },
-  "source_text": "R019 \nFiscal deficit \nINFLUENCES Treasury debt supply \nConditionally \npositive"
+  "relationship_id": "R019",
+  "subject": "Fiscal deficit",
+  "predicate": "INFLUENCES",
+  "object": "Treasury debt supply",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
 }

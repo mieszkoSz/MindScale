@@ -1,11 +1,23 @@
 {
-  "entity_id": "TASK011",
-  "category": "Action",
-  "title": "Did the 2021 curve methodology change",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "13.1",
-    "title": "Research priorities"
-  },
-  "source_text": "TASK011 Did the 2021 curve methodology change \nmaterially affect derived features? \nStructural-break testing \nMedium"
+  "decision_id": "TASK011",
+  "series_id": "DFII30",
+  "investment_hypothesis": "Did the 2021 curve methodology change materially affect derived features?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Determines whether apparent changes in the series or derived features reflect economic conditions or a measurement-methodology change, protecting historical comparability and model validity.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Apply structural-break and pre/post methodology-change tests; compare overlapping series, historical vintages and alternative derived-feature constructions; document any discontinuities.",
+  "investment_horizon": "Medium",
+  "key_risks": [
+    "Data requirement: FRED DFII30 and monthly FII30 observations; Treasury methodology documentation and change dates; historical data vintages; related real-yield tenors; derived slopes, changes and rolling statistics"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
 }

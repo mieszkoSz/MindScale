@@ -1,11 +1,14 @@
 {
-  "entity_id": "C008",
-  "category": "Conditionality",
-  "title": "Equity cash-flow expectations",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "2",
-    "title": "𝐶(∆𝑦)"
-  },
-  "source_text": "C008 \nEquity cash-flow expectations \nremain unchanged \nEQUAL_TO \nValuation assumption"
+  "condition_id": "C008",
+  "condition_name": "Equity cash-flow expectations",
+  "variable_entity_id": "",
+  "operator": "EQUAL_TO",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "EQUAL_TO",
+  "evaluation_period": "",
+  "condition_type": "Valuation assumption",
+  "economic_regime_id": "",
+  "definition": "C008\nEquity cash-flow expectations\nremain unchanged\nEQUAL_TO\nValuation assumption",
+  "evidence_ids": []
 }

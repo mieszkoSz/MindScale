@@ -1,11 +1,12 @@
 {
-  "entity_id": "R006",
-  "category": "Relationship",
-  "title": "TIPS principal",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "3.1",
-    "title": "Structural and mathematical relationships"
-  },
-  "source_text": "R006 \nTIPS principal \nDEPENDS_ON \nReference CPI \nContractual"
+  "relationship_id": "R006",
+  "subject": "TIPS principal",
+  "predicate": "DEPENDS_ON",
+  "object": "Reference CPI",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
 }

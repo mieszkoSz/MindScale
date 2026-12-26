@@ -1,11 +1,26 @@
 {
-  "entity_id": "TASK010",
-  "category": "Action",
-  "title": "How do real yield movements interact with",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "13.1",
-    "title": "Research priorities"
-  },
-  "source_text": "TASK010 How do real yield movements interact with \ngold and USD prices? \nRegime-conditioned cross-\nasset analysis \nMedium"
+  "decision_id": "TASK010",
+  "series_id": "DFII30",
+  "investment_hypothesis": "How do real yield movements interact with gold and USD prices?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [
+    "M013",
+    "M014"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Improves cross-asset transmission analysis and helps identify when real-rate repricing is associated with gold or currency moves rather than assuming a stable unconditional relationship.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Conduct regime-conditioned cross-asset analysis using multivariate regressions and lead-lag tests; distinguish USD-specific real-rate effects from relative-rate, risk and liquidity channels.",
+  "investment_horizon": "Medium",
+  "key_risks": [
+    "Data requirement: DFII30 and other real Treasury yields; gold prices; broad USD and bilateral exchange-rate indices; nominal yields; inflation expectations; foreign real rates; risk and liquidity indicators"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
 }

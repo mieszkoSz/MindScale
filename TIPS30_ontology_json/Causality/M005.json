@@ -1,11 +1,35 @@
 {
-  "entity_id": "M005",
-  "category": "Causality",
-  "title": "Quantitative tightening",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "4.1",
-    "title": "Upstream causal mechanisms"
-  },
-  "source_text": "M005 — Quantitative tightening \nCause: Reduction of central bank securities holdings. \nEffect: Potentially higher long-term real yields. \nTransmission: \nCentral bank balance-sheet reduction → Increased duration absorbed by private investors → \nPotential increase in term premiums. \nInvalidation condition: Increased private demand or expectations of weaker future growth \noffset the balance-sheet effect. \n\nEpistemological status: THEORETICAL_MECHANISM."
+  "mechanism_id": "M005",
+  "cause_entity_id": "E019",
+  "effect_entity_id": "E002",
+  "mechanism_description": "Central bank balance-sheet reduction → Increased duration absorbed by private investors →\nPotential increase in term premiums.",
+  "direction": "positive",
+  "mediators": [
+    "Increased duration absorbed by private investors"
+  ],
+  "moderators": [],
+  "necessary_conditions": [],
+  "sufficient_conditions": [],
+  "applicability_conditions": [],
+  "invalidation_conditions": [
+    "Increased private demand or expectations of weaker future growth\noffset the balance-sheet effect."
+  ],
+  "potential_confounders": [],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "Not identified in source",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "theoretical"
 }

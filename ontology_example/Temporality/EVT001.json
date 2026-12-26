@@ -1,0 +1,27 @@
+{
+  "mechanism_id": "causal_001",
+  "cause": "policy_rate_surprise",
+  "effect": "corporate_interest_expense",
+  "direction": "positive",
+  "mediators": [
+    "reference_rate",
+    "floating_rate_debt_cost"
+  ],
+  "moderators": [
+    "floating_rate_debt_share",
+    "interest_rate_hedges",
+    "debt_maturity_schedule"
+  ],
+  "lag_months": [0, 6],
+  "conditions": [
+    "company_has_unhedged_floating_rate_debt"
+  ],
+  "potential_confounders": [
+    "inflation",
+    "economic_growth",
+    "credit_quality"
+  ],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "hypothesized"
+}

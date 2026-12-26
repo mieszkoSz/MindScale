@@ -1,11 +1,23 @@
 {
-  "entity_id": "SC002",
-  "category": "Probability",
-  "title": "Disinflation and monetary",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "8.2",
-    "title": "Conditional scenarios"
-  },
-  "source_text": "SC002 \nDisinflation and monetary \neasing \nDecrease \nPotential support for \nlong-duration assets"
+  "scenario_id": "SC002",
+  "series_id": "DFII30",
+  "scenario_name": "Disinflation and monetary easing",
+  "originating_shock": "Disinflation and monetary easing",
+  "shock_magnitude": null,
+  "shock_unit": "",
+  "condition_ids": [],
+  "causal_path_ids": [],
+  "forecast_origin": null,
+  "forecast_horizon": "",
+  "expected_outcome": "SC002\nDisinflation and monetary\neasing\nDecrease\nPotential support for\nlong-duration assets",
+  "expected_value": null,
+  "estimated_probability": null,
+  "lower_bound": null,
+  "upper_bound": null,
+  "probability_method": "Unspecified in source",
+  "assumptions": [],
+  "alternative_outcomes": [],
+  "invalidation_conditions": [],
+  "evidence_ids": [],
+  "model_id": null
 }

@@ -1,11 +1,23 @@
 {
-  "entity_id": "REG006",
-  "category": "Probability",
-  "title": "Productivity",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "8.1",
-    "title": "Economic regime classification"
-  },
-  "source_text": "REG006 Productivity \nexpansion \nPotentially increasing Stronger investment and growth \nexpectations"
+  "scenario_id": "REG006",
+  "series_id": "DFII30",
+  "scenario_name": "Productivity expansion",
+  "originating_shock": "",
+  "shock_magnitude": null,
+  "shock_unit": "",
+  "condition_ids": [],
+  "causal_path_ids": [],
+  "forecast_origin": null,
+  "forecast_horizon": "",
+  "expected_outcome": "REG006 Productivity\nexpansion\nPotentially increasing Stronger investment and growth\nexpectations",
+  "expected_value": null,
+  "estimated_probability": null,
+  "lower_bound": null,
+  "upper_bound": null,
+  "probability_method": "Qualitative regime classification; no probability estimated",
+  "assumptions": [],
+  "alternative_outcomes": [],
+  "invalidation_conditions": [],
+  "evidence_ids": [],
+  "model_id": null
 }

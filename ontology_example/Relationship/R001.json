@@ -1,0 +1,12 @@
+{
+  "relationship_id": "rel_001",
+  "subject": "company_A",
+  "predicate": "SUPPLIES_TO",
+  "object": "company_B",
+  "product": "HBM",
+  "valid_from": "2025-01-01",
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": ["evidence_001"],
+  "verification_status": "verified"
+}

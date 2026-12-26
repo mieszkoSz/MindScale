@@ -1,11 +1,15 @@
 {
-  "entity_id": "DOC007",
-  "category": "Evidence",
-  "title": "TIPS Yield Curve Models",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "11.1",
-    "title": "Primary and academic source repository"
-  },
-  "source_text": "DOC007 \nTIPS Yield Curve Models \nand Data \nFederal Reserve \nBoard \nReal term-structure \nestimation"
+  "evidence_id": "DOC007",
+  "document_id": "DOC007",
+  "source_location": "Primary and academic source repository",
+  "claim": "Document: TIPS Yield Curve Models and Data. Research purpose: Real term-structure estimation",
+  "claim_type": "source_document",
+  "relevant_entity_ids": [
+    "E007"
+  ],
+  "relevant_mechanism_ids": [],
+  "evidence_direction": "unspecified",
+  "research_methodology": "Federal Reserve Board",
+  "limitations": [],
+  "verification_status": "source-listed"
 }

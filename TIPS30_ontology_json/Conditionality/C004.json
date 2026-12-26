@@ -1,11 +1,14 @@
 {
-  "entity_id": "C004",
-  "category": "Conditionality",
-  "title": "Real yield is negative",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "2",
-    "title": "𝐶(∆𝑦)"
-  },
-  "source_text": "C004 \nReal yield is negative \nLESS_THAN 0 \nMarket state"
+  "condition_id": "C004",
+  "condition_name": "Real yield is negative",
+  "variable_entity_id": "",
+  "operator": "LESS_THAN",
+  "threshold_value": 0.0,
+  "threshold_unit": "Market",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Market state",
+  "economic_regime_id": "",
+  "definition": "C004\nReal yield is negative\nLESS_THAN 0\nMarket state",
+  "evidence_ids": []
 }

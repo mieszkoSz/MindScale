@@ -1,11 +1,14 @@
 {
-  "entity_id": "C016",
-  "category": "Conditionality",
-  "title": "Corporate pricing power is",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "2",
-    "title": "𝐶(∆𝑦)"
-  },
-  "source_text": "C016 \nCorporate pricing power is \nstrong \nEXISTS \nModerating condition"
+  "condition_id": "C016",
+  "condition_name": "Corporate pricing power is",
+  "variable_entity_id": "",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "EXISTS",
+  "evaluation_period": "",
+  "condition_type": "Moderating condition",
+  "economic_regime_id": "",
+  "definition": "C016\nCorporate pricing power is\nstrong\nEXISTS\nModerating condition",
+  "evidence_ids": []
 }

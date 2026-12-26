@@ -1,11 +1,14 @@
 {
-  "entity_id": "C011",
-  "category": "Conditionality",
-  "title": "TIPS liquidity is deteriorating",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "2",
-    "title": "𝐶(∆𝑦)"
-  },
-  "source_text": "C011 \nTIPS liquidity is deteriorating \nDECREASING \nMarket condition"
+  "condition_id": "C011",
+  "condition_name": "TIPS liquidity is deteriorating",
+  "variable_entity_id": "",
+  "operator": "DECREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "DECREASING",
+  "evaluation_period": "",
+  "condition_type": "Market condition",
+  "economic_regime_id": "",
+  "definition": "C011\nTIPS liquidity is deteriorating\nDECREASING\nMarket condition",
+  "evidence_ids": []
 }

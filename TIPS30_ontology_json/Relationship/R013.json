@@ -1,11 +1,12 @@
 {
-  "entity_id": "R013",
-  "category": "Relationship",
-  "title": "Real term premium",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "3.2",
-    "title": "Economic relationships"
-  },
-  "source_text": "R013 \nReal term premium \nINFLUENCES DFII30 \nPositive"
+  "relationship_id": "R013",
+  "subject": "Real term premium",
+  "predicate": "INFLUENCES",
+  "object": "DFII30",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "unverified"
 }

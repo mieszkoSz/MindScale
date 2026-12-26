@@ -1,11 +1,12 @@
 {
-  "entity_id": "R014",
-  "category": "Relationship",
-  "title": "TIPS liquidity premium INFLUENCES DFII30",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "3.2",
-    "title": "Economic relationships"
-  },
-  "source_text": "R014 \nTIPS liquidity premium INFLUENCES DFII30 \nPositive"
+  "relationship_id": "R014",
+  "subject": "TIPS liquidity premium",
+  "predicate": "INFLUENCES",
+  "object": "DFII30",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
 }

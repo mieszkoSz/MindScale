@@ -1,11 +1,13 @@
 {
-  "entity_id": "EV008",
-  "category": "Evidence",
-  "title": "EV008",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "2023",
-    "title": "long-term nominal Treasury yield"
-  },
-  "source_text": "EV008"
+  "evidence_id": "EV008",
+  "document_id": "DOC011",
+  "source_location": "Evidence records",
+  "claim": "Higher financing costs and discount rates affect investment and asset valuations",
+  "claim_type": "Theoretical and institutional evidence",
+  "relevant_entity_ids": [],
+  "relevant_mechanism_ids": [],
+  "evidence_direction": "unspecified",
+  "research_methodology": "",
+  "limitations": [],
+  "verification_status": "as-classified-in-source"
 }

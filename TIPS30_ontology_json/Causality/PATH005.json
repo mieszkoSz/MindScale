@@ -1,11 +1,40 @@
 {
-  "entity_id": "PATH005",
-  "category": "Causality",
-  "title": "Productivity-driven offset",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "5.1",
-    "title": "Conditional inference rules"
-  },
-  "source_text": "PATH005 — Productivity-driven offset \nHigher productivity expectations → Higher expected economic growth → Higher demand for \nproductive investment → Potentially higher equilibrium real rates → Higher long-term Treasury \nreal yields. \nSimultaneously: \nHigher productivity expectations → Higher corporate efficiency → Higher expected corporate \ncash flows → Higher equity intrinsic value. \nPath characteristic: Opposing valuation and fundamental effects."
+  "mechanism_id": "PATH005",
+  "cause_entity_id": "",
+  "effect_entity_id": "",
+  "mechanism_description": "Higher productivity expectations → Higher expected economic growth → Higher demand for\nproductive investment → Potentially higher equilibrium real rates → Higher long-term Treasury\nreal yields.\nSimultaneously:\nHigher productivity expectations → Higher corporate efficiency → Higher expected corporate\ncash flows → Higher equity intrinsic value.\nPath characteristic: Opposing valuation and fundamental effects.",
+  "direction": "mixed_or_propagating",
+  "mediators": [
+    "Higher expected economic growth",
+    "Higher demand for productive investment",
+    "Potentially higher equilibrium real rates",
+    "Higher long-term Treasury real yields. Simultaneously: Higher productivity expectations",
+    "Higher corporate efficiency",
+    "Higher expected corporate cash flows"
+  ],
+  "moderators": [],
+  "necessary_conditions": [],
+  "sufficient_conditions": [],
+  "applicability_conditions": [],
+  "invalidation_conditions": [],
+  "potential_confounders": [],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [
+    "REG006"
+  ],
+  "geographic_scope": "",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "source-described"
 }

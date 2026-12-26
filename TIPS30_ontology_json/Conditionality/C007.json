@@ -1,11 +1,14 @@
 {
-  "entity_id": "C007",
-  "category": "Conditionality",
-  "title": "Treasury net duration supply is",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "2",
-    "title": "𝐶(∆𝑦)"
-  },
-  "source_text": "C007 \nTreasury net duration supply is \nincreasing \nINCREASING \nFiscal condition"
+  "condition_id": "C007",
+  "condition_name": "Treasury net duration supply is",
+  "variable_entity_id": "E014",
+  "operator": "INCREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "INCREASING",
+  "evaluation_period": "",
+  "condition_type": "Fiscal condition",
+  "economic_regime_id": "",
+  "definition": "C007\nTreasury net duration supply is\nincreasing\nINCREASING\nFiscal condition",
+  "evidence_ids": []
 }

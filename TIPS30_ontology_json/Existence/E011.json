@@ -1,11 +1,15 @@
 {
   "entity_id": "E011",
-  "category": "Existence",
-  "title": "Inflation expectations Economic",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "1.4",
-    "title": "Foundational ontological entities"
-  },
-  "source_text": "E011 \nInflation expectations Economic \nexpectation \nExpected future changes in the price \nlevel"
+  "entity_name": "Inflation expectations Economic",
+  "entity_type": "Economic entity",
+  "parent_class": "Economic entity",
+  "definition": "E011\nInflation expectations Economic\nexpectation\nExpected future changes in the price\nlevel",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
 }

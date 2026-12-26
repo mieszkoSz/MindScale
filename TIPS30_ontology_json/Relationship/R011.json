@@ -1,11 +1,12 @@
 {
-  "entity_id": "R011",
-  "category": "Relationship",
-  "title": "Expected future real",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "3.2",
-    "title": "Economic relationships"
-  },
-  "source_text": "R011 Expected future real \npolicy rates \nINFLUENCES DFII30 \nPositive"
+  "relationship_id": "R011",
+  "subject": "Expected future real policy rates",
+  "predicate": "INFLUENCES",
+  "object": "DFII30",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "disputed"
 }

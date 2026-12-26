@@ -1,11 +1,12 @@
 {
-  "entity_id": "R021",
-  "category": "Relationship",
-  "title": "Long-term real yields INFLUENCES Cost of capital",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "3.2",
-    "title": "Economic relationships"
-  },
-  "source_text": "R021 \nLong-term real yields INFLUENCES Cost of capital \nPositive"
+  "relationship_id": "R021",
+  "subject": "Long-term real yields",
+  "predicate": "INFLUENCES",
+  "object": "Cost of capital",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
 }

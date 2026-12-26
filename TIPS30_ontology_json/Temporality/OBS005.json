@@ -1,11 +1,14 @@
 {
-  "entity_id": "OBS005",
-  "category": "Temporality",
-  "title": "August 2020",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "2.2",
-    "title": "Historical movements"
-  },
-  "source_text": "OBS005 \nAugust 2020 \n−0.35% \nPandemic-era monetary accommodation"
+  "mechanism_id": "OBS005",
+  "cause": "Historical observation; no causal driver asserted.",
+  "effect": "OBS005 August 2020 −0.35% Pandemic-era monetary accommodation",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
 }

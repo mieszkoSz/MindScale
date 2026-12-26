@@ -1,11 +1,23 @@
 {
-  "entity_id": "TASK005",
-  "category": "Action",
-  "title": "Can the real yield-curve slope predict",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "13.1",
-    "title": "Research priorities"
-  },
-  "source_text": "TASK005 Can the real yield-curve slope predict \nfuture economic growth? \nOut-of-sample predictive \nregression \nHigh"
+  "decision_id": "TASK005",
+  "series_id": "DFII30",
+  "investment_hypothesis": "Can the real yield-curve slope predict future economic growth?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Establishes whether real-curve information adds reliable forward-looking growth information beyond existing predictors, potentially improving macroeconomic monitoring and forecasts.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Run out-of-sample predictive regressions using alternative real-curve slope definitions and forecast horizons; compare against nominal spreads and standard macro predictors, with rolling and regime-specific tests.",
+  "investment_horizon": "High",
+  "key_risks": [
+    "Data requirement: Real Treasury yields across maturities, including DFII30 and DFII10; real curve slopes; real GDP growth; industrial production; employment; recession indicators; vintages of released data"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
 }

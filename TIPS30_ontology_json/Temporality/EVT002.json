@@ -1,11 +1,20 @@
 {
-  "entity_id": "EVT002",
-  "category": "Temporality",
-  "title": "COVID-19 Treasury market liquidity crisis",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "2.3",
-    "title": "Historical economic events"
-  },
-  "source_text": "EVT002 — COVID-19 Treasury market liquidity crisis \nObservation: DFII30 increased from −0.22% on March 6, 2020, to 0.78% on March 19, 2020, \nbefore falling to −0.01% on March 23. \nProposed causal mechanisms: \n●​ Forced liquidation of financial assets. \n●​ Increased demand for cash. \n●​ Reduced dealer intermediation capacity. \n●​ Deteriorating TIPS market liquidity. \n●​ Subsequent central bank intervention. \nEconomic significance: Real yields can rise during severe economic contractions when \nliquidity constraints overwhelm conventional monetary policy and safe-haven mechanisms. \nSt. Louis Fed+2"
+  "mechanism_id": "EVT002",
+  "cause": "DFII30 increased from −0.22% on March 6, 2020, to 0.78% on March 19, 2020,\nbefore falling to −0.01% on March 23.",
+  "effect": "Real yields can rise during severe economic contractions when\nliquidity constraints overwhelm conventional monetary policy and safe-haven mechanisms.\nSt. Louis Fed+2",
+  "direction": "historical_event",
+  "mediators": [
+    "Forced liquidation of financial assets.",
+    "Increased demand for cash.",
+    "Reduced dealer intermediation capacity.",
+    "Deteriorating TIPS market liquidity.",
+    "Subsequent central bank intervention."
+  ],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "historical_descriptive"
 }

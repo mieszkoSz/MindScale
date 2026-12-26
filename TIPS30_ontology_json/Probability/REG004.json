@@ -1,11 +1,23 @@
 {
-  "entity_id": "REG004",
-  "category": "Probability",
-  "title": "Recession",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "8.1",
-    "title": "Economic regime classification"
-  },
-  "source_text": "REG004 Recession \nGenerally declining \nLower expected future rates"
+  "scenario_id": "REG004",
+  "series_id": "DFII30",
+  "scenario_name": "Recession",
+  "originating_shock": "",
+  "shock_magnitude": null,
+  "shock_unit": "",
+  "condition_ids": [],
+  "causal_path_ids": [],
+  "forecast_origin": null,
+  "forecast_horizon": "",
+  "expected_outcome": "REG004 Recession\nGenerally declining\nLower expected future rates",
+  "expected_value": null,
+  "estimated_probability": null,
+  "lower_bound": null,
+  "upper_bound": null,
+  "probability_method": "Qualitative regime classification; no probability estimated",
+  "assumptions": [],
+  "alternative_outcomes": [],
+  "invalidation_conditions": [],
+  "evidence_ids": [],
+  "model_id": null
 }

@@ -1,11 +1,12 @@
 {
-  "entity_id": "R015",
-  "category": "Relationship",
-  "title": "Treasury debt supply INFLUENCES Real term premium",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "3.2",
-    "title": "Economic relationships"
-  },
-  "source_text": "R015 \nTreasury debt supply INFLUENCES Real term premium \nConditionally \npositive"
+  "relationship_id": "R015",
+  "subject": "Treasury debt supply",
+  "predicate": "INFLUENCES",
+  "object": "Real term premium",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
 }

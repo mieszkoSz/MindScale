@@ -1,11 +1,12 @@
 {
-  "entity_id": "R012",
-  "category": "Relationship",
-  "title": "Natural interest rate",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "3.2",
-    "title": "Economic relationships"
-  },
-  "source_text": "R012 \nNatural interest rate \nINFLUENCES Expected future real \nrates \nPositive"
+  "relationship_id": "R012",
+  "subject": "Natural interest rate",
+  "predicate": "INFLUENCES",
+  "object": "Expected future real rates",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "disputed"
 }

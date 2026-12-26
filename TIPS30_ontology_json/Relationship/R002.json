@@ -1,11 +1,12 @@
 {
-  "entity_id": "R002",
-  "category": "Relationship",
-  "title": "DFII30",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "3.1",
-    "title": "Structural and mathematical relationships"
-  },
-  "source_text": "R002 \nDFII30 \nMEASURES \n30-year real Treasury par \nyield \nStructural"
+  "relationship_id": "R002",
+  "subject": "DFII30",
+  "predicate": "MEASURES",
+  "object": "30-year real Treasury par yield",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "unverified"
 }

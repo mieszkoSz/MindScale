@@ -1,11 +1,33 @@
 {
-  "entity_id": "M015",
-  "category": "Causality",
-  "title": "Pension liability valuation",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "2",
-    "title": "𝐶(∆𝑦)"
-  },
-  "source_text": "M015 — Pension liability valuation \nHigher real discount rates → Lower present value of inflation-linked liabilities → Potential \nimprovement in pension funded status. \nCondition: The decline in liability value must exceed losses on pension assets, and the \napplicable liability discount-rate methodology must respond to the yield movement. \nFor broader monetary transmission mechanisms, see the Federal Reserve's analysis of \ninvestment, asset valuation, exchange rates and financing conditions. \nFederal Reserve Board \n5. Conditionality — Under what \ncircumstances do relationships hold? \nCondition \nID \nCondition \nOperator \nClassification"
+  "mechanism_id": "M015",
+  "cause_entity_id": "",
+  "effect_entity_id": "",
+  "mechanism_description": "M015 — Pension liability valuation Higher real discount rates → Lower present value of inflation-linked liabilities → Potential improvement in pension funded status. Condition: The decline in liability value must exceed losses on pension assets, and the applicable liability discount-rate methodology must respond to the yield movement. For broader monetary transmission mechanisms, see the Federal Reserve's analysis of investment, asset valuation, exchange rates and financing conditions. Federal Reserve Board 5. Conditionality — Under what circumstances do relationships hold? Condition ID Condition Operator Classification",
+  "direction": "",
+  "mediators": [],
+  "moderators": [],
+  "necessary_conditions": [],
+  "sufficient_conditions": [],
+  "applicability_conditions": [],
+  "invalidation_conditions": [],
+  "potential_confounders": [],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [
+    "REG001"
+  ],
+  "geographic_scope": "United States",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "source-described"
 }

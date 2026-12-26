@@ -1,11 +1,25 @@
 {
-  "entity_id": "TASK007",
-  "category": "Action",
-  "title": "Which companies face the greatest",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "13.1",
-    "title": "Research priorities"
-  },
-  "source_text": "TASK007 Which companies face the greatest \nrefinancing vulnerability? \nCompany-level debt \nmaturity and hedging \nanalysis \nHigh"
+  "decision_id": "TASK007",
+  "series_id": "DFII30",
+  "investment_hypothesis": "Which companies face the greatest refinancing vulnerability?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [
+    "M012"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Identifies issuers most exposed to refinancing pressure and distinguishes market-rate exposure from company-specific balance-sheet resilience, supporting credit and equity risk research.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Perform company-level debt maturity and hedging analysis; construct refinancing exposure measures and stress-test refinancing costs under alternative real/nominal rate and credit-spread scenarios.",
+  "investment_horizon": "High",
+  "key_risks": [
+    "Data requirement: Company debt maturity schedules; fixed- versus floating-rate debt; coupon costs; refinancing dates; cash and liquidity; interest-rate hedges; credit ratings and spreads; operating cash flow; capital expenditure"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
 }

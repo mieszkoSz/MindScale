@@ -1,11 +1,14 @@
 {
-  "entity_id": "OBS002",
-  "category": "Temporality",
-  "title": "April 2013",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "2.2",
-    "title": "Historical movements"
-  },
-  "source_text": "OBS002 \nApril 2013 \n0.48% \nAccommodative monetary policy"
+  "mechanism_id": "OBS002",
+  "cause": "Historical observation; no causal driver asserted.",
+  "effect": "OBS002 April 2013 0.48% Accommodative monetary policy",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
 }

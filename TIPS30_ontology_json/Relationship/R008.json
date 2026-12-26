@@ -1,11 +1,12 @@
 {
-  "entity_id": "R008",
-  "category": "Relationship",
-  "title": "Breakeven inflation",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "3.1",
-    "title": "Structural and mathematical relationships"
-  },
-  "source_text": "R008 \nBreakeven inflation \nDERIVED_FROM Nominal and real Treasury \nyields \nMathematical"
+  "relationship_id": "R008",
+  "subject": "Breakeven inflation",
+  "predicate": "DERIVED_FROM",
+  "object": "Nominal and real Treasury yields",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
 }

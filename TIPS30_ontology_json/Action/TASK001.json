@@ -1,11 +1,25 @@
 {
-  "entity_id": "TASK001",
-  "category": "Action",
-  "title": "What portion of DFII30 movements",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "13.1",
-    "title": "Research priorities"
-  },
-  "source_text": "TASK001 \nWhat portion of DFII30 movements \noriginates from expected real rates versus \nreal term premiums? \nReal yield-curve and affine \nterm-structure modeling \nCritical"
+  "decision_id": "TASK001",
+  "series_id": "DFII30",
+  "investment_hypothesis": "What portion of DFII30 movements originates from expected real rates versus real term premiums?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [
+    "M001"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Critical for identifying whether long-duration real-yield repricing reflects changes in expected real short rates or compensation for bearing long-term real-rate risk; improves attribution and scenario analysis.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Estimate a real yield-curve decomposition using affine term-structure models; compare model specifications and perform robustness checks across maturities and sample regimes.",
+  "investment_horizon": "Critical",
+  "key_risks": [
+    "Data requirement: DFII30 and real Treasury yields across maturities; real zero-coupon/forward curves; model-implied expected future real short rates; real term-premium estimates; inflation compensation; liquidity controls"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
 }

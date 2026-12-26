@@ -1,11 +1,34 @@
 {
-  "entity_id": "M013",
-  "category": "Causality",
-  "title": "Foreign exchange transmission",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "2",
-    "title": "𝐶(∆𝑦)"
-  },
-  "source_text": "M013 — Foreign exchange transmission \nHigher U.S. real yields relative to foreign real yields → Greater relative attractiveness of U.S. \nassets → Potential capital inflows → Potential dollar appreciation. \nModerators: Hedging costs, exchange-rate expectations, relative economic growth and \nsovereign risk."
+  "mechanism_id": "M013",
+  "cause_entity_id": "",
+  "effect_entity_id": "",
+  "mechanism_description": "M013 — Foreign exchange transmission Higher U.S. real yields relative to foreign real yields → Greater relative attractiveness of U.S. assets → Potential capital inflows → Potential dollar appreciation. Moderators: Hedging costs, exchange-rate expectations, relative economic growth and sovereign risk.",
+  "direction": "",
+  "mediators": [],
+  "moderators": [
+    "Hedging costs, exchange-rate expectations, relative economic growth and",
+    "sovereign risk."
+  ],
+  "necessary_conditions": [],
+  "sufficient_conditions": [],
+  "applicability_conditions": [],
+  "invalidation_conditions": [],
+  "potential_confounders": [],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "United States",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "source-described"
 }

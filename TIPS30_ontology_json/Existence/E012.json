@@ -1,11 +1,15 @@
 {
   "entity_id": "E012",
-  "category": "Existence",
-  "title": "Nominal Treasury",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "1.4",
-    "title": "Foundational ontological entities"
-  },
-  "source_text": "E012 \nNominal Treasury \nyield \nFinancial \nmeasurement \nTreasury yield expressed in nominal \ncurrency terms"
+  "entity_name": "Nominal Treasury yield",
+  "entity_type": "Financial measurement",
+  "parent_class": "Financial measurement",
+  "definition": "Treasury yield expressed in nominal currency terms",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "United States",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
 }

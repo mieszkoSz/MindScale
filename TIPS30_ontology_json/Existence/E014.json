@@ -1,11 +1,15 @@
 {
   "entity_id": "E014",
-  "category": "Existence",
-  "title": "Treasury debt supply Financial",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "1.4",
-    "title": "Foundational ontological entities"
-  },
-  "source_text": "E014 \nTreasury debt supply Financial \nvariable \nQuantity and maturity composition of \ngovernment debt supplied"
+  "entity_name": "Treasury debt supply",
+  "entity_type": "Financial variable",
+  "parent_class": "Financial variable",
+  "definition": "Quantity and maturity composition of government debt supplied",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "United States",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
 }

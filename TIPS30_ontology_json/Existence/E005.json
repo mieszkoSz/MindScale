@@ -1,11 +1,15 @@
 {
   "entity_id": "E005",
-  "category": "Existence",
-  "title": "Treasury Inflation-",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "1.4",
-    "title": "Foundational ontological entities"
-  },
-  "source_text": "E005 \nTreasury Inflation-\nProtected Security \nFinancial \ninstrument \nU.S. government debt indexed to \nconsumer prices"
+  "entity_name": "Treasury Inflation- Protected Security",
+  "entity_type": "Financial instrument",
+  "parent_class": "Financial instrument",
+  "definition": "U.S. government debt indexed to consumer prices",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "United States",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
 }

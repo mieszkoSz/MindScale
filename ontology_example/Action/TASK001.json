@@ -1,0 +1,21 @@
+{
+  "decision_id": "",
+  "series_id": "",
+  "investment_hypothesis": "",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "",
+  "investment_horizon": "",
+  "key_risks": [],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "proposed"
+}

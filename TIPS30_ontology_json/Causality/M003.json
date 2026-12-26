@@ -1,11 +1,42 @@
 {
-  "entity_id": "M003",
-  "category": "Causality",
-  "title": "Government borrowing and debt supply",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "4.1",
-    "title": "Upstream causal mechanisms"
-  },
-  "source_text": "M003 — Government borrowing and debt supply \nCause: Increased supply of long-duration government securities. \nEffect: Potentially higher real term premiums. \n\nTransmission: \nFiscal borrowing requirements → Increased duration supplied to investors → Greater balance-\nsheet and duration absorption requirements → Higher required yields. \nApplicable conditions: \n●​ Net duration supply increases. \n●​ Institutional demand does not increase proportionately. \n●​ The Federal Reserve does not absorb the additional supply. \nPotential opposing effects: Safe-haven demand, foreign reserve accumulation and pension \ndemand. \nIndicative horizon: Days to quarters. \nEpistemological status: THEORETICAL_MECHANISM; empirical attribution requires further \ntesting."
+  "mechanism_id": "M003",
+  "cause_entity_id": "E003",
+  "effect_entity_id": "E009",
+  "mechanism_description": "Fiscal borrowing requirements → Increased duration supplied to investors → Greater balance-sheet and duration absorption requirements → Higher required yields.",
+  "direction": "positive",
+  "mediators": [
+    "Increased duration supplied to investors",
+    "Greater balance-sheet and duration absorption requirements"
+  ],
+  "moderators": [],
+  "necessary_conditions": [
+    "Net duration supply increases.",
+    "Institutional demand does not increase proportionately.",
+    "The Federal Reserve does not absorb the additional supply."
+  ],
+  "sufficient_conditions": [],
+  "applicability_conditions": [
+    "Net duration supply increases.",
+    "Institutional demand does not increase proportionately.",
+    "The Federal Reserve does not absorb the additional supply."
+  ],
+  "invalidation_conditions": [],
+  "potential_confounders": [],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "United States",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "Not identified in source",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "theoretical"
 }

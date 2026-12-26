@@ -1,11 +1,15 @@
 {
   "entity_id": "E018",
-  "category": "Existence",
-  "title": "Quantitative easing",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "1.4",
-    "title": "Foundational ontological entities"
-  },
-  "source_text": "E018 \nQuantitative easing \nMonetary policy Central bank asset purchases"
+  "entity_name": "Quantitative easing",
+  "entity_type": "Monetary policy",
+  "parent_class": "Monetary policy",
+  "definition": "Central bank asset purchases",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
 }

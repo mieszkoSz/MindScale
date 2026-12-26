@@ -1,11 +1,14 @@
 {
-  "entity_id": "RULE003",
-  "category": "Conditionality",
-  "title": "Real yield increase due to productivity",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "5.1",
-    "title": "Conditional inference rules"
-  },
-  "source_text": "RULE003 — Real yield increase due to productivity \nIF DFII30 increases AND productivity expectations improve AND expected corporate cash flows \nincrease sufficiently THEN equity prices may increase despite higher discount rates."
+  "condition_id": "RULE003",
+  "condition_name": "Real yield increase due to productivity",
+  "variable_entity_id": "",
+  "operator": "IF_THEN",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Conditional inference rule",
+  "economic_regime_id": "REG006",
+  "definition": "RULE003 — Real yield increase due to productivity\nIF DFII30 increases AND productivity expectations improve AND expected corporate cash flows\nincrease sufficiently THEN equity prices may increase despite higher discount rates.",
+  "evidence_ids": []
 }

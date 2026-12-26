@@ -1,11 +1,26 @@
 {
-  "entity_id": "TASK003",
-  "category": "Action",
-  "title": "Which equity industries exhibit the",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "13.1",
-    "title": "Research priorities"
-  },
-  "source_text": "TASK003 Which equity industries exhibit the \ngreatest conditional real-rate sensitivity? \nSector return factor \nregressions \nHigh"
+  "decision_id": "TASK003",
+  "series_id": "DFII30",
+  "investment_hypothesis": "Which equity industries exhibit the greatest conditional real-rate sensitivity?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [
+    "M009",
+    "M010"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Identifies heterogeneous industry exposure to real-rate shocks and supports conditional sector-risk assessment without treating statistical exposure as proof of causation.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Estimate sector return factor regressions with real-yield changes, inflation-compensation changes, market returns and credit-spread changes; extend with rolling coefficients and regime interactions.",
+  "investment_horizon": "High",
+  "key_risks": [
+    "Data requirement: Industry and sector total returns; DFII30 changes and levels; inflation compensation/breakevens; broad equity-market returns; credit spreads; earnings or cash-flow measures; regime indicators"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
 }

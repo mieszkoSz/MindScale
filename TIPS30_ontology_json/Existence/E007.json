@@ -1,11 +1,15 @@
 {
   "entity_id": "E007",
-  "category": "Existence",
-  "title": "Federal Reserve",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "1.4",
-    "title": "Foundational ontological entities"
-  },
-  "source_text": "E007 \nFederal Reserve \nCentral bank \nInstitution responsible for U.S. monetary \npolicy"
+  "entity_name": "Federal Reserve",
+  "entity_type": "Central bank",
+  "parent_class": "Central bank",
+  "definition": "Institution responsible for U.S. monetary policy",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "United States",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
 }

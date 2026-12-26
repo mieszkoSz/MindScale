@@ -1,11 +1,23 @@
 {
-  "entity_id": "SC003",
-  "category": "Probability",
-  "title": "Recession",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "8.2",
-    "title": "Conditional scenarios"
-  },
-  "source_text": "SC003 \nRecession \nDecrease, absent \nliquidity disruption \nBond appreciation but \nweaker earnings"
+  "scenario_id": "SC003",
+  "series_id": "DFII30",
+  "scenario_name": "Recession",
+  "originating_shock": "Recession",
+  "shock_magnitude": null,
+  "shock_unit": "",
+  "condition_ids": [],
+  "causal_path_ids": [],
+  "forecast_origin": null,
+  "forecast_horizon": "",
+  "expected_outcome": "SC003\nRecession\nDecrease, absent\nliquidity disruption\nBond appreciation but\nweaker earnings",
+  "expected_value": null,
+  "estimated_probability": null,
+  "lower_bound": null,
+  "upper_bound": null,
+  "probability_method": "Unspecified in source",
+  "assumptions": [],
+  "alternative_outcomes": [],
+  "invalidation_conditions": [],
+  "evidence_ids": [],
+  "model_id": null
 }

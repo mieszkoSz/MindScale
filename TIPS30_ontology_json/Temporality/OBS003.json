@@ -1,11 +1,14 @@
 {
-  "entity_id": "OBS003",
-  "category": "Temporality",
-  "title": "December",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "2.2",
-    "title": "Historical movements"
-  },
-  "source_text": "OBS003 \nDecember \n2013 \n1.61% \nTaper tantrum and policy repricing"
+  "mechanism_id": "OBS003",
+  "cause": "Historical observation; no causal driver asserted.",
+  "effect": "OBS003 December 2013 1.61% Taper tantrum and policy repricing",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
 }

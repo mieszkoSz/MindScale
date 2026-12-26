@@ -1,11 +1,14 @@
 {
-  "entity_id": "EVT005",
-  "category": "Temporality",
-  "title": "2025–2026 Real yield expansion",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "2.3",
-    "title": "Historical economic events"
-  },
-  "source_text": "EVT005 — 2025–2026 Real yield expansion \nObservation: The monthly real yield increased from 2.58% in December 2025 to 3.17% in \nNovember 2026. \nNet change: +59 basis points. \nPotential explanations requiring further verification: \n●​ Changes in long-run growth expectations. \n●​ Higher equilibrium real interest-rate expectations. \n●​ Government borrowing requirements. \n●​ Increased real term premiums. \n●​ Changing institutional demand for long-duration government debt. \nVerification status: Numerical movement verified; causal attribution unresolved. \n2.4 Recommended numerical transformations \nDerived variable \nCalculation \nPurpose \nDaily change \n100 × (Yield today − Yield yesterday) Measure daily repricing in bps \nWeekly change \n100 × (Yield today − Yield 5 trading \ndays ago) \nShort-term momentum \n\nMonthly change \n100 × (Yield today − Yield 21 trading \ndays ago) \nMedium-term repricing \nQuarterly change \n100 × (Yield today − Yield 63 trading \ndays ago) \nRegime identification \nAnnual change \n100 × (Yield today − Yield 252 trading \ndays ago) \nStructural movements \nRolling mean \nMean of preceding N observations \nHistorical benchmark \nRolling volatility \nStandard deviation of daily yield \nchanges \nInterest-rate uncertainty \nRolling z-score \n(Yield − Rolling mean) / Rolling \nstandard deviation \nAbnormal yield levels \nReal curve slope \nDFII30 − DFII10 \nLong-end real yield-curve \nsteepness \nInflation \ncompensation \nDGS30 − DFII30 \nApproximate 30-year \nbreakeven inflation \nHistorical percentile Historical rank / Number of \nobservations \nRelative yield attractiveness \nPercentage changes in the yield itself should not be the primary transformation because real \nyields can approach or cross zero. Basis-point changes are generally more economically \ninterpretable. \n3. Relationships — How are entities \nconnected? \n\n3.1 Structural and mathematical relationships \nID \nSubject \nPredicate \nObject \nType"
+  "mechanism_id": "EVT005",
+  "cause": "The monthly real yield increased from 2.58% in December 2025 to 3.17% in\nNovember 2026.",
+  "effect": "2025–2026 Real yield expansion",
+  "direction": "historical_event",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "historical_descriptive"
 }

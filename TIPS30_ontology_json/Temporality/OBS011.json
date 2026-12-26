@@ -1,11 +1,14 @@
 {
-  "entity_id": "OBS011",
-  "category": "Temporality",
-  "title": "December",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "2.2",
-    "title": "Historical movements"
-  },
-  "source_text": "OBS011 \nDecember \n2025 \n2.58% \nElevated long-term real yields"
+  "mechanism_id": "OBS011",
+  "cause": "Historical observation; no causal driver asserted.",
+  "effect": "OBS011 December 2025 2.58% Elevated long-term real yields",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
 }

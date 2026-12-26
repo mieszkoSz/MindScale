@@ -1,11 +1,15 @@
 {
   "entity_id": "E008",
-  "category": "Existence",
-  "title": "Expected real policy",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "1.4",
-    "title": "Foundational ontological entities"
-  },
-  "source_text": "E008 \nExpected real policy \nrate \nEconomic \nexpectation \nExpected inflation-adjusted short-term \npolicy interest rate"
+  "entity_name": "Expected real policy rate",
+  "entity_type": "Economic expectation",
+  "parent_class": "Economic expectation",
+  "definition": "Expected inflation-adjusted short-term policy interest rate",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
 }

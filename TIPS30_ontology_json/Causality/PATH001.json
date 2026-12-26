@@ -1,11 +1,41 @@
 {
-  "entity_id": "PATH001",
-  "category": "Causality",
-  "title": "Equity valuation transmission",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "5.1",
-    "title": "Conditional inference rules"
-  },
-  "source_text": "PATH001 — Equity valuation transmission \nHigher real yields → Higher real discount rates → Lower discounted cash-flow valuations → \nLower valuation multiples → Potential equity price decline. \n\nRelated mechanisms: M008, M009. Required conditions: C001, C008, C012. Transmission \nhorizon: Immediate to weeks."
+  "mechanism_id": "PATH001",
+  "cause_entity_id": "E002",
+  "effect_entity_id": "",
+  "mechanism_description": "Higher real yields → Higher real discount rates → Lower discounted cash-flow valuations →\nLower valuation multiples → Potential equity price decline.\n\n",
+  "direction": "mixed_or_propagating",
+  "mediators": [
+    "Higher real discount rates",
+    "Lower discounted cash-flow valuations",
+    "Lower valuation multiples"
+  ],
+  "moderators": [],
+  "necessary_conditions": [
+    "C001, C008, C012"
+  ],
+  "sufficient_conditions": [],
+  "applicability_conditions": [
+    "C001",
+    "C008",
+    "C012"
+  ],
+  "invalidation_conditions": [],
+  "potential_confounders": [],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "source-described"
 }

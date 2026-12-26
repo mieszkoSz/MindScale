@@ -1,11 +1,25 @@
 {
-  "entity_id": "REG002",
-  "category": "Probability",
-  "title": "Monetary tightening",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "8.1",
-    "title": "Economic regime classification"
-  },
-  "source_text": "REG002 Monetary tightening \nGenerally increasing \nRising expected real policy rates"
+  "scenario_id": "REG002",
+  "series_id": "DFII30",
+  "scenario_name": "Monetary tightening",
+  "originating_shock": "",
+  "shock_magnitude": null,
+  "shock_unit": "",
+  "condition_ids": [
+    "C005"
+  ],
+  "causal_path_ids": [],
+  "forecast_origin": null,
+  "forecast_horizon": "",
+  "expected_outcome": "REG002 Monetary tightening\nGenerally increasing\nRising expected real policy rates",
+  "expected_value": null,
+  "estimated_probability": null,
+  "lower_bound": null,
+  "upper_bound": null,
+  "probability_method": "Qualitative regime classification; no probability estimated",
+  "assumptions": [],
+  "alternative_outcomes": [],
+  "invalidation_conditions": [],
+  "evidence_ids": [],
+  "model_id": null
 }

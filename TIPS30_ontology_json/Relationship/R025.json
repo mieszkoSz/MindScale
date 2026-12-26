@@ -1,11 +1,12 @@
 {
-  "entity_id": "R025",
-  "category": "Relationship",
-  "title": "Credit spreads",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "3.2",
-    "title": "Economic relationships"
-  },
-  "source_text": "R025 \nCredit spreads \nMODERATES Corporate financing cost \ntransmission \nVariable \nEconomic relationships are theoretical or conditional unless supported by an explicit empirical \nidentification methodology. \n4. Causality — Why is it happening? \n4.1 Upstream causal mechanisms"
+  "relationship_id": "R025",
+  "subject": "Credit spreads",
+  "predicate": "MODERATES",
+  "object": "Corporate financing cost transmission",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "unverified"
 }

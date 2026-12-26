@@ -1,11 +1,14 @@
 {
-  "entity_id": "RULE002",
-  "category": "Conditionality",
-  "title": "Corporate refinancing",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "5.1",
-    "title": "Conditional inference rules"
-  },
-  "source_text": "RULE002 — Corporate refinancing \nIF DFII30 increases AND corporate borrowing rates increase AND debt requires refinancing \nAND the exposure is not adequately hedged THEN corporate interest expense may increase."
+  "condition_id": "RULE002",
+  "condition_name": "Corporate refinancing",
+  "variable_entity_id": "",
+  "operator": "IF_THEN",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Conditional inference rule",
+  "economic_regime_id": "",
+  "definition": "RULE002 — Corporate refinancing\nIF DFII30 increases AND corporate borrowing rates increase AND debt requires refinancing\nAND the exposure is not adequately hedged THEN corporate interest expense may increase.",
+  "evidence_ids": []
 }

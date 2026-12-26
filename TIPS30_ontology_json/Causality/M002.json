@@ -1,11 +1,44 @@
 {
-  "entity_id": "M002",
-  "category": "Causality",
-  "title": "Structural productivity growth",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "4.1",
-    "title": "Upstream causal mechanisms"
-  },
-  "source_text": "M002 — Structural productivity growth \nCause: Sustained improvements in economic productivity. \nEffect: Potentially higher equilibrium real interest rates. \nTransmission: \nProductivity growth → Higher expected returns on productive capital → Higher investment \ndemand → Increased equilibrium real interest rates → Potentially higher long-term real yields. \nModerating factors: \n●​ Household savings behavior. \n●​ Capital intensity of new technologies. \n●​ Demographic trends. \n●​ Expected persistence of productivity gains. \nInvalidation condition: Productivity gains increase savings or reduce financing needs \nsufficiently to offset investment demand. \nIndicative horizon: Quarters to years. \nEpistemological status: THEORETICAL_MECHANISM. \nThe New York Fed's natural-rate models incorporate trend economic growth as one influence on \nthe equilibrium real short-term rate. This does not make DFII30 equivalent to the natural rate. \nnewyorkfed.org"
+  "mechanism_id": "M002",
+  "cause_entity_id": "E016",
+  "effect_entity_id": "",
+  "mechanism_description": "Productivity growth → Higher expected returns on productive capital → Higher investment\ndemand → Increased equilibrium real interest rates → Potentially higher long-term real yields.",
+  "direction": "positive",
+  "mediators": [
+    "Higher expected returns on productive capital",
+    "Higher investment demand",
+    "Increased equilibrium real interest rates"
+  ],
+  "moderators": [
+    "Household savings behavior.",
+    "Capital intensity of new technologies.",
+    "Demographic trends.",
+    "Expected persistence of productivity gains."
+  ],
+  "necessary_conditions": [],
+  "sufficient_conditions": [],
+  "applicability_conditions": [],
+  "invalidation_conditions": [
+    "Productivity gains increase savings or reduce financing needs\nsufficiently to offset investment demand."
+  ],
+  "potential_confounders": [],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [
+    "REG006"
+  ],
+  "geographic_scope": "",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "Not identified in source",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "theoretical"
 }

@@ -1,11 +1,27 @@
 {
-  "entity_id": "TASK009",
-  "category": "Action",
-  "title": "Are real yield shocks more informative",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "13.1",
-    "title": "Research priorities"
-  },
-  "source_text": "TASK009 \nAre real yield shocks more informative \nthan nominal yield shocks for equity \nvaluation? \nComparative multivariate \nregressions \nHigh"
+  "decision_id": "TASK009",
+  "series_id": "DFII30",
+  "investment_hypothesis": "Are real yield shocks more informative than nominal yield shocks for equity valuation?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [
+    "RULE001"
+  ],
+  "supporting_mechanism_ids": [
+    "M009"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Tests whether real-rate shocks provide distinct valuation information beyond nominal yields and inflation compensation, improving discount-rate and equity-risk interpretation.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Estimate comparative multivariate regressions using real-yield and nominal-yield shocks, separately and jointly; evaluate incremental explanatory and out-of-sample predictive power with regime controls.",
+  "investment_horizon": "High",
+  "key_risks": [
+    "Data requirement: Real Treasury yield shocks; nominal Treasury yield shocks; breakeven inflation changes; equity and sector returns; valuation multiples; earnings expectations; market and credit factors"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
 }

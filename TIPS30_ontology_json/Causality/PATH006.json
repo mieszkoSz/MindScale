@@ -1,11 +1,38 @@
 {
-  "entity_id": "PATH006",
-  "category": "Causality",
-  "title": "Monetary easing feedback",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "5.1",
-    "title": "Conditional inference rules"
-  },
-  "source_text": "PATH006 — Monetary easing feedback \nHigher real yields → Tighter financial conditions → Weaker investment and consumption → \nPotentially weaker economic growth and inflation → Greater probability of monetary easing → \nPotential reduction in future real yields. \nPath characteristic: Delayed, potentially self-correcting feedback loop. \n7. Temporality — When does the \nknowledge apply? \n7.1 Methodological history \nDate \nEvent \nOntological significance \nFebruary 22, \n2010 \nIntroduction of 30-year real constant \nmaturity yield \nStart of official DFII30 \nobservations \nDecember 6, \n2021 \nTransition to monotone convex curve \nmethodology \nStatistical methodology break \nFebruary 18, \n2025 \nUpdated Treasury methodology \ndocumentation \nDocumentation and provenance \nupdate \nThe pre-December 2021 observations remain official, but historical models should account for \nthe change in curve-construction methodology. \nU.S. Department of the Treasury \n7.2 Temporal storage requirements \nField \nInterpretation \nobservation_start Date of underlying market observation \n\nobservation_end \nEnd of observation period \nmarket_quote_tim\ne \nApproximate time underlying market quotations were collected \npublication_time \nTime the observation became publicly available \ningestion_time \nTime the database acquired the observation \nvintage_date \nHistorical dataset version \nvalid_from \nStart of a relationship's applicable period \nvalid_to \nEnd of a relationship's applicable period \nrevision_time \nTime an observation or record was revised \ndecision_time \nTimestamp of the investment decision \nThe Treasury typically collects quotations around 3:30 PM Eastern Time and aims to publish \nrates by 6:00 PM Eastern Time. Actual availability can vary. \nU.S. Department of the Treasury \n7.3 Point-in-time integrity requirements \n●​ Preserve original observations and subsequent corrections. \n●​ Do not forward-fill missing observations as if they were actual market quotations. \n●​ Do not use an end-of-day yield in an earlier intraday investment decision. \n●​ Preserve data-provider and publication-time differences. \n●​ Separate historical knowledge from retrospective event explanations. \n●​ Do not backfill the official DFII30 series using unrelated real yield estimates. \n●​ Store model-estimated historical extensions as separate series. \n\n8. Probability and forecasting — What \ncould happen next? \n8.1 Economic regime classification \nRegime \nID \nRegime \nReal yield behavior \nOther characteristics"
+  "mechanism_id": "PATH006",
+  "cause_entity_id": "E002",
+  "effect_entity_id": "E002",
+  "mechanism_description": "Higher real yields → Tighter financial conditions → Weaker investment and consumption →\nPotentially weaker economic growth and inflation → Greater probability of monetary easing →\nPotential reduction in future real yields.\nPath characteristic: Delayed, potentially self-correcting feedback loop.\n7. Temporality — When does the\nknowledge apply?\n7.1 Methodological history\nDate\nEvent\nOntological significance\nFebruary 22,\n2010\nIntroduction of 30-year real constant\nmaturity yield\nStart of official DFII30\nobservations\nDecember 6,\n2021\nTransition to monotone convex curve\nmethodology\nStatistical methodology break\nFebruary 18,\n2025\nUpdated Treasury methodology\ndocumentation\nDocumentation and provenance\nupdate\nThe pre-December 2021 observations remain official, but historical models should account for\nthe change in curve-construction methodology.\nU.S. Department of the Treasury\n7.2 Temporal storage requirements\nField\nInterpretation\nobservation_start Date of underlying market observation\n\nobservation_end\nEnd of observation period\nmarket_quote_tim\ne\nApproximate time underlying market quotations were collected\npublication_time\nTime the observation became publicly available\ningestion_time\nTime the database acquired the observation\nvintage_date\nHistorical dataset version\nvalid_from\nStart of a relationship's applicable period\nvalid_to\nEnd of a relationship's applicable period\nrevision_time\nTime an observation or record was revised\ndecision_time\nTimestamp of the investment decision\nThe Treasury typically collects quotations around 3:30 PM Eastern Time and aims to publish\nrates by 6:00 PM Eastern Time. Actual availability can vary.\nU.S. Department of the Treasury\n7.3 Point-in-time integrity requirements\n● Preserve original observations and subsequent corrections.\n● Do not forward-fill missing observations as if they were actual market quotations.\n● Do not use an end-of-day yield in an earlier intraday investment decision.\n● Preserve data-provider and publication-time differences.\n● Separate historical knowledge from retrospective event explanations.\n● Do not backfill the official DFII30 series using unrelated real yield estimates.\n● Store model-estimated historical extensions as separate series.\n\n8. Probability and forecasting — What\ncould happen next?\n8.1 Economic regime classification\nRegime\nID\nRegime\nReal yield behavior\nOther characteristics",
+  "direction": "mixed_or_propagating",
+  "mediators": [
+    "Tighter financial conditions",
+    "Weaker investment and consumption",
+    "Potentially weaker economic growth and inflation",
+    "Greater probability of monetary easing"
+  ],
+  "moderators": [],
+  "necessary_conditions": [],
+  "sufficient_conditions": [],
+  "applicability_conditions": [],
+  "invalidation_conditions": [],
+  "potential_confounders": [],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [
+    "REG001"
+  ],
+  "geographic_scope": "United States",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "source-described"
 }

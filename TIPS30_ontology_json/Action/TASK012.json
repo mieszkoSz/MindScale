@@ -1,11 +1,28 @@
 {
-  "entity_id": "TASK012",
-  "category": "Action",
-  "title": "What explains the increase in real yields",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "13.1",
-    "title": "Research priorities"
-  },
-  "source_text": "TASK012 What explains the increase in real yields \nduring 2025–2026? \nEvent attribution and term-\npremium decomposition \nCritical \n13.2 Proposed empirical equity sensitivity model \n \n \n𝑅𝑖,𝑡= α𝑖+ β𝑖,𝑟∆𝑦𝑡\n𝑅+ β𝑖,π∆𝐵𝐸𝑡+ β𝑖,𝑚𝑅𝑚,𝑡+ β𝑖,𝑐∆𝐶𝑆𝑡+ ϵ𝑖,𝑡\nWhere: \n●​\n = return of company or industry . \n𝑅𝑖,𝑡\n𝑖\n●​\n = change in 30-year real Treasury yield. \n∆𝑦𝑡\n𝑅\n●​\n = change in inflation compensation. \n∆𝐵𝐸𝑡\n●​\n = broad equity market return. \n𝑅𝑚,𝑡\n●​\n = change in credit spreads. \n∆𝐶𝑆𝑡\n●​\n = estimated real yield exposure coefficient. \nβ𝑖,𝑟\nThis specification can be extended using rolling regressions, regime interaction terms and \nidentified monetary or fiscal shocks. \nThe resulting coefficient represents conditional statistical exposure. It does not automatically \nestablish causation. \n\n14. Final validation \nValidation requirement \nStatus \nOfficial series identifier established \nVerified \nMeasurement methodology established \nVerified \nHistorical observations sourced \nVerified for selected dates \nHistorical events documented \nVerified with qualified causal attribution \nOntological entities identified \nCompleted \nStructural relationships classified \nCompleted \nConditional economic relationships identified \nCompleted \nUpstream and downstream mechanisms \nidentified \nCompleted \nTransmission pathways constructed \nCompleted \nTemporal requirements defined \nCompleted \nConditional scenarios constructed \nCompleted \nIndustry exposures identified \nHypotheses constructed \nCompany-specific sensitivities \nFurther research required \n\nForecast probabilities \nNot estimated \nFull historical dataset analysis \nOutstanding \nMaster workbook integration \nNot performed \nSupporting document downloads \nNot performed \nScope limitation: This research entry follows the supplied ontology framework in a Google \nDocs-ready format. Since the master Excel workbook and existing numerical dataset were not \nsupplied, the identifiers are provisional, historical analysis uses selected verified public \nobservations, and no existing database records have been modified. \n15. Consolidated ontological interpretation \nThe 30-year real Treasury par yield is a market-based measure of the long-duration cost of \ncapital in purchasing-power terms. It connects monetary policy, fiscal borrowing, expected \nproductivity, institutional investment demand, liquidity conditions and asset valuation. \nIts significance does not originate exclusively from whether the yield increases or decreases. \nRather, it originates from the economic mechanism responsible for that movement. \nAn increase driven by productivity improvements carries fundamentally different investment \nimplications from an increase driven by restrictive monetary policy, government debt supply or \nforced asset liquidation. \nAccordingly, an investment intelligence system should reason through the following sequence: \n1.​ Observation: Identify the magnitude and direction of the real yield movement. \n2.​ Attribution: Identify the economic shocks potentially responsible. \n3.​ Decomposition: Separate expected real rates, term premiums and liquidity effects. \n4.​ Conditionality: Determine the prevailing economic regime. \n5.​ Transmission: Identify affected assets, industries and companies. \n6.​ Fundamental analysis: Estimate changes in cash flows and financing costs. \n7.​ Valuation: Determine whether these changes are reflected in market prices. \n8.​ Decision: Formulate a conditional investment hypothesis incorporating uncertainty and \nportfolio constraints. \n\nThe ultimate analytical objective is not simply to forecast interest rates, but to \nunderstand how changes in the price of long-term capital reshape the allocation of \neconomic resources and the prospective returns of financial assets."
+  "decision_id": "TASK012",
+  "series_id": "DFII30",
+  "investment_hypothesis": "What explains the increase in real yields during 2025–2026?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [
+    "M002",
+    "M003",
+    "M006",
+    "M007"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Critical for explaining the recent long-end real-yield repricing, distinguishing structural growth or equilibrium-rate changes from fiscal, liquidity and risk-premium effects, and informing forward-looking scenarios.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Perform event attribution and real term-premium decomposition over 2025–2026; combine model-based decomposition with event studies and robustness checks for growth, fiscal supply, liquidity and investor-demand channels.",
+  "investment_horizon": "Critical",
+  "key_risks": [
+    "Data requirement: DFII30 and real yields across maturities; expected real-rate and real term-premium decompositions; Treasury issuance and net duration supply; productivity and growth data; inflation expectations; TIPS liquidity and institutional-demand indicators; policy expectations"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
 }

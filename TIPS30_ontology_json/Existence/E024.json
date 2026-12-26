@@ -1,11 +1,15 @@
 {
   "entity_id": "E024",
-  "category": "Existence",
-  "title": "Fiscal deficit",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "1.4",
-    "title": "Foundational ontological entities"
-  },
-  "source_text": "E024 \nFiscal deficit \nFiscal variable \nGovernment expenditures exceeding \nrevenues"
+  "entity_name": "Fiscal deficit",
+  "entity_type": "Fiscal variable",
+  "parent_class": "Fiscal variable",
+  "definition": "Government expenditures exceeding revenues",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
 }

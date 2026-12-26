@@ -1,11 +1,13 @@
 {
-  "entity_id": "EV005",
-  "category": "Evidence",
-  "title": "EV005",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "11.2",
-    "title": "Evidence records"
-  },
-  "source_text": "EV005"
+  "evidence_id": "EV005",
+  "document_id": "DOC008",
+  "source_location": "Evidence records",
+  "claim": "Trend growth contributes to estimates of equilibrium real interest rates Term-premium changes contributed to the",
+  "claim_type": "Model-based evidence",
+  "relevant_entity_ids": [],
+  "relevant_mechanism_ids": [],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [],
+  "verification_status": "as-classified-in-source"
 }

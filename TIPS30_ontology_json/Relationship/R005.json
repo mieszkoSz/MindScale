@@ -1,11 +1,12 @@
 {
-  "entity_id": "R005",
-  "category": "Relationship",
-  "title": "U.S. Treasury",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "3.1",
-    "title": "Structural and mathematical relationships"
-  },
-  "source_text": "R005 \nU.S. Treasury \nISSUES \nTIPS \nContractual"
+  "relationship_id": "R005",
+  "subject": "U.S. Treasury",
+  "predicate": "ISSUES",
+  "object": "TIPS",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
 }

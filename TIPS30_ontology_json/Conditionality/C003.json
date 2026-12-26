@@ -1,11 +1,14 @@
 {
-  "entity_id": "C003",
-  "category": "Conditionality",
-  "title": "Real yield is positive",
-  "source_document": "30Y real Treasury par yield.pdf",
-  "source_section": {
-    "id": "2",
-    "title": "𝐶(∆𝑦)"
-  },
-  "source_text": "C003 \nReal yield is positive \nGREATER_THAN 0 Market state"
+  "condition_id": "C003",
+  "condition_name": "Real yield is positive",
+  "variable_entity_id": "",
+  "operator": "GREATER_THAN",
+  "threshold_value": 0.0,
+  "threshold_unit": "Market",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Market state",
+  "economic_regime_id": "",
+  "definition": "C003\nReal yield is positive\nGREATER_THAN 0 Market state",
+  "evidence_ids": []
 }
