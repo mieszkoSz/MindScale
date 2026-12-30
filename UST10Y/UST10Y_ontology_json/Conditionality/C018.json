@@ -1,0 +1,14 @@
+{
+  "condition_id": "C018",
+  "condition_name": "Growth expectations are weakening",
+  "variable_entity_id": "",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Macroeconomic condition",
+  "economic_regime_id": "",
+  "definition": "C018: Growth expectations are weakening",
+  "evidence_ids": []
+}

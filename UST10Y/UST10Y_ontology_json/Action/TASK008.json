@@ -1,0 +1,29 @@
+{
+  "decision_id": "TASK008",
+  "series_id": "UST10Y",
+  "investment_hypothesis": "How do foreign relative yields and FX-hedging costs affect foreign demand for Treasuries?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [
+    "M008"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Improves global demand attribution and helps distinguish relative-value flows from safe-haven demand.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Estimate cross-border allocation relationships with currency-hedging costs and global risk controls.",
+  "investment_horizon": "Medium",
+  "key_risks": [
+    "Data requirement: Bund/JGB/gilt yields",
+    "Data requirement: FX forwards and cross-currency basis",
+    "Data requirement: FX-hedged Treasury returns",
+    "Data requirement: TIC holdings and flows",
+    "Data requirement: DGS10"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
+}

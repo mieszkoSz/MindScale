@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R013",
+  "subject": "UST10Y",
+  "predicate": "INFLUENCED_BY",
+  "object": "inflation-risk compensation",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

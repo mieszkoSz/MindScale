@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_ust10y_concept",
+  "entity_name": "10-year nominal Treasury yield",
+  "entity_type": "FINANCIAL_CONCEPT",
+  "parent_class": "UST10Y ontology",
+  "definition": "Nominal annualized yield at the 10-year point of the U.S. Treasury curve.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_ust10y_concept"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

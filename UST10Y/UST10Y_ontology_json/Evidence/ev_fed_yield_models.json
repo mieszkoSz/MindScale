@@ -1,0 +1,18 @@
+{
+  "evidence_id": "ev_fed_yield_models",
+  "document_id": "ev_fed_yield_models",
+  "source_location": "UST10Y Macro Ontology, Initial evidence register",
+  "claim": "Nominal / TIPS curves, breakevens and model overview",
+  "claim_type": "source_register",
+  "relevant_entity_ids": [
+    "ent_breakeven",
+    "ent_term_premium"
+  ],
+  "relevant_mechanism_ids": [],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [
+    "Staff research product; may be revised"
+  ],
+  "verification_status": "source-listed"
+}

@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_qt",
+  "entity_name": "Quantitative tightening",
+  "entity_type": "MONETARY_POLICY_TOOL",
+  "parent_class": "UST10Y ontology",
+  "definition": "Reduction / runoff of central-bank securities holdings.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_qt"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

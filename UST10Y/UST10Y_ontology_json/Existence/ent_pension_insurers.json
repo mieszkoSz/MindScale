@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_pension_insurers",
+  "entity_name": "Pension funds and insurers",
+  "entity_type": "INVESTOR_CLASS",
+  "parent_class": "UST10Y ontology",
+  "definition": "Long-duration investors with liability-matching demand.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_pension_insurers"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

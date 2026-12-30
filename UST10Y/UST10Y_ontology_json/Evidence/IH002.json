@@ -1,0 +1,13 @@
+{
+  "evidence_id": "IH002",
+  "document_id": "",
+  "source_location": "UST10Y evaluation tracker",
+  "claim": "inv_ust10y_real_rate_growth",
+  "claim_type": "investment_hypothesis",
+  "relevant_entity_ids": [],
+  "relevant_mechanism_ids": [],
+  "evidence_direction": "hypothesized",
+  "research_methodology": "Investment hypothesis",
+  "limitations": [],
+  "verification_status": "pending review"
+}

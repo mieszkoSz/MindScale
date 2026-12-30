@@ -1,0 +1,31 @@
+{
+  "decision_id": "TASK001",
+  "series_id": "UST10Y",
+  "investment_hypothesis": "What share of UST10Y movements is attributable to expected short rates versus nominal term premium?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [
+    "M001",
+    "M004"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Core attribution question: separates policy-path repricing from compensation for duration and uncertainty.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Compare ACM, Kim-Wright and other available decompositions by vintage and regime; test robustness and model disagreement.",
+  "investment_horizon": "Critical",
+  "key_risks": [
+    "Data requirement: DGS10",
+    "Data requirement: ACM term premium",
+    "Data requirement: Kim-Wright estimates",
+    "Data requirement: CR decomposition",
+    "Data requirement: OIS/fed-funds futures",
+    "Data requirement: survey expectations"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
+}

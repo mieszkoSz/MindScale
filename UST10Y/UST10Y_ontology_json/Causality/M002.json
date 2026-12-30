@@ -1,0 +1,47 @@
+{
+  "mechanism_id": "M002",
+  "cause_entity_id": "ent_growth",
+  "effect_entity_id": "ent_expected_short_rates",
+  "mechanism_description": "Productivity / expected returns → investment demand and neutral real-rate expectations → expected real short rates → nominal yield.",
+  "direction": "positive",
+  "mediators": [],
+  "moderators": [
+    "Savings preferences",
+    "demographics",
+    "global capital flows",
+    "fiscal policy",
+    "risk aversion."
+  ],
+  "necessary_conditions": [
+    "Growth improvement is persistent and not fully offset by lower inflation or a more dovish policy path."
+  ],
+  "sufficient_conditions": [],
+  "applicability_conditions": [
+    "Growth improvement is persistent and not fully offset by lower inflation or a more dovish policy path."
+  ],
+  "invalidation_conditions": [
+    "Productivity disappointment, recession risk, excess saving or safe-haven demand."
+  ],
+  "potential_confounders": [
+    "Alternative explanations and identification risk are listed in source text."
+  ],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "United States",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [
+    "Productivity disappointment, recession risk, excess saving or safe-haven demand."
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "`THEORETICAL_MECHANISM`; long-run neutral-rate estimates are uncertain."
+}

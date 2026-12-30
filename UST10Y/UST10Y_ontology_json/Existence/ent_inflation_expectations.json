@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_inflation_expectations",
+  "entity_name": "Expected inflation",
+  "entity_type": "EXPECTATION_VARIABLE",
+  "parent_class": "UST10Y ontology",
+  "definition": "Expected future price inflation over a specified horizon.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_inflation_expectations"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

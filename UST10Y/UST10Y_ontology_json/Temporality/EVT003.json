@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "EVT003",
+  "cause": "Repricing of expected asset purchases and duration risk",
+  "effect": "Examine announcement windows, forward rates and term-premium estimates.",
+  "direction": "historical_event",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "research_anchor"
+}

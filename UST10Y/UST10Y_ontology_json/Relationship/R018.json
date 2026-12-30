@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R018",
+  "subject": "Foreign relative yields and FX-hedging costs",
+  "predicate": "INFLUENCE",
+  "object": "Treasury demand",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

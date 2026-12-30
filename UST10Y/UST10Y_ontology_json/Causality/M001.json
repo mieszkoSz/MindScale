@@ -1,0 +1,53 @@
+{
+  "mechanism_id": "M001",
+  "cause_entity_id": "ent_bls",
+  "effect_entity_id": "ent_expected_short_rates",
+  "mechanism_description": "Data / communication → expected policy reaction function → OIS / futures / forward rates → Treasury curve.",
+  "direction": "positive",
+  "mediators": [
+    "Expected federal funds rate",
+    "OIS curve",
+    "1y1y / 5y5y forwards",
+    "expected neutral rate."
+  ],
+  "moderators": [
+    "Fed credibility",
+    "inflation persistence",
+    "labor-market slack",
+    "financial stability",
+    "policy reaction function",
+    "starting policy stance."
+  ],
+  "necessary_conditions": [
+    "News changes the expected policy path rather than merely confirming what was priced."
+  ],
+  "sufficient_conditions": [],
+  "applicability_conditions": [
+    "News changes the expected policy path rather than merely confirming what was priced."
+  ],
+  "invalidation_conditions": [
+    "Growth collapse, disinflation, financial stress or dovish Fed reaction."
+  ],
+  "potential_confounders": [
+    "Alternative explanations and identification risk are listed in source text."
+  ],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "Often immediate market repricing; real-economy transmission takes quarters.",
+  "applicable_regimes": [],
+  "geographic_scope": "United States",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [
+    "Growth collapse, disinflation, financial stress or dovish Fed reaction."
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "`THEORETICAL_MECHANISM`; event-study evidence can identify specific announcement effects."
+}

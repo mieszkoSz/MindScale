@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R005",
+  "subject": "UST10Y",
+  "predicate": "REPRESENTS",
+  "object": "the 10-year point on the nominal Treasury curve",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
+}

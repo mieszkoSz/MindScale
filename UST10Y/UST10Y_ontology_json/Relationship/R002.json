@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R002",
+  "subject": "DGS10",
+  "predicate": "MEASURES",
+  "object": "the nominal 10-year constant-maturity yield",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

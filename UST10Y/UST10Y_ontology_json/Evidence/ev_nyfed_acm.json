@@ -1,0 +1,22 @@
+{
+  "evidence_id": "ev_nyfed_acm",
+  "document_id": "ev_nyfed_acm",
+  "source_location": "UST10Y Macro Ontology, Initial evidence register",
+  "claim": "ACM expected-rate / term-premium estimates",
+  "claim_type": "source_register",
+  "relevant_entity_ids": [
+    "ent_term_premium",
+    "ent_real_term_premium",
+    "ent_expected_short_rates"
+  ],
+  "relevant_mechanism_ids": [
+    "M004",
+    "M001"
+  ],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [
+    "Model estimates, not official observed components"
+  ],
+  "verification_status": "source-listed"
+}

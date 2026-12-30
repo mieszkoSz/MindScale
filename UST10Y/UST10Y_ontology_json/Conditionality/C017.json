@@ -1,0 +1,14 @@
+{
+  "condition_id": "C017",
+  "condition_name": "Credit spreads are widening",
+  "variable_entity_id": "",
+  "operator": "",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Credit condition",
+  "economic_regime_id": "",
+  "definition": "C017: Credit spreads are widening",
+  "evidence_ids": []
+}

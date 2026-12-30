@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_housing",
+  "entity_name": "U.S. housing activity",
+  "entity_type": "ECONOMIC_SECTOR",
+  "parent_class": "UST10Y ontology",
+  "definition": "Housing demand, construction, transactions and residential investment.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_housing"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

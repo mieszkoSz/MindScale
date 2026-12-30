@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_safe_haven",
+  "entity_name": "Safe-haven demand",
+  "entity_type": "MARKET_STATE",
+  "parent_class": "UST10Y ontology",
+  "definition": "Demand for liquid high-quality assets during risk-off episodes.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_safe_haven"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

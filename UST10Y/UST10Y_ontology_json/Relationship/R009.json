@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R009",
+  "subject": "UST10Y",
+  "predicate": "CORRELATES_WITH",
+  "object": "DFII10 real Treasury yield",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
+}

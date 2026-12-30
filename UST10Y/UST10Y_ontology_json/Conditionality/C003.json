@@ -1,0 +1,14 @@
+{
+  "condition_id": "C003",
+  "condition_name": "Expected inflation is increasing",
+  "variable_entity_id": "",
+  "operator": "INCREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Inflation condition",
+  "economic_regime_id": "",
+  "definition": "C003: Expected inflation is increasing",
+  "evidence_ids": []
+}

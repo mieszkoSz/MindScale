@@ -1,0 +1,32 @@
+{
+  "decision_id": "TASK002",
+  "series_id": "UST10Y",
+  "investment_hypothesis": "How robust is the real-yield plus inflation-compensation decomposition across curve conventions and models?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [
+    "M002",
+    "M003",
+    "M004"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Prevents treating breakeven inflation as pure expected inflation and improves interpretation of nominal-yield shocks.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Compare matched-maturity market measures and model decompositions; document liquidity and inflation-risk-premium caveats.",
+  "investment_horizon": "High",
+  "key_risks": [
+    "Data requirement: DGS10",
+    "Data requirement: DFII10",
+    "Data requirement: T10YIE",
+    "Data requirement: inflation swaps",
+    "Data requirement: survey inflation expectations",
+    "Data requirement: liquidity measures"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
+}

@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_bank_lending",
+  "entity_name": "Bank lending conditions",
+  "entity_type": "FINANCIAL_CONDITION",
+  "parent_class": "UST10Y ontology",
+  "definition": "Availability and price of credit to households and firms.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_bank_lending"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

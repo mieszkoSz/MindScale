@@ -1,0 +1,14 @@
+{
+  "condition_id": "C008",
+  "condition_name": "Net duration supply to private investors is increasing",
+  "variable_entity_id": "",
+  "operator": "INCREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Fiscal condition",
+  "economic_regime_id": "",
+  "definition": "C008: Net duration supply to private investors is increasing",
+  "evidence_ids": []
+}

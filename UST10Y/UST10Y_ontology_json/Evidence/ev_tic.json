@@ -1,0 +1,19 @@
+{
+  "evidence_id": "ev_tic",
+  "document_id": "ev_tic",
+  "source_location": "UST10Y Macro Ontology, Initial evidence register",
+  "claim": "Foreign holdings and cross-border portfolio data",
+  "claim_type": "source_register",
+  "relevant_entity_ids": [
+    "ent_global_rates"
+  ],
+  "relevant_mechanism_ids": [
+    "M008"
+  ],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [
+    "Holdings and flows do not identify investor motivation"
+  ],
+  "verification_status": "source-listed"
+}

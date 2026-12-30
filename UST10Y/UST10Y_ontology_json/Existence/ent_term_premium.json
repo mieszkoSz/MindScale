@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_term_premium",
+  "entity_name": "10-year term premium",
+  "entity_type": "MODEL_ESTIMATED_VARIABLE",
+  "parent_class": "UST10Y ontology",
+  "definition": "Compensation for bearing long-duration interest-rate risk, as defined by a model.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_term_premium"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

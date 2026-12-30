@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R021",
+  "subject": "Credit spreads MODERATE Treasury benchmark transmission to corporate yields",
+  "predicate": "MODERATES",
+  "object": "",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

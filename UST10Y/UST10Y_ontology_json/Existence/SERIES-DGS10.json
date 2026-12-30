@@ -1,0 +1,26 @@
+{
+  "entity_id": "SERIES-DGS10",
+  "entity_name": "DGS10",
+  "entity_type": "MACRO_FINANCIAL_SERIES",
+  "parent_class": "UST10Y macro-financial series",
+  "definition": "Daily nominal 10-year constant-maturity Treasury yield.",
+  "alternative_names": [
+    "UST10Y"
+  ],
+  "external_identifiers": [
+    "DGS10",
+    "UST10Y"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "DGS2",
+    "DGS5",
+    "DGS30",
+    "DFII10",
+    "T10YIE"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "source-defined"
+}

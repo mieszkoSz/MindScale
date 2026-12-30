@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_primary_dealers",
+  "entity_name": "Primary dealers",
+  "entity_type": "MARKET_INTERMEDIARY",
+  "parent_class": "UST10Y ontology",
+  "definition": "Dealers that intermediate Treasury issuance and secondary-market liquidity.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_primary_dealers"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

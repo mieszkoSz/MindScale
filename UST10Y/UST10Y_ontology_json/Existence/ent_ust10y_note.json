@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_ust10y_note",
+  "entity_name": "10-year Treasury note",
+  "entity_type": "FINANCIAL_INSTRUMENT_CLASS",
+  "parent_class": "UST10Y ontology",
+  "definition": "Marketable U.S. Treasury note with ten-year original maturity.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_ust10y_note"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

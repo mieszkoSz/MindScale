@@ -1,0 +1,18 @@
+{
+  "evidence_id": "ev_treasury_curve_method",
+  "document_id": "ev_treasury_curve_method",
+  "source_location": "UST10Y Macro Ontology, Initial evidence register",
+  "claim": "Curve construction and input quote methodology",
+  "claim_type": "source_register",
+  "relevant_entity_ids": [
+    "ent_oil",
+    "ent_housing"
+  ],
+  "relevant_mechanism_ids": [],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [
+    "Fitted curve; not a direct transaction yield"
+  ],
+  "verification_status": "source-listed"
+}

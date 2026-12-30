@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "EVT001",
+  "cause": "---",
+  "effect": "---",
+  "direction": "historical_event",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "research_anchor"
+}

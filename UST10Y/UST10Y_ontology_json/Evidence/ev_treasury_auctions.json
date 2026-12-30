@@ -1,0 +1,17 @@
+{
+  "evidence_id": "ev_treasury_auctions",
+  "document_id": "ev_treasury_auctions",
+  "source_location": "UST10Y Macro Ontology, Initial evidence register",
+  "claim": "Auction supply, security terms, yields and demand metrics",
+  "claim_type": "source_register",
+  "relevant_entity_ids": [],
+  "relevant_mechanism_ids": [
+    "M009"
+  ],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [
+    "Auction results do not alone identify secondary-market causal impact"
+  ],
+  "verification_status": "source-listed"
+}

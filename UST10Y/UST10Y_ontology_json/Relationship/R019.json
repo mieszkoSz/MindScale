@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R019",
+  "subject": "UST10Y",
+  "predicate": "INFLUENCES",
+  "object": "mortgage and corporate benchmark borrowing rates",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
+}

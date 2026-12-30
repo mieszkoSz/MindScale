@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_fomc",
+  "entity_name": "Federal Open Market Committee",
+  "entity_type": "POLICY_BODY",
+  "parent_class": "UST10Y ontology",
+  "definition": "Sets the target range for the federal funds rate and communicates policy guidance.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_fomc"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

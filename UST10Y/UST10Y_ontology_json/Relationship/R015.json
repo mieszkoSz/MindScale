@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R015",
+  "subject": "Treasury auction demand",
+  "predicate": "INFLUENCES",
+  "object": "secondary-market yields",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

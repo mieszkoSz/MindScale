@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_ust10y_par_point",
+  "entity_name": "10-year par curve point",
+  "entity_type": "CURVE_POINT",
+  "parent_class": "UST10Y ontology",
+  "definition": "Interpolated par yield at exactly ten years to maturity.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_ust10y_par_point"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R023",
+  "subject": "Growth expectations",
+  "predicate": "CONFOUNDS",
+  "object": "the relationship between UST10Y and risk assets",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

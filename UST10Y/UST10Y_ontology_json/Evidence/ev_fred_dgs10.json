@@ -1,0 +1,19 @@
+{
+  "evidence_id": "ev_fred_dgs10",
+  "document_id": "ev_fred_dgs10",
+  "source_location": "UST10Y Macro Ontology, Initial evidence register",
+  "claim": "Series identity, frequency, units, latest observation and provenance",
+  "claim_type": "source_register",
+  "relevant_entity_ids": [
+    "SERIES-DGS10",
+    "ent_ust10y_series",
+    "ent_fred"
+  ],
+  "relevant_mechanism_ids": [],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [
+    "FRED is distributor; underlying source is Federal Reserve H.15"
+  ],
+  "verification_status": "source-listed"
+}

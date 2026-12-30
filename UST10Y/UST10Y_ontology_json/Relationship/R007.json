@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R007",
+  "subject": "Nominal 10Y yield",
+  "predicate": "APPROXIMATELY_EQUALS",
+  "object": "expected average future short rates plus term premium",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "disproved"
+}

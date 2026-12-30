@@ -1,0 +1,32 @@
+{
+  "decision_id": "TASK005",
+  "series_id": "UST10Y",
+  "investment_hypothesis": "How do inflation surprises and inflation persistence affect nominal 10-year yields?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [
+    "M003",
+    "M010"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Clarifies the inflation channel and the conditions under which nominal yields respond.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Estimate high-frequency and daily event responses; distinguish transitory supply shocks from persistent demand inflation.",
+  "investment_horizon": "High",
+  "key_risks": [
+    "Data requirement: CPI/PCE releases",
+    "Data requirement: timestamped consensus",
+    "Data requirement: DGS10",
+    "Data requirement: DFII10",
+    "Data requirement: T10YIE",
+    "Data requirement: inflation swaps",
+    "Data requirement: survey expectations"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
+}

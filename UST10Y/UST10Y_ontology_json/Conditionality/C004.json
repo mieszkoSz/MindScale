@@ -1,0 +1,14 @@
+{
+  "condition_id": "C004",
+  "condition_name": "Inflation expectations remain anchored",
+  "variable_entity_id": "",
+  "operator": "",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Inflation condition",
+  "economic_regime_id": "",
+  "definition": "C004: Inflation expectations remain anchored",
+  "evidence_ids": []
+}

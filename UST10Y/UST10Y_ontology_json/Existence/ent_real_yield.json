@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_real_yield",
+  "entity_name": "10-year real Treasury yield",
+  "entity_type": "MARKET_YIELD",
+  "parent_class": "UST10Y ontology",
+  "definition": "Yield on inflation-indexed Treasury curve at 10-year maturity.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_real_yield"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

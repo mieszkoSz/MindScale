@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_qe",
+  "entity_name": "Quantitative easing",
+  "entity_type": "MONETARY_POLICY_TOOL",
+  "parent_class": "UST10Y ontology",
+  "definition": "Central-bank purchases of longer-term assets that can affect duration supply and term premiums.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_qe"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_corporate_spreads",
+  "entity_name": "Corporate credit spreads",
+  "entity_type": "CREDIT_MARKET_VARIABLE",
+  "parent_class": "UST10Y ontology",
+  "definition": "Yield premium of corporate debt over comparable government benchmarks.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_corporate_spreads"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

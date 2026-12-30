@@ -1,0 +1,31 @@
+{
+  "decision_id": "TASK009",
+  "series_id": "UST10Y",
+  "investment_hypothesis": "Which industries and issuers have the greatest conditional exposure to UST10Y changes?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [
+    "M004",
+    "M005"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Maps benchmark-rate transmission to actual financing, valuation and cash-flow exposures without assuming uniform sensitivity.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Estimate sector and issuer exposures controlling for growth, inflation, credit spreads and equity risk premium; analyze refinancing schedules.",
+  "investment_horizon": "High",
+  "key_risks": [
+    "Data requirement: Industry returns",
+    "Data requirement: corporate debt maturity schedules",
+    "Data requirement: fixed/floating debt",
+    "Data requirement: credit spreads",
+    "Data requirement: mortgage rates",
+    "Data requirement: earnings and valuation data"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
+}

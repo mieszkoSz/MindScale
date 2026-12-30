@@ -1,0 +1,21 @@
+{
+  "evidence_id": "ev_treasury_financing",
+  "document_id": "ev_treasury_financing",
+  "source_location": "UST10Y Macro Ontology, Initial evidence register",
+  "claim": "Debt-management objective, issuance and refunding context",
+  "claim_type": "source_register",
+  "relevant_entity_ids": [
+    "ent_us_govt_debt",
+    "ent_primary_dealers",
+    "ent_congress"
+  ],
+  "relevant_mechanism_ids": [
+    "M005"
+  ],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [
+    "Policy announcements are not causal estimates"
+  ],
+  "verification_status": "source-listed"
+}

@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R001",
+  "subject": "UST10Y",
+  "predicate": "IS_A",
+  "object": "nominal Treasury constant-maturity yield",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

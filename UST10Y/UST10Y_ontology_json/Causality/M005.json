@@ -1,0 +1,54 @@
+{
+  "mechanism_id": "M005",
+  "cause_entity_id": "ent_primary_dealers",
+  "effect_entity_id": "ent_real_term_premium",
+  "mechanism_description": "Treasury borrowing plan → coupon / duration supply → private-sector absorption and dealer intermediation → clearing price and yield.",
+  "direction": "positive",
+  "mediators": [
+    "Quarterly refunding",
+    "auction sizes",
+    "net marketable borrowing",
+    "weighted-average maturity",
+    "SOMA runoff / reinvestment."
+  ],
+  "moderators": [
+    "Investor demand elasticity",
+    "foreign demand",
+    "Fed holdings",
+    "issuance composition",
+    "economic outlook",
+    "Treasury cash balance."
+  ],
+  "necessary_conditions": [
+    "Additional duration must be absorbed by price-sensitive investors; demand may offset supply."
+  ],
+  "sufficient_conditions": [],
+  "applicability_conditions": [
+    "Additional duration must be absorbed by price-sensitive investors; demand may offset supply."
+  ],
+  "invalidation_conditions": [
+    "Strong domestic / foreign demand, bill-heavy issuance, QE, safe-haven demand."
+  ],
+  "potential_confounders": [
+    "Alternative explanations and identification risk are listed in source text."
+  ],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "United States",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [
+    "Strong domestic / foreign demand, bill-heavy issuance, QE, safe-haven demand."
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "`THEORETICAL_MECHANISM`; empirical estimates are regime-dependent. A deficit increase does not mechanically imply a yield increase."
+}

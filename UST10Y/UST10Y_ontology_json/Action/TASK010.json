@@ -1,0 +1,34 @@
+{
+  "decision_id": "TASK010",
+  "series_id": "UST10Y",
+  "investment_hypothesis": "Are UST10Y relationships stable across monetary, inflation, fiscal and market-liquidity regimes?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [
+    "M001",
+    "M003",
+    "M004",
+    "M005",
+    "M007"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Prevents extrapolating historical relationships across materially different market regimes.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Use rolling estimates, structural-break tests and regime-interaction models; preserve model vintages and alternative explanations.",
+  "investment_horizon": "Critical",
+  "key_risks": [
+    "Data requirement: DGS10",
+    "Data requirement: macro data vintages",
+    "Data requirement: term-premium models",
+    "Data requirement: issuance",
+    "Data requirement: liquidity indicators",
+    "Data requirement: regime labels"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
+}

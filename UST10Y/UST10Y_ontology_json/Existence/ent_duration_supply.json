@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_duration_supply",
+  "entity_name": "Net duration supply to private investors",
+  "entity_type": "MARKET_SUPPLY_VARIABLE",
+  "parent_class": "UST10Y ontology",
+  "definition": "Duration risk the non-central-bank sector must absorb after issuance, redemptions and official holdings.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_duration_supply"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

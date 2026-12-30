@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R017",
+  "subject": "Safe-haven demand",
+  "predicate": "INFLUENCES",
+  "object": "Treasury prices and yields",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
+}

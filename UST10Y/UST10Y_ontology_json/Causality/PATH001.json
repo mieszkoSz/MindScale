@@ -1,0 +1,40 @@
+{
+  "mechanism_id": "PATH001",
+  "cause_entity_id": "ent_inflation_risk_premium",
+  "effect_entity_id": "",
+  "mechanism_description": "Inflation surprise → inflation persistence expectations → expected policy path / inflation risk premium → nominal 10Y yield",
+  "direction": "raising",
+  "mediators": [
+    "inflation persistence expectations",
+    "expected policy path / inflation risk premium"
+  ],
+  "moderators": [
+    "Credibility, persistence, demand conditions"
+  ],
+  "necessary_conditions": [
+    "Credibility, persistence, demand conditions"
+  ],
+  "sufficient_conditions": [],
+  "applicability_conditions": [
+    "Credibility, persistence, demand conditions"
+  ],
+  "invalidation_conditions": [],
+  "potential_confounders": [],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "United States",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "source-transmission-path"
+}

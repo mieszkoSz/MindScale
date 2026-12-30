@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_usd_fx",
+  "entity_name": "Broad U.S. dollar index",
+  "entity_type": "FX_INDEX",
+  "parent_class": "UST10Y ontology",
+  "definition": "Dollar exchange value; affected by relative expected rates and risk conditions.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_usd_fx"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

@@ -1,0 +1,14 @@
+{
+  "condition_id": "C014",
+  "condition_name": "Mortgage convexity hedging flows are material",
+  "variable_entity_id": "",
+  "operator": "",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Market condition",
+  "economic_regime_id": "",
+  "definition": "C014: Mortgage convexity hedging flows are material",
+  "evidence_ids": []
+}

@@ -1,0 +1,32 @@
+{
+  "decision_id": "TASK004",
+  "series_id": "UST10Y",
+  "investment_hypothesis": "Under what conditions do Treasury auction tails predict persistent secondary-market yield changes?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [
+    "M009",
+    "M012"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Improves assessment of Treasury market absorption and separates temporary concessions from durable repricing.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Build auction event windows; distinguish announcement, auction and post-auction effects; control for concurrent macro news.",
+  "investment_horizon": "High",
+  "key_risks": [
+    "Data requirement: Auction results",
+    "Data requirement: when-issued yields",
+    "Data requirement: auction tails",
+    "Data requirement: bid-to-cover",
+    "Data requirement: dealer allotments",
+    "Data requirement: secondary-market yields",
+    "Data requirement: repo and liquidity indicators"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
+}

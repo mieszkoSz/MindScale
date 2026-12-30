@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_ust10y_series",
+  "entity_name": "UST10Y / DGS10",
+  "entity_type": "MACRO_FINANCIAL_SERIES",
+  "parent_class": "UST10Y ontology",
+  "definition": "Daily nominal 10-year constant-maturity Treasury yield series.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_ust10y_series"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

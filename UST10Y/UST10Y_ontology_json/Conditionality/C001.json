@@ -1,0 +1,14 @@
+{
+  "condition_id": "C001",
+  "condition_name": "UST10Y is increasing",
+  "variable_entity_id": "ent_ust10y_series",
+  "operator": "INCREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Market state",
+  "economic_regime_id": "",
+  "definition": "C001: UST10Y is increasing",
+  "evidence_ids": []
+}

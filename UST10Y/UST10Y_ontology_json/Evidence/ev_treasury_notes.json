@@ -1,0 +1,19 @@
+{
+  "evidence_id": "ev_treasury_notes",
+  "document_id": "ev_treasury_notes",
+  "source_location": "UST10Y Macro Ontology, Initial evidence register",
+  "claim": "Ten-year note terms, coupon payments and issuance",
+  "claim_type": "source_register",
+  "relevant_entity_ids": [
+    "ent_ust10y_note"
+  ],
+  "relevant_mechanism_ids": [
+    "M005"
+  ],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [
+    "Security terms do not define DGS10"
+  ],
+  "verification_status": "source-listed"
+}

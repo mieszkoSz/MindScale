@@ -1,0 +1,55 @@
+{
+  "mechanism_id": "M009",
+  "cause_entity_id": "",
+  "effect_entity_id": "ent_primary_dealers",
+  "mechanism_description": "Auction supply → bids and dealer take-down → inventory / financing capacity → secondary-market price discovery.",
+  "direction": "positive",
+  "mediators": [
+    "Bid-to-cover",
+    "auction tail",
+    "indirect bidder share",
+    "dealer allotment",
+    "repo funding",
+    "bid-ask spread",
+    "market depth."
+  ],
+  "moderators": [
+    "Auction size",
+    "market volatility",
+    "client demand",
+    "settlement dates",
+    "dealer balance-sheet capacity."
+  ],
+  "necessary_conditions": [
+    "Demand is price-sensitive and dealer capacity is constrained."
+  ],
+  "sufficient_conditions": [],
+  "applicability_conditions": [
+    "Demand is price-sensitive and dealer capacity is constrained."
+  ],
+  "invalidation_conditions": [
+    "Strong end-investor demand and efficient intermediation."
+  ],
+  "potential_confounders": [
+    "Alternative explanations and identification risk are listed in source text."
+  ],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "United States",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [
+    "Strong end-investor demand and efficient intermediation."
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "`CONTRACTUAL_MECHANISM` for auction allocation rules; causal yield impact is conditional / empirical."
+}

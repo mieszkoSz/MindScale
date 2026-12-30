@@ -1,0 +1,41 @@
+{
+  "mechanism_id": "PATH012",
+  "cause_entity_id": "ent_us_govt_debt",
+  "effect_entity_id": "",
+  "mechanism_description": "UST10Y ↑ → new government borrowing cost ↑ → interest expense rises as debt rolls over → deficit / issuance pressure may increase → duration supply",
+  "direction": "conditional",
+  "mediators": [
+    "new government borrowing cost ↑",
+    "interest expense rises as debt rolls over",
+    "deficit / issuance pressure may increase"
+  ],
+  "moderators": [
+    "Average maturity, tax receipts, fiscal response"
+  ],
+  "necessary_conditions": [
+    "Average maturity, tax receipts, fiscal response"
+  ],
+  "sufficient_conditions": [],
+  "applicability_conditions": [
+    "Average maturity, tax receipts, fiscal response"
+  ],
+  "invalidation_conditions": [],
+  "potential_confounders": [],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "United States",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "source-transmission-path"
+}

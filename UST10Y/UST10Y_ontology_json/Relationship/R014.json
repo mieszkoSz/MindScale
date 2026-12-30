@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R014",
+  "subject": "UST10Y",
+  "predicate": "INFLUENCED_BY",
+  "object": "net Treasury duration supply",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

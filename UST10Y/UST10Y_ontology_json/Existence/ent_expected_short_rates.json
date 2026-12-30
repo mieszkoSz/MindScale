@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_expected_short_rates",
+  "entity_name": "Expected future short-term nominal rates",
+  "entity_type": "EXPECTATION_VARIABLE",
+  "parent_class": "UST10Y ontology",
+  "definition": "Market-implied expected path / average of future short rates.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_expected_short_rates"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

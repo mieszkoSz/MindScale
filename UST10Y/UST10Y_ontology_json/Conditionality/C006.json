@@ -1,0 +1,14 @@
+{
+  "condition_id": "C006",
+  "condition_name": "Expected real rates are increasing",
+  "variable_entity_id": "",
+  "operator": "INCREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Real-rate condition",
+  "economic_regime_id": "",
+  "definition": "C006: Expected real rates are increasing",
+  "evidence_ids": []
+}

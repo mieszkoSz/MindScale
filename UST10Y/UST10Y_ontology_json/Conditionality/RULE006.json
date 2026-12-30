@@ -1,0 +1,14 @@
+{
+  "condition_id": "RULE006",
+  "condition_name": "UST10Y increase may compress equity multiples if cash-flow expectations and risk premium are unchanged",
+  "variable_entity_id": "ent_ust10y_series",
+  "operator": "INCREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Conditional inference rule",
+  "economic_regime_id": "",
+  "definition": "RULE006: UST10Y increase may compress equity multiples if cash-flow expectations and risk premium are unchanged\nI would assume this as true, but it's better to verify",
+  "evidence_ids": []
+}

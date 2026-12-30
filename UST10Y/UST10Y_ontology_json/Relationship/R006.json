@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R006",
+  "subject": "UST10Y",
+  "predicate": "IS_DISTINCT_FROM",
+  "object": "an individual 10-year Treasury note",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
+}

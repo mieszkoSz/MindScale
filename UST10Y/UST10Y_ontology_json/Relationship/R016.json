@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R016",
+  "subject": "Treasury liquidity premium",
+  "predicate": "INFLUENCES",
+  "object": "observed nominal yields",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

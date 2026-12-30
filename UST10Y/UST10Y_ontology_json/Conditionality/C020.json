@@ -1,0 +1,14 @@
+{
+  "condition_id": "C020",
+  "condition_name": "Treasury issuance composition shifts toward longer duration",
+  "variable_entity_id": "",
+  "operator": "",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Fiscal condition",
+  "economic_regime_id": "",
+  "definition": "C020: Treasury issuance composition shifts toward longer duration",
+  "evidence_ids": []
+}

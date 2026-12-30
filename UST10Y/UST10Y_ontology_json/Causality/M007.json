@@ -1,0 +1,47 @@
+{
+  "mechanism_id": "M007",
+  "cause_entity_id": "ent_usd_fx",
+  "effect_entity_id": "",
+  "mechanism_description": "Risk-off → demand for liquid high-quality collateral / duration → bond buying → lower yield.",
+  "direction": "conditional",
+  "mediators": [],
+  "moderators": [
+    "Inflation risk",
+    "Treasury-specific fiscal concerns",
+    "funding stress",
+    "dollar funding needs",
+    "positioning."
+  ],
+  "necessary_conditions": [
+    "Treasury safe-haven role dominates inflation or supply concerns."
+  ],
+  "sufficient_conditions": [],
+  "applicability_conditions": [
+    "Treasury safe-haven role dominates inflation or supply concerns."
+  ],
+  "invalidation_conditions": [
+    "Inflationary supply shock, Treasury-market dysfunction, forced liquidation or concern about fiscal credibility."
+  ],
+  "potential_confounders": [
+    "Alternative explanations and identification risk are listed in source text."
+  ],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "United States",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [
+    "Inflationary supply shock, Treasury-market dysfunction, forced liquidation or concern about fiscal credibility."
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "`THEORETICAL_MECHANISM`; direction is conditional, not universal."
+}

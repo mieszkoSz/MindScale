@@ -1,0 +1,43 @@
+{
+  "mechanism_id": "M010",
+  "cause_entity_id": "ent_oil",
+  "effect_entity_id": "ent_tips",
+  "mechanism_description": "Input costs → headline / core inflation outlook → policy expectations and inflation risk premium.",
+  "direction": "positive",
+  "mediators": [],
+  "moderators": [
+    "Demand conditions",
+    "pass-through",
+    "wage effects",
+    "central-bank credibility",
+    "shock duration."
+  ],
+  "necessary_conditions": [],
+  "sufficient_conditions": [],
+  "applicability_conditions": [],
+  "invalidation_conditions": [
+    "Demand destruction / recession and falling real yields may dominate."
+  ],
+  "potential_confounders": [
+    "Alternative explanations and identification risk are listed in source text."
+  ],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "United States",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [
+    "Demand destruction / recession and falling real yields may dominate."
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "`THEORETICAL_MECHANISM`; sign of total nominal-yield response is ambiguous."
+}

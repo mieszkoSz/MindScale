@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_fiscal_deficit",
+  "entity_name": "U.S. federal fiscal deficit",
+  "entity_type": "FISCAL_VARIABLE",
+  "parent_class": "UST10Y ontology",
+  "definition": "Government outlays less receipts over a period.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_fiscal_deficit"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

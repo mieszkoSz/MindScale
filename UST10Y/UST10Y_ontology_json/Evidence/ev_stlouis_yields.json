@@ -1,0 +1,19 @@
+{
+  "evidence_id": "ev_stlouis_yields",
+  "document_id": "ev_stlouis_yields",
+  "source_location": "UST10Y Macro Ontology, Initial evidence register",
+  "claim": "Recent decomposition discussion and model uncertainty",
+  "claim_type": "source_register",
+  "relevant_entity_ids": [
+    "ent_uncertainty",
+    "ent_term_premium",
+    "ent_inflation_risk_premium"
+  ],
+  "relevant_mechanism_ids": [],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [
+    "Blog / synthesis; component estimates are model dependent"
+  ],
+  "verification_status": "source-listed"
+}

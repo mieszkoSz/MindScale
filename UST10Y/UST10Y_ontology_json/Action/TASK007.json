@@ -1,0 +1,33 @@
+{
+  "decision_id": "TASK007",
+  "series_id": "UST10Y",
+  "investment_hypothesis": "How do safe-haven flows, Treasury liquidity and funding stress alter the sign of yield responses?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [
+    "M007",
+    "M009",
+    "M012"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Identifies when risk-off demand lowers yields versus when forced liquidation or market dysfunction raises them.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Study stress episodes and regime interactions; compare yield moves with liquidity, funding and risk-aversion proxies.",
+  "investment_horizon": "High",
+  "key_risks": [
+    "Data requirement: Treasury bid-ask and depth",
+    "Data requirement: MOVE",
+    "Data requirement: repo rates",
+    "Data requirement: fails",
+    "Data requirement: dealer positions",
+    "Data requirement: risk indicators",
+    "Data requirement: DGS10"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
+}

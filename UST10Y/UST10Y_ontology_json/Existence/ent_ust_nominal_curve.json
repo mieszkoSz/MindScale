@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_ust_nominal_curve",
+  "entity_name": "U.S. nominal Treasury yield curve",
+  "entity_type": "CURVE",
+  "parent_class": "UST10Y ontology",
+  "definition": "Relationship between remaining maturity and nominal Treasury yields.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_ust_nominal_curve"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

@@ -1,0 +1,53 @@
+{
+  "mechanism_id": "M008",
+  "cause_entity_id": "ent_dollar",
+  "effect_entity_id": "ent_foreign_investors",
+  "mechanism_description": "Relative risk-adjusted returns → hedged / unhedged allocation → cross-border Treasury demand → yield.",
+  "direction": "conditional",
+  "mediators": [
+    "TIC flows and holdings",
+    "FX basis",
+    "cross-currency basis",
+    "foreign sovereign curves",
+    "central-bank reserves."
+  ],
+  "moderators": [
+    "Currency-hedging cost",
+    "reserve policy",
+    "capital controls",
+    "home bias",
+    "geopolitical constraints."
+  ],
+  "necessary_conditions": [
+    "Investors can and do rebalance across markets."
+  ],
+  "sufficient_conditions": [],
+  "applicability_conditions": [
+    "Investors can and do rebalance across markets."
+  ],
+  "invalidation_conditions": [
+    "Safe-haven demand for Treasuries despite lower relative yield; hedging-cost changes."
+  ],
+  "potential_confounders": [
+    "Alternative explanations and identification risk are listed in source text."
+  ],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "United States",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [
+    "Safe-haven demand for Treasuries despite lower relative yield; hedging-cost changes."
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "`STATISTICAL_ASSOCIATION` / `THEORETICAL_MECHANISM`."
+}

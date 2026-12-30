@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_bls",
+  "entity_name": "Bureau of Labor Statistics",
+  "entity_type": "STATISTICAL_INSTITUTION",
+  "parent_class": "UST10Y ontology",
+  "definition": "Publishes CPI, employment and other labor-price statistics relevant to yield formation.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_bls"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

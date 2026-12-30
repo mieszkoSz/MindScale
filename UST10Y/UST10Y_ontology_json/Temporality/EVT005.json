@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "EVT005",
+  "cause": "Safe-haven demand, emergency easing, QE, recession shock",
+  "effect": "Separate initial risk-off from subsequent policy / inflation repricing.",
+  "direction": "historical_event",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "research_anchor"
+}

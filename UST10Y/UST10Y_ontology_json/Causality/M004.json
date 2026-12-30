@@ -1,0 +1,53 @@
+{
+  "mechanism_id": "M004",
+  "cause_entity_id": "ent_real_term_premium",
+  "effect_entity_id": "ent_real_term_premium",
+  "mechanism_description": "Uncertainty / risk capacity → required compensation for duration → lower bond price → higher yield.",
+  "direction": "positive",
+  "mediators": [
+    "MOVE",
+    "realized / implied rate volatility",
+    "dealer balance-sheet capacity",
+    "investor duration demand",
+    "hedging flows."
+  ],
+  "moderators": [
+    "Pension / insurer demand",
+    "liability matching",
+    "convexity hedging",
+    "central-bank holdings",
+    "risk appetite."
+  ],
+  "necessary_conditions": [
+    "Marginal investors require more compensation and demand does not absorb supply at unchanged yields."
+  ],
+  "sufficient_conditions": [],
+  "applicability_conditions": [
+    "Marginal investors require more compensation and demand does not absorb supply at unchanged yields."
+  ],
+  "invalidation_conditions": [
+    "Strong duration demand, falling uncertainty, safe-haven flows, QE."
+  ],
+  "potential_confounders": [
+    "Alternative explanations and identification risk are listed in source text."
+  ],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "United States",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [
+    "Strong duration demand, falling uncertainty, safe-haven flows, QE."
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "`THEORETICAL_MECHANISM` and `MODEL_ESTIMATE`; term premium is unobservable."
+}

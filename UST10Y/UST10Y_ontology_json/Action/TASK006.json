@@ -1,0 +1,34 @@
+{
+  "decision_id": "TASK006",
+  "series_id": "UST10Y",
+  "investment_hypothesis": "How much incremental information do growth and labor-market surprises add beyond policy expectations?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [
+    "M001",
+    "M002",
+    "M011"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Separates growth repricing from policy-path repricing and reduces omitted-variable bias.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Run release event studies and predictive regressions using real-time data vintages and concurrent-event controls.",
+  "investment_horizon": "High",
+  "key_risks": [
+    "Data requirement: Payrolls",
+    "Data requirement: wages",
+    "Data requirement: claims",
+    "Data requirement: GDP",
+    "Data requirement: PMI/ISM",
+    "Data requirement: consensus forecasts",
+    "Data requirement: OIS/futures",
+    "Data requirement: DGS10"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
+}

@@ -1,0 +1,14 @@
+{
+  "condition_id": "C016",
+  "condition_name": "Corporate interest-rate exposure is unhedged",
+  "variable_entity_id": "",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Exposure condition",
+  "economic_regime_id": "",
+  "definition": "C016: Corporate interest-rate exposure is unhedged",
+  "evidence_ids": []
+}

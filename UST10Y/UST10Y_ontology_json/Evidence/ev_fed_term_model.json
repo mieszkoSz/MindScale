@@ -1,0 +1,20 @@
+{
+  "evidence_id": "ev_fed_term_model",
+  "document_id": "ev_fed_term_model",
+  "source_location": "UST10Y Macro Ontology, Initial evidence register",
+  "claim": "Term premium definition and model outputs",
+  "claim_type": "source_register",
+  "relevant_entity_ids": [
+    "ent_term_premium",
+    "ent_real_term_premium"
+  ],
+  "relevant_mechanism_ids": [
+    "M004"
+  ],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [
+    "Model-specific definition and revision risk"
+  ],
+  "verification_status": "source-listed"
+}

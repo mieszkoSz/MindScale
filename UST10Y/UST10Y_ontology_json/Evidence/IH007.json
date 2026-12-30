@@ -1,0 +1,15 @@
+{
+  "evidence_id": "IH007",
+  "document_id": "",
+  "source_location": "UST10Y evaluation tracker",
+  "claim": "inv_ust10y_equity_discount",
+  "claim_type": "investment_hypothesis",
+  "relevant_entity_ids": [],
+  "relevant_mechanism_ids": [],
+  "evidence_direction": "hypothesized",
+  "research_methodology": "Investment hypothesis",
+  "limitations": [
+    "TODO: check analogy with TIPS"
+  ],
+  "verification_status": "pending review"
+}

@@ -1,0 +1,21 @@
+{
+  "evidence_id": "ev_fed_tantrum",
+  "document_id": "ev_fed_tantrum",
+  "source_location": "UST10Y Macro Ontology, Initial evidence register",
+  "claim": "Why expected-rate vs term-premium decomposition matters; model comparison",
+  "claim_type": "source_register",
+  "relevant_entity_ids": [
+    "ent_term_premium",
+    "ent_real_term_premium"
+  ],
+  "relevant_mechanism_ids": [
+    "M004",
+    "M001"
+  ],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [
+    "Retrospective episode analysis; not a universal rule"
+  ],
+  "verification_status": "source-listed"
+}

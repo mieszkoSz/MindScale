@@ -1,0 +1,32 @@
+{
+  "decision_id": "TASK003",
+  "series_id": "UST10Y",
+  "investment_hypothesis": "Does net duration supply to private investors explain changes in UST10Y term premium?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [
+    "M005",
+    "M006",
+    "M009"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Tests the fiscal supply channel without assuming that deficits mechanically raise yields.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Construct net duration-supply measures; run announcement/event studies and local projections with macro and liquidity controls.",
+  "investment_horizon": "Critical",
+  "key_risks": [
+    "Data requirement: Treasury issuance by tenor",
+    "Data requirement: SOMA holdings and runoff",
+    "Data requirement: duration-equivalent supply",
+    "Data requirement: auction results",
+    "Data requirement: ACM term premium",
+    "Data requirement: dealer holdings"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
+}

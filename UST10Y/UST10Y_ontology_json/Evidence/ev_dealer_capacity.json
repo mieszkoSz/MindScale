@@ -1,0 +1,17 @@
+{
+  "evidence_id": "ev_dealer_capacity",
+  "document_id": "ev_dealer_capacity",
+  "source_location": "UST10Y Macro Ontology, Initial evidence register",
+  "claim": "Dealer balance-sheet constraints and liquidity",
+  "claim_type": "source_register",
+  "relevant_entity_ids": [],
+  "relevant_mechanism_ids": [
+    "M009"
+  ],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [
+    "Market-functioning study; external validity varies by regime"
+  ],
+  "verification_status": "source-listed"
+}

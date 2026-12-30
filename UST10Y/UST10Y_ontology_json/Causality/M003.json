@@ -1,0 +1,53 @@
+{
+  "mechanism_id": "M003",
+  "cause_entity_id": "ent_inflation_expectations",
+  "effect_entity_id": "ent_inflation_risk_premium",
+  "mechanism_description": "Inflation shock → expected price level / policy response / inflation uncertainty → breakeven and nominal yields.",
+  "direction": "positive",
+  "mediators": [
+    "CPI/PCE expectations",
+    "survey expectations",
+    "inflation swaps",
+    "breakeven inflation",
+    "inflation risk premium."
+  ],
+  "moderators": [
+    "Central-bank credibility",
+    "indexation",
+    "supply shocks",
+    "wage setting",
+    "fiscal-monetary interaction."
+  ],
+  "necessary_conditions": [
+    "Shock is expected to persist or increase uncertainty; a transitory supply shock may have a smaller effect on long-horizon expectations."
+  ],
+  "sufficient_conditions": [],
+  "applicability_conditions": [
+    "Shock is expected to persist or increase uncertainty; a transitory supply shock may have a smaller effect on long-horizon expectations."
+  ],
+  "invalidation_conditions": [
+    "Credible disinflation, falling inflation expectations, weaker demand."
+  ],
+  "potential_confounders": [
+    "Alternative explanations and identification risk are listed in source text."
+  ],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "United States",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [
+    "Credible disinflation, falling inflation expectations, weaker demand."
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "`THEORETICAL_MECHANISM` plus event-study evidence; breakevens are not pure expectations."
+}

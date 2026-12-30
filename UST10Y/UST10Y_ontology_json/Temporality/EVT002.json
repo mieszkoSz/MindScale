@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "EVT002",
+  "cause": "Safe-haven demand, policy easing, flight to liquidity, collapsing growth/inflation expectations",
+  "effect": "Separate expected-rate declines from term-premium and liquidity effects.",
+  "direction": "historical_event",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "research_anchor"
+}

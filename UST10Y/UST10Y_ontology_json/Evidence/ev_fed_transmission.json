@@ -1,0 +1,18 @@
+{
+  "evidence_id": "ev_fed_transmission",
+  "document_id": "ev_fed_transmission",
+  "source_location": "UST10Y Macro Ontology, Initial evidence register",
+  "claim": "Financial conditions, borrowing rates, asset prices and spending channels",
+  "claim_type": "source_register",
+  "relevant_entity_ids": [
+    "ent_fed",
+    "ent_mortgage_rates"
+  ],
+  "relevant_mechanism_ids": [],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [
+    "Speech is explanatory, not an identified coefficient"
+  ],
+  "verification_status": "source-listed"
+}

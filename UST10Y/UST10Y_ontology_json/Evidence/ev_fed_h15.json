@@ -1,0 +1,18 @@
+{
+  "evidence_id": "ev_fed_h15",
+  "document_id": "ev_fed_h15",
+  "source_location": "UST10Y Macro Ontology, Initial evidence register",
+  "claim": "Constant-maturity series description and publication conventions",
+  "claim_type": "source_register",
+  "relevant_entity_ids": [
+    "SERIES-DGS10",
+    "ent_ust10y_series"
+  ],
+  "relevant_mechanism_ids": [],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [
+    "Methodology and release notes may change"
+  ],
+  "verification_status": "source-listed"
+}

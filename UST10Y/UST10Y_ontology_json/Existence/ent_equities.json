@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_equities",
+  "entity_name": "U.S. equities",
+  "entity_type": "ASSET_CLASS",
+  "parent_class": "UST10Y ontology",
+  "definition": "Risk assets sensitive to discount rates, earnings and risk appetite.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_equities"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

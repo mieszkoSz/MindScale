@@ -1,0 +1,40 @@
+{
+  "mechanism_id": "PATH009",
+  "cause_entity_id": "",
+  "effect_entity_id": "",
+  "mechanism_description": "UST10Y ↑ → discount rate ↑ → present value of distant cash flows ↓ → equity valuation multiples may compress",
+  "direction": "conditional",
+  "mediators": [
+    "discount rate ↑",
+    "present value of distant cash flows ↓"
+  ],
+  "moderators": [
+    "Earnings revisions, equity risk premium, growth outlook"
+  ],
+  "necessary_conditions": [
+    "Earnings revisions, equity risk premium, growth outlook"
+  ],
+  "sufficient_conditions": [],
+  "applicability_conditions": [
+    "Earnings revisions, equity risk premium, growth outlook"
+  ],
+  "invalidation_conditions": [],
+  "potential_confounders": [],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "United States",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "source-transmission-path"
+}

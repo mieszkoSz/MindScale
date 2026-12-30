@@ -1,0 +1,47 @@
+{
+  "mechanism_id": "M012",
+  "cause_entity_id": "",
+  "effect_entity_id": "",
+  "mechanism_description": "Funding / margin shock → position reduction → cash-bond selling → price dislocation / yield increase.",
+  "direction": "conditional",
+  "mediators": [],
+  "moderators": [
+    "Dealer capacity",
+    "repo facilities",
+    "leverage",
+    "market depth",
+    "central-bank backstops."
+  ],
+  "necessary_conditions": [
+    "Leveraged positions are material and unwind is disorderly."
+  ],
+  "sufficient_conditions": [],
+  "applicability_conditions": [
+    "Leveraged positions are material and unwind is disorderly."
+  ],
+  "invalidation_conditions": [
+    "Stable funding and sufficient dealer / end-investor absorption."
+  ],
+  "potential_confounders": [
+    "Alternative explanations and identification risk are listed in source text."
+  ],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "United States",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [
+    "Stable funding and sufficient dealer / end-investor absorption."
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "`THEORETICAL_MECHANISM`; episode-specific evidence required."
+}

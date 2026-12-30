@@ -1,0 +1,14 @@
+{
+  "condition_id": "C011",
+  "condition_name": "Safe-haven demand dominates inflation and supply concerns",
+  "variable_entity_id": "",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Regime condition",
+  "economic_regime_id": "",
+  "definition": "C011: Safe-haven demand dominates inflation and supply concerns",
+  "evidence_ids": []
+}

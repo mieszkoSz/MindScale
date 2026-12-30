@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R003",
+  "subject": "DGS10",
+  "predicate": "PUBLISHED_BY",
+  "object": "Federal Reserve Board (H.15)",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "disproved"
+}

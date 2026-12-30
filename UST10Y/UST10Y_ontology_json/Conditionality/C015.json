@@ -1,0 +1,14 @@
+{
+  "condition_id": "C015",
+  "condition_name": "Corporate debt requires refinancing",
+  "variable_entity_id": "",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Financing condition",
+  "economic_regime_id": "",
+  "definition": "C015: Corporate debt requires refinancing",
+  "evidence_ids": []
+}

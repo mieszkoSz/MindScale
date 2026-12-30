@@ -1,0 +1,14 @@
+{
+  "condition_id": "C005",
+  "condition_name": "Expected policy rates are being revised upward",
+  "variable_entity_id": "",
+  "operator": "",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Monetary condition",
+  "economic_regime_id": "",
+  "definition": "C005: Expected policy rates are being revised upward",
+  "evidence_ids": []
+}

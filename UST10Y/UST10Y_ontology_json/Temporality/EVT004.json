@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "EVT004",
+  "cause": "Policy-rate expectations, growth/inflation repricing and balance-sheet policy",
+  "effect": "Distinguish realized hikes from expected future policy.",
+  "direction": "historical_event",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "research_anchor"
+}

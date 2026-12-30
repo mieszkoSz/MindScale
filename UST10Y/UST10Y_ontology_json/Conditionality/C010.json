@@ -1,0 +1,14 @@
+{
+  "condition_id": "C010",
+  "condition_name": "Treasury market liquidity is deteriorating",
+  "variable_entity_id": "",
+  "operator": "",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Market condition",
+  "economic_regime_id": "",
+  "definition": "C010: Treasury market liquidity is deteriorating",
+  "evidence_ids": []
+}

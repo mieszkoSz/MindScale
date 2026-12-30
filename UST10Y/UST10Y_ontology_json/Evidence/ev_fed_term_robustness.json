@@ -1,0 +1,21 @@
+{
+  "evidence_id": "ev_fed_term_robustness",
+  "document_id": "ev_fed_term_robustness",
+  "source_location": "UST10Y Macro Ontology, Initial evidence register",
+  "claim": "Model uncertainty and differences across term-premium estimates",
+  "claim_type": "source_register",
+  "relevant_entity_ids": [
+    "ent_real_term_premium",
+    "ent_term_premium",
+    "ent_inflation_risk_premium"
+  ],
+  "relevant_mechanism_ids": [
+    "M004"
+  ],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [
+    "Published model comparison; not a live estimate"
+  ],
+  "verification_status": "source-listed"
+}

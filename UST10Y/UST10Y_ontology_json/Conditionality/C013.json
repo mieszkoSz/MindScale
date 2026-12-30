@@ -1,0 +1,14 @@
+{
+  "condition_id": "C013",
+  "condition_name": "Dealer balance-sheet capacity is constrained",
+  "variable_entity_id": "",
+  "operator": "",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Market condition",
+  "economic_regime_id": "",
+  "definition": "C013: Dealer balance-sheet capacity is constrained",
+  "evidence_ids": []
+}

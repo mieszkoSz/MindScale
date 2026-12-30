@@ -1,0 +1,14 @@
+{
+  "condition_id": "C019",
+  "condition_name": "Market expectations have not priced the shock",
+  "variable_entity_id": "",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Expectations condition",
+  "economic_regime_id": "",
+  "definition": "C019: Market expectations have not priced the shock",
+  "evidence_ids": []
+}

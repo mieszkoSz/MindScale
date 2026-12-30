@@ -1,0 +1,14 @@
+{
+  "condition_id": "RULE002",
+  "condition_name": "Higher net duration supply plus weak absorption may lift term premium",
+  "variable_entity_id": "",
+  "operator": "",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Conditional inference rule",
+  "economic_regime_id": "",
+  "definition": "RULE002: Higher net duration supply plus weak absorption may lift term premium",
+  "evidence_ids": []
+}

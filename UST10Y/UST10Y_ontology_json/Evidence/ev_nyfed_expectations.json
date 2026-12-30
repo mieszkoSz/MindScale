@@ -1,0 +1,21 @@
+{
+  "evidence_id": "ev_nyfed_expectations",
+  "document_id": "ev_nyfed_expectations",
+  "source_location": "UST10Y Macro Ontology, Initial evidence register",
+  "claim": "Survey-based expected short rates and term premium; evidence on term-premium importance",
+  "claim_type": "source_register",
+  "relevant_entity_ids": [
+    "ent_expected_short_rates",
+    "ent_fed",
+    "ent_real_term_premium"
+  ],
+  "relevant_mechanism_ids": [
+    "M004"
+  ],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [
+    "Research paper; estimates depend on sample and method"
+  ],
+  "verification_status": "source-listed"
+}

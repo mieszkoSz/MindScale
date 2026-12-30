@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "EVT008",
+  "cause": "Potentially changing fiscal, inflation, real-rate and duration-risk compensation",
+  "effect": "Test with current data and alternative model decompositions; do not assume one model is definitive.",
+  "direction": "historical_event",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "research_anchor"
+}

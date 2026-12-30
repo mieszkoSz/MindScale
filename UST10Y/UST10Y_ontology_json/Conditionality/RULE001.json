@@ -1,0 +1,14 @@
+{
+  "condition_id": "RULE001",
+  "condition_name": "Persistent inflation surprise and unanchored expectations may lift UST10Y",
+  "variable_entity_id": "ent_ust10y_series",
+  "operator": "",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Conditional inference rule",
+  "economic_regime_id": "",
+  "definition": "RULE001: Persistent inflation surprise and unanchored expectations may lift UST10Y",
+  "evidence_ids": []
+}

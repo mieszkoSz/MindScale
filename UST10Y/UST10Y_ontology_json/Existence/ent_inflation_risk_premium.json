@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_inflation_risk_premium",
+  "entity_name": "Inflation risk premium",
+  "entity_type": "RISK_PREMIUM",
+  "parent_class": "UST10Y ontology",
+  "definition": "Compensation for uncertainty about future inflation.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_inflation_risk_premium"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST10Y",
+    "DGS10"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

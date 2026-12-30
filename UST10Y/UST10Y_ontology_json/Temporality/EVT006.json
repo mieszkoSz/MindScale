@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "EVT006",
+  "cause": "Inflation surprises, expected policy repricing and real yields",
+  "effect": "Compare nominal yield, TIPS real yield, breakeven and term-premium estimates.",
+  "direction": "historical_event",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "research_anchor"
+}

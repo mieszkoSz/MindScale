@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R010",
+  "subject": "UST10Y",
+  "predicate": "CORRELATES_WITH",
+  "object": "T10YIE breakeven inflation",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

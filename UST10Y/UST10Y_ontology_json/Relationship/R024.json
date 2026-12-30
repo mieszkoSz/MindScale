@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R024",
+  "subject": "Duration exposure",
+  "predicate": "DETERMINES",
+  "object": "first-order bond price sensitivity to yield changes",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
+}

@@ -1,0 +1,47 @@
+{
+  "mechanism_id": "M006",
+  "cause_entity_id": "ent_qt",
+  "effect_entity_id": "ent_term_premium",
+  "mechanism_description": "Central-bank purchases / runoff → private duration supply → portfolio balance and scarcity / liquidity effects → yield.",
+  "direction": "conditional",
+  "mediators": [],
+  "moderators": [
+    "Purchase maturity composition",
+    "expected policy path",
+    "market functioning",
+    "pace of runoff",
+    "investor demand."
+  ],
+  "necessary_conditions": [
+    "Portfolio-balance and signaling channels are active; market participants believe the policy path is persistent."
+  ],
+  "sufficient_conditions": [],
+  "applicability_conditions": [
+    "Portfolio-balance and signaling channels are active; market participants believe the policy path is persistent."
+  ],
+  "invalidation_conditions": [
+    "Policy signaling offsets portfolio-balance effect; private demand increases."
+  ],
+  "potential_confounders": [
+    "Alternative explanations and identification risk are listed in source text."
+  ],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "United States",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [
+    "Policy signaling offsets portfolio-balance effect; private demand increases."
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "`THEORETICAL_MECHANISM`; event-study / model evidence should be attached by episode."
+}
