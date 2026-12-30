@@ -1,0 +1,14 @@
+{
+  "condition_id": "C002",
+  "condition_name": "DFII30 is decreasing",
+  "variable_entity_id": "",
+  "operator": "DECREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "DECREASING",
+  "evaluation_period": "",
+  "condition_type": "Market state",
+  "economic_regime_id": "",
+  "definition": "C002\nDFII30 is decreasing\nDECREASING\nMarket state",
+  "evidence_ids": []
+}

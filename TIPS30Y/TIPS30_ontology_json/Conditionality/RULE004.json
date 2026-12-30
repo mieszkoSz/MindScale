@@ -1,0 +1,14 @@
+{
+  "condition_id": "RULE004",
+  "condition_name": "Liquidity-driven yield increase",
+  "variable_entity_id": "",
+  "operator": "IF_THEN",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Conditional inference rule",
+  "economic_regime_id": "",
+  "definition": "RULE004 — Liquidity-driven yield increase\nIF DFII30 increases AND market liquidity deteriorates AND forced asset liquidation increases\nTHEN the movement should not automatically be interpreted as improved economic growth\nexpectations.",
+  "evidence_ids": []
+}

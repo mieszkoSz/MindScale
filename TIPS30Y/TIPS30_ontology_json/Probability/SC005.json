@@ -1,0 +1,25 @@
+{
+  "scenario_id": "SC005",
+  "series_id": "DFII30",
+  "scenario_name": "Sustained productivity acceleration",
+  "originating_shock": "Sustained productivity acceleration",
+  "shock_magnitude": null,
+  "shock_unit": "",
+  "condition_ids": [
+    "RULE001"
+  ],
+  "causal_path_ids": [],
+  "forecast_origin": null,
+  "forecast_horizon": "",
+  "expected_outcome": "SC005\nSustained productivity\nacceleration\nPotential increase\nMixed equity valuation\neffects",
+  "expected_value": null,
+  "estimated_probability": null,
+  "lower_bound": null,
+  "upper_bound": null,
+  "probability_method": "Unspecified in source",
+  "assumptions": [],
+  "alternative_outcomes": [],
+  "invalidation_conditions": [],
+  "evidence_ids": [],
+  "model_id": null
+}

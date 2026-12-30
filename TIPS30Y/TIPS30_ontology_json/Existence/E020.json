@@ -1,0 +1,15 @@
+{
+  "entity_id": "E020",
+  "entity_name": "Real discount rate",
+  "entity_type": "Valuation variable",
+  "parent_class": "Valuation variable",
+  "definition": "Rate used to discount inflation-adjusted future cash flows",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
+}

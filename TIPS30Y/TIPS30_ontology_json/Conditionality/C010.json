@@ -1,0 +1,14 @@
+{
+  "condition_id": "C010",
+  "condition_name": "Interest-rate exposure is",
+  "variable_entity_id": "E009",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "EXISTS",
+  "evaluation_period": "",
+  "condition_type": "Exposure condition",
+  "economic_regime_id": "",
+  "definition": "C010\nInterest-rate exposure is\nunhedged\nEXISTS\nExposure condition",
+  "evidence_ids": []
+}

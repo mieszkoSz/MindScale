@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "EVT005",
+  "cause": "The monthly real yield increased from 2.58% in December 2025 to 3.17% in\nNovember 2026.",
+  "effect": "2025–2026 Real yield expansion",
+  "direction": "historical_event",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "historical_descriptive"
+}

@@ -1,0 +1,15 @@
+{
+  "entity_id": "E007",
+  "entity_name": "Federal Reserve",
+  "entity_type": "Central bank",
+  "parent_class": "Central bank",
+  "definition": "Institution responsible for U.S. monetary policy",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "United States",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
+}

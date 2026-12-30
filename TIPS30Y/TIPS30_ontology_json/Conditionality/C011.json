@@ -1,0 +1,14 @@
+{
+  "condition_id": "C011",
+  "condition_name": "TIPS liquidity is deteriorating",
+  "variable_entity_id": "",
+  "operator": "DECREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "DECREASING",
+  "evaluation_period": "",
+  "condition_type": "Market condition",
+  "economic_regime_id": "",
+  "definition": "C011\nTIPS liquidity is deteriorating\nDECREASING\nMarket condition",
+  "evidence_ids": []
+}

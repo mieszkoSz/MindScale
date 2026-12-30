@@ -1,0 +1,14 @@
+{
+  "condition_id": "C016",
+  "condition_name": "Corporate pricing power is",
+  "variable_entity_id": "",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "EXISTS",
+  "evaluation_period": "",
+  "condition_type": "Moderating condition",
+  "economic_regime_id": "",
+  "definition": "C016\nCorporate pricing power is\nstrong\nEXISTS\nModerating condition",
+  "evidence_ids": []
+}

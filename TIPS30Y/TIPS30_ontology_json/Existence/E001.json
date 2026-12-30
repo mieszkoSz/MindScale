@@ -1,0 +1,15 @@
+{
+  "entity_id": "E001",
+  "entity_name": "Real interest rate",
+  "entity_type": "Economic concept",
+  "parent_class": "Economic concept",
+  "definition": "Interest rate expressed in purchasing-power terms",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
+}

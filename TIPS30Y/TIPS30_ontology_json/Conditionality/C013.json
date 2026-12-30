@@ -1,0 +1,14 @@
+{
+  "condition_id": "C013",
+  "condition_name": "Relative U.S. real yields are",
+  "variable_entity_id": "",
+  "operator": "INCREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "INCREASING",
+  "evaluation_period": "",
+  "condition_type": "International condition",
+  "economic_regime_id": "",
+  "definition": "C013\nRelative U.S. real yields are\nincreasing\nINCREASING\nInternational condition",
+  "evidence_ids": []
+}

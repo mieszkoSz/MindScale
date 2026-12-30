@@ -1,0 +1,23 @@
+{
+  "mechanism_id": "EVT004",
+  "cause": "The monthly real yield increased to 2.48% in October 2023 before declining to\n1.95% in December.",
+  "effect": "2023 Treasury Tantrum",
+  "direction": "historical_event",
+  "mediators": [
+    "Resilient economic activity.",
+    "Higher-for-longer monetary policy expectations.",
+    "Changing Treasury issuance expectations.",
+    "Rising term premiums.",
+    "Federal Reserve research attributes a substantial portion of the broader 2023 nominal Treasury",
+    "repricing to term-premium changes. This supports investigating the mechanism for DFII30, but",
+    "does not establish the exact contribution of each component to the 30-year real yield.",
+    "federalreserve.gov+1"
+  ],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "historical_descriptive"
+}

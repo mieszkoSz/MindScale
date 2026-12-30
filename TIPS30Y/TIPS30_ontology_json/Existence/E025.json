@@ -1,0 +1,15 @@
+{
+  "entity_id": "E025",
+  "entity_name": "Consumer Price Index",
+  "entity_type": "Economic indicator",
+  "parent_class": "Economic indicator",
+  "definition": "Statistical measure of consumer price changes",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
+}

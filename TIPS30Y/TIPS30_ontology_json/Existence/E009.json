@@ -1,0 +1,15 @@
+{
+  "entity_id": "E009",
+  "entity_name": "Real term premium",
+  "entity_type": "Risk premium",
+  "parent_class": "Risk premium",
+  "definition": "Additional compensation associated with long-term real interest-rate exposure",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
+}

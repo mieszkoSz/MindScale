@@ -1,0 +1,15 @@
+{
+  "entity_id": "E005",
+  "entity_name": "Treasury Inflation- Protected Security",
+  "entity_type": "Financial instrument",
+  "parent_class": "Financial instrument",
+  "definition": "U.S. government debt indexed to consumer prices",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "United States",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
+}

@@ -1,0 +1,23 @@
+{
+  "scenario_id": "SC001",
+  "series_id": "DFII30",
+  "scenario_name": "Persistent inflation and restrictive monetary policy",
+  "originating_shock": "Persistent inflation and restrictive monetary policy",
+  "shock_magnitude": null,
+  "shock_unit": "",
+  "condition_ids": [],
+  "causal_path_ids": [],
+  "forecast_origin": null,
+  "forecast_horizon": "",
+  "expected_outcome": "SC001\nPersistent inflation and\nrestrictive monetary policy\nIncrease\nHigher discount rates\nand financing costs",
+  "expected_value": null,
+  "estimated_probability": null,
+  "lower_bound": null,
+  "upper_bound": null,
+  "probability_method": "Unspecified in source",
+  "assumptions": [],
+  "alternative_outcomes": [],
+  "invalidation_conditions": [],
+  "evidence_ids": [],
+  "model_id": null
+}

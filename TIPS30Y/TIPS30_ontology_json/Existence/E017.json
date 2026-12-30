@@ -1,0 +1,15 @@
+{
+  "entity_id": "E017",
+  "entity_name": "Economic growth",
+  "entity_type": "Economic variable",
+  "parent_class": "Economic variable",
+  "definition": "Expansion of aggregate economic output",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
+}

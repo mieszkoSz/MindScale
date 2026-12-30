@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R020",
+  "subject": "Institutional demand",
+  "predicate": "INFLUENCES",
+  "object": "TIPS yields",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
+}

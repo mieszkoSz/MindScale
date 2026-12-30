@@ -1,0 +1,14 @@
+{
+  "condition_id": "RULE005",
+  "condition_name": "Fiscal pressure",
+  "variable_entity_id": "E024",
+  "operator": "IF_THEN",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Conditional inference rule",
+  "economic_regime_id": "",
+  "definition": "RULE005 — Fiscal pressure\nIF Treasury net duration supply increases AND institutional demand remains unchanged AND\ndealer absorption capacity is constrained THEN long-term real term premiums may increase.\n6. Transmission paths — How do effects\npropagate?",
+  "evidence_ids": []
+}

@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "OBS009",
+  "cause": "Historical observation; no causal driver asserted.",
+  "effect": "OBS009 December 2023 1.95% Reversal of part of the preceding repricing",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
+}

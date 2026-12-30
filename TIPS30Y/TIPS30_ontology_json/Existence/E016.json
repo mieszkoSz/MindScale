@@ -1,0 +1,15 @@
+{
+  "entity_id": "E016",
+  "entity_name": "Economic productivity",
+  "entity_type": "Economic variable",
+  "parent_class": "Economic variable",
+  "definition": "Output generated per unit of productive input",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
+}

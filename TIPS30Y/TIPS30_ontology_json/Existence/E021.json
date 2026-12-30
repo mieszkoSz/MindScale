@@ -1,0 +1,15 @@
+{
+  "entity_id": "E021",
+  "entity_name": "Cost of capital",
+  "entity_type": "Financial metric",
+  "parent_class": "Financial metric",
+  "definition": "Required return on invested capital",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
+}

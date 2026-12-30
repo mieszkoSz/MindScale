@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R001",
+  "subject": "Long-term real interest rate",
+  "predicate": "IS_A",
+  "object": "Real interest rate",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "unverified"
+}

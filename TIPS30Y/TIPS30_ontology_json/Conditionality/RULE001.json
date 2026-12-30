@@ -1,0 +1,14 @@
+{
+  "condition_id": "RULE001",
+  "condition_name": "Equity valuation",
+  "variable_entity_id": "",
+  "operator": "IF_THEN",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "Conditional inference rule",
+  "economic_regime_id": "",
+  "definition": "RULE001 — Equity valuation\nIF DFII30 increases AND asset duration is high AND cash-flow forecasts remain unchanged\nAND equity risk premiums do not offset the change THEN estimated equity intrinsic value\ndecreases.",
+  "evidence_ids": []
+}

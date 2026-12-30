@@ -1,0 +1,14 @@
+{
+  "condition_id": "C012",
+  "condition_name": "Long-duration asset exposure is",
+  "variable_entity_id": "E022",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "EXISTS",
+  "evaluation_period": "",
+  "condition_type": "Portfolio condition",
+  "economic_regime_id": "",
+  "definition": "C012\nLong-duration asset exposure is\nmaterial\nEXISTS\nPortfolio condition",
+  "evidence_ids": []
+}

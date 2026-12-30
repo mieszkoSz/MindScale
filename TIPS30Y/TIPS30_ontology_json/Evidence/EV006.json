@@ -1,0 +1,15 @@
+{
+  "evidence_id": "EV006",
+  "document_id": "DOC009",
+  "source_location": "Evidence records",
+  "claim": "2023 long-term nominal Treasury yield increase",
+  "claim_type": "Model-based historical evidence",
+  "relevant_entity_ids": [
+    "E012"
+  ],
+  "relevant_mechanism_ids": [],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [],
+  "verification_status": "as-classified-in-source"
+}

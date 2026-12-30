@@ -1,0 +1,23 @@
+{
+  "scenario_id": "SC004",
+  "series_id": "DFII30",
+  "scenario_name": "Treasury supply expansion",
+  "originating_shock": "Treasury supply expansion",
+  "shock_magnitude": null,
+  "shock_unit": "",
+  "condition_ids": [],
+  "causal_path_ids": [],
+  "forecast_origin": null,
+  "forecast_horizon": "",
+  "expected_outcome": "SC004\nTreasury supply expansion\nIncrease, conditional\non demand\nLong-end valuation\ncompression",
+  "expected_value": null,
+  "estimated_probability": null,
+  "lower_bound": null,
+  "upper_bound": null,
+  "probability_method": "Unspecified in source",
+  "assumptions": [],
+  "alternative_outcomes": [],
+  "invalidation_conditions": [],
+  "evidence_ids": [],
+  "model_id": null
+}

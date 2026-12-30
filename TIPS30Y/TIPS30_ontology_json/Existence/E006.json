@@ -1,0 +1,15 @@
+{
+  "entity_id": "E006",
+  "entity_name": "U.S. Treasury",
+  "entity_type": "Government institution",
+  "parent_class": "Government institution",
+  "definition": "Issuer of U.S. federal government debt",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "United States",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
+}

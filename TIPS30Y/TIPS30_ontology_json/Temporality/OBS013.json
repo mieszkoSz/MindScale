@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "OBS013",
+  "cause": "Historical observation; no causal driver asserted.",
+  "effect": "OBS013 November 2026 3.17% Further long-duration repricing Source: FRED — FII30 historical observations. St. Louis Fed+4 2.3 Historical economic events",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
+}

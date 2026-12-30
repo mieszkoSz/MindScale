@@ -1,0 +1,15 @@
+{
+  "entity_id": "E012",
+  "entity_name": "Nominal Treasury yield",
+  "entity_type": "Financial measurement",
+  "parent_class": "Financial measurement",
+  "definition": "Treasury yield expressed in nominal currency terms",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "United States",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
+}

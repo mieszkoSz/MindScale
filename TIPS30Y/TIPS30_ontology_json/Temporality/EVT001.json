@@ -1,0 +1,19 @@
+{
+  "mechanism_id": "EVT001",
+  "cause": "The monthly real yield increased from 0.48% in April 2013 to 1.61% in December\n2013, an increase of 113 basis points.",
+  "effect": "Long-term yields can increase before actual monetary policy\ntightening occurs because financial markets respond to anticipated policy changes.\nfederalreserve.gov+1",
+  "direction": "historical_event",
+  "mediators": [
+    "Expectations of reduced Federal Reserve asset purchases.",
+    "Repricing of future monetary policy.",
+    "Increased compensation for holding long-duration securities.",
+    "Portfolio reallocation."
+  ],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "historical_descriptive"
+}

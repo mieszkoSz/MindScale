@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R003",
+  "subject": "DFII30",
+  "predicate": "DERIVED_FROM",
+  "object": "TIPS market quotations",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
+}

@@ -1,0 +1,14 @@
+{
+  "condition_id": "C005",
+  "condition_name": "Expected real policy rates are",
+  "variable_entity_id": "E008",
+  "operator": "INCREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "INCREASING",
+  "evaluation_period": "",
+  "condition_type": "Monetary condition",
+  "economic_regime_id": "REG001",
+  "definition": "C005\nExpected real policy rates are\nincreasing\nINCREASING\nMonetary condition",
+  "evidence_ids": []
+}

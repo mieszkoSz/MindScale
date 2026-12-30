@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "OBS001",
+  "cause": "Historical observation; no causal driver asserted.",
+  "effect": "OBS001 February 2010 2.16% Post-financial-crisis recovery",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
+}

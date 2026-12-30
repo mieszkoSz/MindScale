@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R006",
+  "subject": "TIPS principal",
+  "predicate": "DEPENDS_ON",
+  "object": "Reference CPI",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
+}

@@ -1,0 +1,14 @@
+{
+  "condition_id": "C017",
+  "condition_name": "Long-term growth expectations",
+  "variable_entity_id": "E002",
+  "operator": "INCREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "INCREASING",
+  "evaluation_period": "",
+  "condition_type": "Structural condition",
+  "economic_regime_id": "",
+  "definition": "C017\nLong-term growth expectations\nare improving\nINCREASING\nStructural condition",
+  "evidence_ids": []
+}

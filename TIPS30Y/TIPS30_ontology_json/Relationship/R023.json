@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R023",
+  "subject": "Asset duration",
+  "predicate": "MODERATES",
+  "object": "Interest-rate sensitivity",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "unverified"
+}

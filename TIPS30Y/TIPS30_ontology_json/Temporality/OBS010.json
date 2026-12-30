@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "OBS010",
+  "cause": "Historical observation; no causal driver asserted.",
+  "effect": "OBS010 December 2024 2.31% Positive real interest-rate environment",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
+}

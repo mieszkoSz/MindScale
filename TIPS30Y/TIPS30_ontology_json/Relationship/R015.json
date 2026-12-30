@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R015",
+  "subject": "Treasury debt supply",
+  "predicate": "INFLUENCES",
+  "object": "Real term premium",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
+}

@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R005",
+  "subject": "U.S. Treasury",
+  "predicate": "ISSUES",
+  "object": "TIPS",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
+}

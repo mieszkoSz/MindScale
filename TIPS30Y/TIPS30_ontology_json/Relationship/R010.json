@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R010",
+  "subject": "Real yield-curve slope",
+  "predicate": "DERIVED_FROM",
+  "object": "DFII30 and DFII10",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "unverified"
+}

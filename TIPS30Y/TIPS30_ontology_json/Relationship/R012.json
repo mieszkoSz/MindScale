@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R012",
+  "subject": "Natural interest rate",
+  "predicate": "INFLUENCES",
+  "object": "Expected future real rates",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "disputed"
+}

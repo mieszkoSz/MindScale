@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "OBS012",
+  "cause": "Historical observation; no causal driver asserted.",
+  "effect": "OBS012 June 2026 2.72% Continued elevation of real yields",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
+}

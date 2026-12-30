@@ -1,0 +1,14 @@
+{
+  "condition_id": "C014",
+  "condition_name": "Expected economic growth is",
+  "variable_entity_id": "E017",
+  "operator": "DECREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "DECREASING",
+  "evaluation_period": "",
+  "condition_type": "Macroeconomic condition",
+  "economic_regime_id": "",
+  "definition": "C014\nExpected economic growth is\nweakening\nDECREASING\nMacroeconomic\ncondition",
+  "evidence_ids": []
+}

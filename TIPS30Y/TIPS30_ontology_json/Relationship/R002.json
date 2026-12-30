@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R002",
+  "subject": "DFII30",
+  "predicate": "MEASURES",
+  "object": "30-year real Treasury par yield",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "unverified"
+}

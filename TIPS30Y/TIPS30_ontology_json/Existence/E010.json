@@ -1,0 +1,15 @@
+{
+  "entity_id": "E010",
+  "entity_name": "Natural interest rate",
+  "entity_type": "Economic concept",
+  "parent_class": "Economic concept",
+  "definition": "Real short-term rate consistent with economic equilibrium",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
+}

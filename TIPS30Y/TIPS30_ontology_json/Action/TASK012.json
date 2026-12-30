@@ -1,0 +1,28 @@
+{
+  "decision_id": "TASK012",
+  "series_id": "DFII30",
+  "investment_hypothesis": "What explains the increase in real yields during 2025–2026?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [
+    "M002",
+    "M003",
+    "M006",
+    "M007"
+  ],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Critical for explaining the recent long-end real-yield repricing, distinguishing structural growth or equilibrium-rate changes from fiscal, liquidity and risk-premium effects, and informing forward-looking scenarios.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Perform event attribution and real term-premium decomposition over 2025–2026; combine model-based decomposition with event studies and robustness checks for growth, fiscal supply, liquidity and investor-demand channels.",
+  "investment_horizon": "Critical",
+  "key_risks": [
+    "Data requirement: DFII30 and real yields across maturities; expected real-rate and real term-premium decompositions; Treasury issuance and net duration supply; productivity and growth data; inflation expectations; TIPS liquidity and institutional-demand indicators; policy expectations"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
+}

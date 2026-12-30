@@ -1,0 +1,14 @@
+{
+  "condition_id": "C009",
+  "condition_name": "Corporate debt requires",
+  "variable_entity_id": "",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "EXISTS",
+  "evaluation_period": "",
+  "condition_type": "Necessary financing condition",
+  "economic_regime_id": "",
+  "definition": "C009\nCorporate debt requires\nrefinancing\nEXISTS\nNecessary financing\ncondition",
+  "evidence_ids": []
+}

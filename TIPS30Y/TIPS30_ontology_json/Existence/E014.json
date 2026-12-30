@@ -1,0 +1,15 @@
+{
+  "entity_id": "E014",
+  "entity_name": "Treasury debt supply",
+  "entity_type": "Financial variable",
+  "parent_class": "Financial variable",
+  "definition": "Quantity and maturity composition of government debt supplied",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "United States",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
+}

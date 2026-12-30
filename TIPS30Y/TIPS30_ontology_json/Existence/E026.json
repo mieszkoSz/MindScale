@@ -1,0 +1,15 @@
+{
+  "entity_id": "E026",
+  "entity_name": "Financial conditions hierarchy numerical identifier Economic 5-year real 7-year real 10-year real 20-year real 30-year nominal 10-year nominal",
+  "entity_type": "Economic concept series indicator Treasury yield Treasury yield Treasury yield Treasury yield Treasury yield Treasury yield",
+  "parent_class": "Economic concept series indicator Treasury yield Treasury yield Treasury yield Treasury yield Treasury yield Treasury yield",
+  "definition": "Aggregate availability and cost of financing Relationship Real yield-curve structure Real yield-curve structure Medium-to-long-term real rates Long-term real rates Inflation compensation decomposition Broad long-term financial conditions",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "United States",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
+}

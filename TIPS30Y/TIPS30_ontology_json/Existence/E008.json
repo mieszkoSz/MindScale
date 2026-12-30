@@ -1,0 +1,15 @@
+{
+  "entity_id": "E008",
+  "entity_name": "Expected real policy rate",
+  "entity_type": "Economic expectation",
+  "parent_class": "Economic expectation",
+  "definition": "Expected inflation-adjusted short-term policy interest rate",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
+}

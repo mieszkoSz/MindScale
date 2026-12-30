@@ -1,0 +1,15 @@
+{
+  "entity_id": "E024",
+  "entity_name": "Fiscal deficit",
+  "entity_type": "Fiscal variable",
+  "parent_class": "Fiscal variable",
+  "definition": "Government expenditures exceeding revenues",
+  "alternative_names": [],
+  "external_identifiers": [],
+  "geographic_scope": "",
+  "related_series_ids": [],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "documented"
+}

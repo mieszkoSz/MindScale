@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R021",
+  "subject": "Long-term real yields",
+  "predicate": "INFLUENCES",
+  "object": "Cost of capital",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
+}

@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R004",
+  "subject": "DFII30",
+  "predicate": "PUBLISHED_BY",
+  "object": "U.S. Treasury",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "unverified"
+}

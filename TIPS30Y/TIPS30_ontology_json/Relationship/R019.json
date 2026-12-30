@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R019",
+  "subject": "Fiscal deficit",
+  "predicate": "INFLUENCES",
+  "object": "Treasury debt supply",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
+}

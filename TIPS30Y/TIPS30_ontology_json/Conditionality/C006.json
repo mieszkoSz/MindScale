@@ -1,0 +1,14 @@
+{
+  "condition_id": "C006",
+  "condition_name": "Real term premium is increasing INCREASING",
+  "variable_entity_id": "E009",
+  "operator": "INCREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "INCREASING",
+  "evaluation_period": "",
+  "condition_type": "Yield decomposition",
+  "economic_regime_id": "",
+  "definition": "C006\nReal term premium is increasing INCREASING\nYield decomposition",
+  "evidence_ids": []
+}

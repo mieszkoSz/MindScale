@@ -1,0 +1,14 @@
+{
+  "condition_id": "C007",
+  "condition_name": "Treasury net duration supply is",
+  "variable_entity_id": "E014",
+  "operator": "INCREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "INCREASING",
+  "evaluation_period": "",
+  "condition_type": "Fiscal condition",
+  "economic_regime_id": "",
+  "definition": "C007\nTreasury net duration supply is\nincreasing\nINCREASING\nFiscal condition",
+  "evidence_ids": []
+}

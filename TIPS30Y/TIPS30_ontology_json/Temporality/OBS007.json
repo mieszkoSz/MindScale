@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "OBS007",
+  "cause": "Historical observation; no causal driver asserted.",
+  "effect": "OBS007 September 2022 1.29% Monetary tightening",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
+}

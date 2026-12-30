@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R022",
+  "subject": "Cost of capital",
+  "predicate": "INFLUENCES",
+  "object": "Capital expenditure",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
+}

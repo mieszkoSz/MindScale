@@ -1,0 +1,16 @@
+{
+  "evidence_id": "EV003",
+  "document_id": "DOC005",
+  "source_location": "Evidence records",
+  "claim": "TIPS principal and coupon payments adjust with CPI",
+  "claim_type": "Verified contractual mechanism",
+  "relevant_entity_ids": [
+    "R006",
+    "R007"
+  ],
+  "relevant_mechanism_ids": [],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [],
+  "verification_status": "as-classified-in-source"
+}

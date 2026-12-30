@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R025",
+  "subject": "Credit spreads",
+  "predicate": "MODERATES",
+  "object": "Corporate financing cost transmission",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "unverified"
+}

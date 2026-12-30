@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R024",
+  "subject": "Economic growth expectations",
+  "predicate": "CONFOUNDS",
+  "object": "Real yield-equity return relationship",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
+}

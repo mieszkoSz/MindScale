@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "OBS008",
+  "cause": "Historical observation; no causal driver asserted.",
+  "effect": "OBS008 October 2023 2.48% Long-term Treasury market repricing",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
+}

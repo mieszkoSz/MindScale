@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R017",
+  "subject": "Quantitative tightening",
+  "predicate": "INFLUENCES",
+  "object": "Long-term real yields",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "disputed"
+}
