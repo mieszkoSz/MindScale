@@ -20,6 +20,10 @@ temp <- gsub("-[0-9]{2}$", "-01", AHIGHISS1Y$date)
 AHIGHISS1Y <- AHIGHISS1Y %>% mutate(date = temp)
 
 df_joined <- list(SCNDMKT1Y,AHIGHISS1Y,AAVG1Y) |> Reduce(\(x, y) inner_join(x, y, by = "date"), x = _)
-variables <- simpRet(df_joined,c("UST10Y","FEDTARMDLR"))
+df_joined <- df_joined[!is.na(df_joined)[,2],]
+df_joined <- df_joined %>% mutate(LiquidityProxy = df_joined$AHIGHISS1Y - df_joined$AAVG1Y)
 
-model <- lm(variables$UST10Y ~ variables$FEDTARMDLR)
+variables <- simpRet(df_joined,c("SCNDMKT1Y","LiquidityProxy"))
+#The problem is that LiquidityProxy can be used as is while SCNDMKT1Y is transformed to simple return to ensure stationarity
+df_joined <- df_joined %>% mutate(SCNDMKT1Y = c(0,variables$SCNDMKT1Y))
+model <- lm(df_joined$SCNDMKT1Y ~ df_joined$LiquidityProxy)
