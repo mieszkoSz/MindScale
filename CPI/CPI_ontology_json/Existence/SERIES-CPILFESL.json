@@ -1,0 +1,22 @@
+{
+  "entity_id": "SERIES-CPILFESL",
+  "entity_name": "CPILFESL",
+  "entity_type": "MACROECONOMIC_SERIES",
+  "parent_class": "CPI index",
+  "definition": "Seasonally adjusted Consumer Price Index for All Urban Consumers, all items less food and energy.",
+  "alternative_names": [
+    "Core CPI"
+  ],
+  "external_identifiers": [
+    "CPILFESL",
+    "CPI"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "CPI"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "source-defined"
+}

@@ -1,0 +1,39 @@
+{
+  "mechanism_id": "PATH005",
+  "cause_entity_id": "SERIES-CPILFESL",
+  "effect_entity_id": "",
+  "mechanism_description": "Inflation repricing → nominal Treasury yields ↑ → discount rates and borrowing costs ↑",
+  "direction": "conditional",
+  "mediators": [
+    "nominal Treasury yields ↑"
+  ],
+  "moderators": [
+    "Policy and inflation expectations"
+  ],
+  "necessary_conditions": [
+    "Policy and inflation expectations"
+  ],
+  "sufficient_conditions": [],
+  "applicability_conditions": [
+    "Policy and inflation expectations"
+  ],
+  "invalidation_conditions": [],
+  "potential_confounders": [],
+  "lag_min": null,
+  "lag_max": null,
+  "lag_unit": "",
+  "applicable_regimes": [],
+  "geographic_scope": "United States",
+  "effect_estimate": null,
+  "effect_unit": "",
+  "confidence_interval_lower": null,
+  "confidence_interval_upper": null,
+  "identification_method": "",
+  "sample_period": "",
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "alternative_explanations": [],
+  "valid_from": null,
+  "valid_to": null,
+  "verification_status": "source-transmission-path"
+}

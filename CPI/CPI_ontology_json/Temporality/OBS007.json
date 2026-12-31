@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "OBS007",
+  "cause": "Historical CPI observation",
+  "effect": "Latest observation in the supplied data.",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
+}

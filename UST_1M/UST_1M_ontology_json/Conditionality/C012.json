@@ -1,0 +1,14 @@
+{
+  "condition_id": "C012",
+  "condition_name": "Liquidity is deteriorating",
+  "variable_entity_id": "SERIES-UST1M",
+  "operator": "DECREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "market or macro condition",
+  "economic_regime_id": "",
+  "definition": "| C012 | Liquidity is deteriorating | DECREASING | Yield volatility and dislocations may rise. |",
+  "evidence_ids": []
+}

@@ -1,0 +1,19 @@
+{
+  "entity_id": "ent_dollar_liquidity",
+  "entity_name": "Dollar funding liquidity",
+  "entity_type": "FUNDING_CONDITION",
+  "parent_class": "UST_1M ontology",
+  "definition": "Availability and cost of dollar funding.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_dollar_liquidity"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST_1M"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

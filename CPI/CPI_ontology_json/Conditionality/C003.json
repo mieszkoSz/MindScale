@@ -1,0 +1,14 @@
+{
+  "condition_id": "C003",
+  "condition_name": "Inflation persistence is elevated",
+  "variable_entity_id": "SERIES-CPILFESL",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "macro condition",
+  "economic_regime_id": "",
+  "definition": "| C003 | Inflation persistence is elevated | EXISTS | Near-term shocks may affect medium-term CPI. |",
+  "evidence_ids": []
+}

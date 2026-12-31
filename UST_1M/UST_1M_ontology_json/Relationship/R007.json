@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R007",
+  "subject": "ent_reverse_repo",
+  "predicate": "INFLUENCES",
+  "object": "ent_ust1m_series",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

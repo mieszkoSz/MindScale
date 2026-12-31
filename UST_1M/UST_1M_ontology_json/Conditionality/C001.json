@@ -1,0 +1,14 @@
+{
+  "condition_id": "C001",
+  "condition_name": "UST_1M is increasing",
+  "variable_entity_id": "SERIES-UST1M",
+  "operator": "INCREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "market or macro condition",
+  "economic_regime_id": "",
+  "definition": "| C001 | UST_1M is increasing | INCREASING | Market expects tightening or near-term policy repricing. |",
+  "evidence_ids": []
+}

@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_headline_cpi",
+  "entity_name": "Headline CPI",
+  "entity_type": "ECONOMIC_INDICATOR",
+  "parent_class": "CPI ontology",
+  "definition": "CPI including food and energy.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_headline_cpi"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "CPI",
+    "CPILFESL"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

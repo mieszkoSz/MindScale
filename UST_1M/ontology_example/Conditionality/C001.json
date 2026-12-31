@@ -1,0 +1,14 @@
+{
+  "condition_id": "",
+  "condition_name": "",
+  "variable_entity_id": "",
+  "operator": "",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "",
+  "economic_regime_id": "",
+  "definition": "",
+  "evidence_ids": []
+}

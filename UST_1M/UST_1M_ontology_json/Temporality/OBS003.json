@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "OBS003",
+  "cause": "Historical UST_1M observation",
+  "effect": "Policy and inflation repricing.",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
+}

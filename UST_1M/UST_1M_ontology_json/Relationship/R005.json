@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R005",
+  "subject": "ent_fed_funds_futures",
+  "predicate": "PREDICTS",
+  "object": "ent_ust1m_series",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

@@ -1,0 +1,14 @@
+{
+  "condition_id": "C002",
+  "condition_name": "Core CPI is decreasing",
+  "variable_entity_id": "SERIES-CPILFESL",
+  "operator": "DECREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "macro condition",
+  "economic_regime_id": "",
+  "definition": "| C002 | Core CPI is decreasing | DECREASING | Disinflation may ease policy and real-income pressure. |",
+  "evidence_ids": []
+}

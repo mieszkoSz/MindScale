@@ -1,0 +1,23 @@
+{
+  "scenario_id": "SC007",
+  "series_id": "UST_1M",
+  "scenario_name": "Stable policy and low volatility",
+  "originating_shock": "Stable policy and low volatility",
+  "shock_magnitude": null,
+  "shock_unit": "",
+  "condition_ids": [],
+  "causal_path_ids": [],
+  "forecast_origin": null,
+  "forecast_horizon": "",
+  "expected_outcome": "UST_1M follows overnight policy expectations",
+  "expected_value": null,
+  "estimated_probability": null,
+  "lower_bound": null,
+  "upper_bound": null,
+  "probability_method": "Conditional scenario; probability unspecified",
+  "assumptions": [],
+  "alternative_outcomes": [],
+  "invalidation_conditions": [],
+  "evidence_ids": [],
+  "model_id": null
+}

@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R007",
+  "subject": "ent_inflation_expectations",
+  "predicate": "INFLUENCES",
+  "object": "ent_treasury_nominal",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

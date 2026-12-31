@@ -1,0 +1,14 @@
+{
+  "condition_id": "C005",
+  "condition_name": "Labor market is tight",
+  "variable_entity_id": "SERIES-CPILFESL",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "macro condition",
+  "economic_regime_id": "",
+  "definition": "| C005 | Labor market is tight | EXISTS | Wage-pressure channel is more relevant. |",
+  "evidence_ids": []
+}

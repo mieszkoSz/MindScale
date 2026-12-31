@@ -1,0 +1,19 @@
+{
+  "entity_id": "ent_ois",
+  "entity_name": "Overnight index swaps",
+  "entity_type": "DERIVATIVE_MARKET",
+  "parent_class": "UST_1M ontology",
+  "definition": "Instruments tracking overnight policy-rate expectations.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_ois"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST_1M"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

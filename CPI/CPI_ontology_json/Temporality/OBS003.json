@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "OBS003",
+  "cause": "Historical CPI observation",
+  "effect": "Core CPI continued rising on a year-over-year basis.",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
+}

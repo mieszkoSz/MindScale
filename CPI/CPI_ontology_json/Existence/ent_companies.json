@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_companies",
+  "entity_name": "U.S. companies",
+  "entity_type": "ECONOMIC_AGENT",
+  "parent_class": "CPI ontology",
+  "definition": "Firms facing wage, input, pricing and demand pressures.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_companies"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "CPI",
+    "CPILFESL"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

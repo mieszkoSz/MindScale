@@ -1,0 +1,14 @@
+{
+  "condition_id": "C007",
+  "condition_name": "Monetary policy is tightening",
+  "variable_entity_id": "SERIES-CPILFESL",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "macro condition",
+  "economic_regime_id": "",
+  "definition": "| C007 | Monetary policy is tightening | EXISTS | Downward demand pressure may increase. |",
+  "evidence_ids": []
+}

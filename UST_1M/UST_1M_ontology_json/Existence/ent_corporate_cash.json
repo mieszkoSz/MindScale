@@ -1,0 +1,19 @@
+{
+  "entity_id": "ent_corporate_cash",
+  "entity_name": "Corporate cash balances",
+  "entity_type": "FINANCIAL_VARIABLE",
+  "parent_class": "UST_1M ontology",
+  "definition": "Demand for short-duration Treasury substitutes.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_corporate_cash"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST_1M"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

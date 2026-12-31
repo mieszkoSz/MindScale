@@ -1,0 +1,15 @@
+{
+  "evidence_id": "ev_fed_repo",
+  "document_id": "ev_fed_repo",
+  "source_location": "UST_1M Macro Ontology",
+  "claim": "Short-rate dislocations and liquidity",
+  "claim_type": "source_register",
+  "relevant_entity_ids": [],
+  "relevant_mechanism_ids": [],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [
+    "Regime-specific"
+  ],
+  "verification_status": "source-listed"
+}

@@ -1,0 +1,14 @@
+{
+  "condition_id": "C010",
+  "condition_name": "Safe-haven demand dominates",
+  "variable_entity_id": "SERIES-UST1M",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "market or macro condition",
+  "economic_regime_id": "",
+  "definition": "| C010 | Safe-haven demand dominates | EXISTS | Treasury bill yields may fall despite growth concerns. |",
+  "evidence_ids": []
+}

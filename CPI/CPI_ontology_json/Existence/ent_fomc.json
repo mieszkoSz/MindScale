@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_fomc",
+  "entity_name": "Federal Open Market Committee",
+  "entity_type": "POLICY_BODY",
+  "parent_class": "CPI ontology",
+  "definition": "Determines the federal funds target range and policy guidance.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_fomc"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "CPI",
+    "CPILFESL"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

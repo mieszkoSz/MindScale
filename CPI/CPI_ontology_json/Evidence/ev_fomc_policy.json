@@ -1,0 +1,15 @@
+{
+  "evidence_id": "ev_fomc_policy",
+  "document_id": "ev_fomc_policy",
+  "source_location": "CPI Macro Ontology",
+  "claim": "Policy goals and inflation framework",
+  "claim_type": "source_register",
+  "relevant_entity_ids": [],
+  "relevant_mechanism_ids": [],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [
+    "Policy communication not an identified estimate"
+  ],
+  "verification_status": "source-listed"
+}

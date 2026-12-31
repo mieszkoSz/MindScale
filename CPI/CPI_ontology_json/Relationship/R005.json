@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R005",
+  "subject": "ent_federal_funds",
+  "predicate": "INFLUENCES",
+  "object": "ent_core_inflation",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_rents",
+  "entity_name": "Shelter and rent prices",
+  "entity_type": "INFLATION_COMPONENT",
+  "parent_class": "CPI ontology",
+  "definition": "Housing-related CPI categories and an important persistent inflation component.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_rents"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "CPI",
+    "CPILFESL"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

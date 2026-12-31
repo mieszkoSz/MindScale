@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "OBS001",
+  "cause": "Historical UST_1M observation",
+  "effect": "Near-zero short-rate environment.",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
+}

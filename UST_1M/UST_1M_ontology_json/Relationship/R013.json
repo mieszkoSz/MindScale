@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R013",
+  "subject": "ent_treasury_sweep",
+  "predicate": "INFLUENCES",
+  "object": "ent_tbill_market",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

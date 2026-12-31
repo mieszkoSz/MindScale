@@ -1,0 +1,14 @@
+{
+  "condition_id": "C003",
+  "condition_name": "Policy surprise is hawkish",
+  "variable_entity_id": "SERIES-UST1M",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "market or macro condition",
+  "economic_regime_id": "",
+  "definition": "| C003 | Policy surprise is hawkish | EXISTS | Short yields may rise. |",
+  "evidence_ids": []
+}

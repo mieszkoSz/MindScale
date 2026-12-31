@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_goods_inflation",
+  "entity_name": "Goods inflation",
+  "entity_type": "INFLATION_COMPONENT",
+  "parent_class": "CPI ontology",
+  "definition": "Core goods price growth influenced by supply chains and demand.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_goods_inflation"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "CPI",
+    "CPILFESL"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

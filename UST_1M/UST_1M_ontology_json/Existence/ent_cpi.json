@@ -1,0 +1,19 @@
+{
+  "entity_id": "ent_cpi",
+  "entity_name": "Consumer price inflation",
+  "entity_type": "ECONOMIC_INDICATOR",
+  "parent_class": "UST_1M ontology",
+  "definition": "Inflation indicator relevant to policy.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_cpi"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST_1M"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

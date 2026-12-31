@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_nominal_wages",
+  "entity_name": "Nominal wages",
+  "entity_type": "ECONOMIC_VARIABLE",
+  "parent_class": "CPI ontology",
+  "definition": "Growth in money wages that may reflect labor-market tightness and pass-through.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_nominal_wages"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "CPI",
+    "CPILFESL"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

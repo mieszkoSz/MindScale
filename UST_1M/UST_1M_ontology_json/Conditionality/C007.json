@@ -1,0 +1,14 @@
+{
+  "condition_id": "C007",
+  "condition_name": "Repo funding stress exists",
+  "variable_entity_id": "SERIES-UST1M",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "market or macro condition",
+  "economic_regime_id": "",
+  "definition": "| C007 | Repo funding stress exists | EXISTS | Spreads and short yields may dislocate. |",
+  "evidence_ids": []
+}

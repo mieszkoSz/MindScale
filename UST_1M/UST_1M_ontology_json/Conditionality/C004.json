@@ -1,0 +1,14 @@
+{
+  "condition_id": "C004",
+  "condition_name": "Policy surprise is dovish",
+  "variable_entity_id": "SERIES-UST1M",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "market or macro condition",
+  "economic_regime_id": "",
+  "definition": "| C004 | Policy surprise is dovish | EXISTS | Short yields may fall. |",
+  "evidence_ids": []
+}

@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R014",
+  "subject": "ent_core_inflation",
+  "predicate": "INFLUENCES",
+  "object": "ent_equities",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

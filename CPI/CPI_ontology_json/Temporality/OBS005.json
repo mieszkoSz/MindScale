@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "OBS005",
+  "cause": "Historical CPI observation",
+  "effect": "Year-over-year growth moderated.",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
+}

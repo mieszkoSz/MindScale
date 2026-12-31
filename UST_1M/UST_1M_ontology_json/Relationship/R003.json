@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R003",
+  "subject": "ent_fomc",
+  "predicate": "INFLUENCES",
+  "object": "ent_effr",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

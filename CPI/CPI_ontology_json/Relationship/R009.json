@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R009",
+  "subject": "ent_core_inflation",
+  "predicate": "INFLUENCES",
+  "object": "ent_mortgage_rates",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_usd",
+  "entity_name": "U.S. dollar",
+  "entity_type": "CURRENCY",
+  "parent_class": "CPI ontology",
+  "definition": "Exchange value that can alter import prices and inflation.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_usd"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "CPI",
+    "CPILFESL"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

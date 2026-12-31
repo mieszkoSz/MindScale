@@ -1,0 +1,14 @@
+{
+  "condition_id": "C013",
+  "condition_name": "Firms have pricing power",
+  "variable_entity_id": "SERIES-CPILFESL",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "macro condition",
+  "economic_regime_id": "",
+  "definition": "| C013 | Firms have pricing power | EXISTS | Cost increases may pass through into CPI. |",
+  "evidence_ids": []
+}

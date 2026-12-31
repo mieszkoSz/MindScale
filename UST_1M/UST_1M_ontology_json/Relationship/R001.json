@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R001",
+  "subject": "ent_ust1m_series",
+  "predicate": "MEASURES",
+  "object": "ent_ust1m_concept",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

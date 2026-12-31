@@ -1,0 +1,14 @@
+{
+  "condition_id": "C009",
+  "condition_name": "Reverse repo usage is elevated",
+  "variable_entity_id": "SERIES-UST1M",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "market or macro condition",
+  "economic_regime_id": "",
+  "definition": "| C009 | Reverse repo usage is elevated | EXISTS | Money-market demand and policy-facility effects may matter. |",
+  "evidence_ids": []
+}

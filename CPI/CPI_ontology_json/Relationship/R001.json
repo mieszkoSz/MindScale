@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R001",
+  "subject": "ent_cpi_series",
+  "predicate": "MEASURES",
+  "object": "ent_core_inflation",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
+}

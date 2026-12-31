@@ -1,0 +1,14 @@
+{
+  "condition_id": "C008",
+  "condition_name": "Nominal wages lag CPI",
+  "variable_entity_id": "SERIES-CPILFESL",
+  "operator": "LESS_THAN",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "macro condition",
+  "economic_regime_id": "",
+  "definition": "| C008 | Nominal wages lag CPI | LESS_THAN | Real-income pressure increases. |",
+  "evidence_ids": []
+}

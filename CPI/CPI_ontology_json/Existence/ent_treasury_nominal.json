@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_treasury_nominal",
+  "entity_name": "Nominal Treasury yields",
+  "entity_type": "INTEREST_RATES",
+  "parent_class": "CPI ontology",
+  "definition": "Market rates influenced by inflation expectations and policy repricing.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_treasury_nominal"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "CPI",
+    "CPILFESL"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

@@ -1,0 +1,14 @@
+{
+  "condition_id": "C002",
+  "condition_name": "UST_1M is decreasing",
+  "variable_entity_id": "SERIES-UST1M",
+  "operator": "DECREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "market or macro condition",
+  "economic_regime_id": "",
+  "definition": "| C002 | UST_1M is decreasing | DECREASING | Market expects easing or lower short rates. |",
+  "evidence_ids": []
+}

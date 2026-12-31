@@ -1,0 +1,14 @@
+{
+  "condition_id": "C012",
+  "condition_name": "Productivity growth is strong",
+  "variable_entity_id": "SERIES-CPILFESL",
+  "operator": "INCREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "macro condition",
+  "economic_regime_id": "",
+  "definition": "| C012 | Productivity growth is strong | INCREASING | Unit labor costs and inflation pressure may decline. |",
+  "evidence_ids": []
+}

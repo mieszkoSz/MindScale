@@ -1,0 +1,23 @@
+{
+  "decision_id": "TASK002",
+  "series_id": "CPI",
+  "investment_hypothesis": "How do rents and labor costs affect core inflation?",
+  "affected_asset_ids": [],
+  "required_condition_ids": [],
+  "supporting_mechanism_ids": [],
+  "supporting_scenario_ids": [],
+  "expected_fundamental_impact": "Improves interpretation of inflation persistence.",
+  "market_expectations": "",
+  "valuation_considerations": "",
+  "potential_action": "Time-series and event-study analysis",
+  "investment_horizon": "High",
+  "key_risks": [
+    "[\"CPI data\",\"official CPI releases\",\"component-level CPI\"]"
+  ],
+  "portfolio_constraints": [],
+  "invalidation_conditions": [],
+  "supporting_evidence_ids": [],
+  "contradicting_evidence_ids": [],
+  "decision_time": null,
+  "status": "pending"
+}

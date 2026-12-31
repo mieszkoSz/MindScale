@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R015",
+  "subject": "ent_ust1m_series",
+  "predicate": "INFLUENCES",
+  "object": "ent_money_market_funds",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

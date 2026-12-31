@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_cpi_series",
+  "entity_name": "CPILFESL",
+  "entity_type": "MACROECONOMIC_SERIES",
+  "parent_class": "CPI ontology",
+  "definition": "Seasonally adjusted core CPI index for U.S. urban consumers, excluding food and energy.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_cpi_series"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "CPI",
+    "CPILFESL"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

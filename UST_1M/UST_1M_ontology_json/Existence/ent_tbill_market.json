@@ -1,0 +1,19 @@
+{
+  "entity_id": "ent_tbill_market",
+  "entity_name": "Treasury bill market",
+  "entity_type": "MARKET",
+  "parent_class": "UST_1M ontology",
+  "definition": "Market for short-term Treasury issuance and secondary trading.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_tbill_market"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST_1M"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

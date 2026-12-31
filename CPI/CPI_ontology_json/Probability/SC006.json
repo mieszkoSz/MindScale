@@ -1,0 +1,23 @@
+{
+  "scenario_id": "SC006",
+  "series_id": "CPI",
+  "scenario_name": "Large supply shock",
+  "originating_shock": "Large supply shock",
+  "shock_magnitude": null,
+  "shock_unit": "",
+  "condition_ids": [],
+  "causal_path_ids": [],
+  "forecast_origin": null,
+  "forecast_horizon": "",
+  "expected_outcome": "CPI outcome depends on persistence and policy",
+  "expected_value": null,
+  "estimated_probability": null,
+  "lower_bound": null,
+  "upper_bound": null,
+  "probability_method": "Conditional scenario; probability unspecified",
+  "assumptions": [],
+  "alternative_outcomes": [],
+  "invalidation_conditions": [],
+  "evidence_ids": [],
+  "model_id": null
+}

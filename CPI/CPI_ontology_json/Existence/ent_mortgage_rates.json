@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_mortgage_rates",
+  "entity_name": "Mortgage rates",
+  "entity_type": "INTEREST_RATE",
+  "parent_class": "CPI ontology",
+  "definition": "Household borrowing rates influenced by Treasury yields and credit conditions.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_mortgage_rates"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "CPI",
+    "CPILFESL"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

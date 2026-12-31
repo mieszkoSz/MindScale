@@ -1,0 +1,14 @@
+{
+  "condition_id": "C015",
+  "condition_name": "Term premium is elevated",
+  "variable_entity_id": "SERIES-UST1M",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "market or macro condition",
+  "economic_regime_id": "",
+  "definition": "| C015 | Term premium is elevated | EXISTS | Short-end movements may include risk compensation. |",
+  "evidence_ids": []
+}

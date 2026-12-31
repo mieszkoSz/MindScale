@@ -1,0 +1,19 @@
+{
+  "entity_id": "ent_ust1m_concept",
+  "entity_name": "1-month nominal Treasury yield",
+  "entity_type": "FINANCIAL_CONCEPT",
+  "parent_class": "UST_1M ontology",
+  "definition": "Nominal yield at the one-month point of the U.S. Treasury curve.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_ust1m_concept"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST_1M"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

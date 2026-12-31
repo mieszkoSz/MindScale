@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "OBS006",
+  "cause": "Historical CPI observation",
+  "effect": "Mid-2026 annualized comparison.",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
+}

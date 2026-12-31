@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R004",
+  "subject": "ent_effr",
+  "predicate": "INFLUENCES",
+  "object": "ent_ust1m_series",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

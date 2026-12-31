@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R012",
+  "subject": "ent_usd",
+  "predicate": "MODERATES",
+  "object": "ent_import_prices",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

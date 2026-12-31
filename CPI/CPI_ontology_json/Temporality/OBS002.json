@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "OBS002",
+  "cause": "Historical CPI observation",
+  "effect": "Estimated 12-month increase from December 2021.",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
+}

@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R002",
+  "subject": "ent_cpi_series",
+  "predicate": "MEASURED_BY",
+  "object": "ent_bls",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_equities",
+  "entity_name": "U.S. equities",
+  "entity_type": "ASSET_CLASS",
+  "parent_class": "CPI ontology",
+  "definition": "Risk assets sensitive to earnings and discount rates.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_equities"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "CPI",
+    "CPILFESL"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

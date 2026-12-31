@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "OBS003A",
+  "cause": "Historical UST_1M observation",
+  "effect": "Restrictive-policy environment.",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
+}

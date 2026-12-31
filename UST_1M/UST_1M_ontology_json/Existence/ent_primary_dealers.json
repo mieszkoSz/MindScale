@@ -1,0 +1,19 @@
+{
+  "entity_id": "ent_primary_dealers",
+  "entity_name": "Primary dealers",
+  "entity_type": "MARKET_INTERMEDIARY",
+  "parent_class": "UST_1M ontology",
+  "definition": "Market intermediaries for Treasury securities and auctions.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_primary_dealers"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST_1M"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

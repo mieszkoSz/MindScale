@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_cpi_index",
+  "entity_name": "Consumer Price Index",
+  "entity_type": "PRICE_INDEX",
+  "parent_class": "CPI ontology",
+  "definition": "Weighted index of urban consumer purchase prices.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_cpi_index"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "CPI",
+    "CPILFESL"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

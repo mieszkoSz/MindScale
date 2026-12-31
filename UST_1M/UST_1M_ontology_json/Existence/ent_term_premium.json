@@ -1,0 +1,19 @@
+{
+  "entity_id": "ent_term_premium",
+  "entity_name": "Short-term term premium",
+  "entity_type": "RISK_PREMIUM",
+  "parent_class": "UST_1M ontology",
+  "definition": "Compensation for near-term Treasury uncertainty.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_term_premium"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST_1M"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

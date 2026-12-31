@@ -1,0 +1,20 @@
+{
+  "entity_id": "ent_breakeven",
+  "entity_name": "Breakeven inflation",
+  "entity_type": "MARKET_DERIVED_SPREAD",
+  "parent_class": "CPI ontology",
+  "definition": "Nominal yields less real yields; contains liquidity and inflation-risk effects.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_breakeven"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "CPI",
+    "CPILFESL"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

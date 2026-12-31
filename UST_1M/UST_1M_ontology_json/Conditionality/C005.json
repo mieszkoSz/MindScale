@@ -1,0 +1,14 @@
+{
+  "condition_id": "C005",
+  "condition_name": "Inflation is above target",
+  "variable_entity_id": "SERIES-UST1M",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "market or macro condition",
+  "economic_regime_id": "",
+  "definition": "| C005 | Inflation is above target | EXISTS | Policy pressure may keep short yields elevated. |",
+  "evidence_ids": []
+}

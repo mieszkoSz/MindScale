@@ -1,0 +1,14 @@
+{
+  "condition_id": "C008",
+  "condition_name": "Treasury bill supply is rising",
+  "variable_entity_id": "SERIES-UST1M",
+  "operator": "INCREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "market or macro condition",
+  "economic_regime_id": "",
+  "definition": "| C008 | Treasury bill supply is rising | INCREASING | Market absorption can affect clearing yields. |",
+  "evidence_ids": []
+}

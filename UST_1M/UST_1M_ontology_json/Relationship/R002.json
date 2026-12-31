@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R002",
+  "subject": "ent_ust1m_series",
+  "predicate": "PUBLISHED_BY",
+  "object": "ent_treasury",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

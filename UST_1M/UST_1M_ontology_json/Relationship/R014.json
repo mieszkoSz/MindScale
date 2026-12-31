@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R014",
+  "subject": "ent_ust1m_series",
+  "predicate": "LEADS",
+  "object": "ent_corporate_cash",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

@@ -1,0 +1,14 @@
+{
+  "condition_id": "C001",
+  "condition_name": "Core CPI is increasing",
+  "variable_entity_id": "SERIES-CPILFESL",
+  "operator": "INCREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "macro condition",
+  "economic_regime_id": "",
+  "definition": "| C001 | Core CPI is increasing | INCREASING | Rising inflation may trigger policy and market repricing. |",
+  "evidence_ids": []
+}

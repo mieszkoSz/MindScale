@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R003",
+  "subject": "ent_cpi_series",
+  "predicate": "DERIVED_FROM",
+  "object": "ent_services_inflation",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "verified"
+}

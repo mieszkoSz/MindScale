@@ -1,0 +1,14 @@
+{
+  "condition_id": "C013",
+  "condition_name": "Corporate cash demand rises",
+  "variable_entity_id": "SERIES-UST1M",
+  "operator": "INCREASING",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "market or macro condition",
+  "economic_regime_id": "",
+  "definition": "| C013 | Corporate cash demand rises | INCREASING | Short-Treasury demand may increase. |",
+  "evidence_ids": []
+}

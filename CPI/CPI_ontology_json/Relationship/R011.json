@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R011",
+  "subject": "ent_import_prices",
+  "predicate": "INFLUENCES",
+  "object": "ent_goods_inflation",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

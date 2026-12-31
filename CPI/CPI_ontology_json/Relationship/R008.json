@@ -1,0 +1,12 @@
+{
+  "relationship_id": "R008",
+  "subject": "ent_core_inflation",
+  "predicate": "INFLUENCES",
+  "object": "ent_real_wages",
+  "product": "",
+  "valid_from": null,
+  "valid_to": null,
+  "revenue_exposure": null,
+  "evidence_ids": [],
+  "verification_status": "pending"
+}

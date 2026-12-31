@@ -1,0 +1,14 @@
+{
+  "condition_id": "C006",
+  "condition_name": "Shelter inflation remains elevated",
+  "variable_entity_id": "SERIES-CPILFESL",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "macro condition",
+  "economic_regime_id": "",
+  "definition": "| C006 | Shelter inflation remains elevated | EXISTS | CPI may remain sticky even if goods inflation falls. |",
+  "evidence_ids": []
+}

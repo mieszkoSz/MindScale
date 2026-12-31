@@ -1,0 +1,14 @@
+{
+  "condition_id": "C004",
+  "condition_name": "Inflation expectations are unanchored",
+  "variable_entity_id": "SERIES-CPILFESL",
+  "operator": "EXISTS",
+  "threshold_value": null,
+  "threshold_unit": "",
+  "qualitative_value": "",
+  "evaluation_period": "",
+  "condition_type": "macro condition",
+  "economic_regime_id": "",
+  "definition": "| C004 | Inflation expectations are unanchored | EXISTS | Wage and price-setting behavior may reinforce inflation. |",
+  "evidence_ids": []
+}

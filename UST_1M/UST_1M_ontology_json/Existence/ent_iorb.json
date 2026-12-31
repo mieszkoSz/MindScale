@@ -1,0 +1,19 @@
+{
+  "entity_id": "ent_iorb",
+  "entity_name": "Interest on reserve balances",
+  "entity_type": "MONETARY_POLICY_TOOL",
+  "parent_class": "UST_1M ontology",
+  "definition": "Policy implementation and reserve-market incentive.",
+  "alternative_names": [],
+  "external_identifiers": [
+    "ent_iorb"
+  ],
+  "geographic_scope": "United States",
+  "related_series_ids": [
+    "UST_1M"
+  ],
+  "valid_from": null,
+  "valid_to": null,
+  "evidence_ids": [],
+  "verification_status": "ontology_seed"
+}

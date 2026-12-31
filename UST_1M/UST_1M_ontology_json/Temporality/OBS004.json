@@ -1,0 +1,14 @@
+{
+  "mechanism_id": "OBS004",
+  "cause": "Historical UST_1M observation",
+  "effect": "Policy easing or market repricing.",
+  "direction": "descriptive",
+  "mediators": [],
+  "moderators": [],
+  "lag_months": [],
+  "conditions": [],
+  "potential_confounders": [],
+  "effect_estimate": null,
+  "evidence_ids": [],
+  "status": "observational"
+}

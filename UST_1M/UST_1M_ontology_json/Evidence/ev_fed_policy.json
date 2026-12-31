@@ -1,0 +1,15 @@
+{
+  "evidence_id": "ev_fed_policy",
+  "document_id": "ev_fed_policy",
+  "source_location": "UST_1M Macro Ontology",
+  "claim": "Policy-rate and reserve-market mechanisms",
+  "claim_type": "source_register",
+  "relevant_entity_ids": [],
+  "relevant_mechanism_ids": [],
+  "evidence_direction": "supporting",
+  "research_methodology": "",
+  "limitations": [
+    "Communication is not a causal estimate"
+  ],
+  "verification_status": "source-listed"
+}
