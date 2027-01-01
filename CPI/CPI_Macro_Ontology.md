@@ -120,7 +120,7 @@ The exact YoY values depend on the matching 12-month observations and should be 
 - Invalidation: Supply expansion or weak demand reduces price pressure.
 - Lag: Often delayed and sector-specific.
 - Status: THEORETICAL_MECHANISM.
-
+Proved, Philips curve
 ### M002 — Supply-shock transmission
 
 - Cause: Supply-chain disruption, import-price increase or energy shock.
@@ -129,7 +129,7 @@ The exact YoY values depend on the matching 12-month observations and should be 
 - Moderators: Inventory, substitution, contracts and energy share.
 - Invalidation: One-time shock without wage or demand pass-through.
 - Status: THEORETICAL_MECHANISM.
-
+Proved
 ### M003 — Wage-price interaction
 
 - Cause: Tight labor markets and higher nominal wage growth.
@@ -137,7 +137,7 @@ The exact YoY values depend on the matching 12-month observations and should be 
 - Channel: Wages → unit labor costs → service prices.
 - Potential confounders: Productivity growth and weak demand.
 - Status: THEORETICAL_MECHANISM.
-
+Proved, Philips curve
 ### M004 — Shelter persistence
 
 - Cause: Lease turnover and housing-market changes.
@@ -145,7 +145,7 @@ The exact YoY values depend on the matching 12-month observations and should be 
 - Channel: New and renewal rents → CPI shelter category.
 - Lag: Shelter measurement often responds slowly to market rents.
 - Status: THEORETICAL_MECHANISM.
-
+Econ
 ### M005 — Monetary-policy transmission
 
 - Cause: Policy-rate tightening or easing.
@@ -153,14 +153,14 @@ The exact YoY values depend on the matching 12-month observations and should be 
 - Channel: Policy rate → financial conditions → demand and wages → inflation.
 - Moderators: Expectations, credit supply, long-term yields and fiscal policy.
 - Status: THEORETICAL_MECHANISM.
-
+Quant
 ### M006 — Inflation-expectation pass-through
 
 - Cause: Inflation expectations become less anchored.
 - Effect: Wage and price setting may embed higher inflation.
 - Channel: Expectations → wage bargains and contracts → observed CPI.
 - Status: THEORETICAL_MECHANISM.
-
+Proved, judgement
 ### M007 — Currency pass-through
 
 - Cause: Exchange-rate depreciation.
@@ -168,28 +168,28 @@ The exact YoY values depend on the matching 12-month observations and should be 
 - Channel: USD depreciation → import cost → retail and intermediate prices.
 - Moderators: Hedging, pass-through, trade exposure and local competition.
 - Status: STATISTICAL_ASSOCIATION or THEORETICAL_MECHANISM.
-
+Econ depend on R011, otherwise proved
 ### M008 — Inflation and Treasury yields
 
 - Cause: Persistent inflation repricing or policy uncertainty.
 - Effect: Higher nominal yields and possibly inflation compensation.
 - Channel: Inflation outlook → policy/term-premium repricing.
 - Status: STATISTICAL_ASSOCIATION; no universal causal direction.
-
+Proved, jud
 ### M009 — Real-income effect
 
 - Cause: Core CPI growth above nominal wage growth.
 - Effect: Lower real household purchasing power.
 - Channel: Prices rise faster than nominal incomes → real consumption weakens.
 - Status: ACCOUNTING_IDENTITY plus economic transmission.
-
+Proved, jud
 ### M010 — Profit-margin pass-through
 
 - Cause: Firms increase prices faster than unit costs.
 - Effect: Higher corporate revenue and nominal profit growth but possible demand loss.
 - Channel: Cost pass-through → margins and demand.
 - Status: STATEMENT-LEVEL ASSOCIATION.
-
+Proved, jud
 ## 6. Conditionality
 
 | Condition ID | Condition | Operator | Why it matters |
@@ -241,12 +241,12 @@ Probabilities remain unspecified because no statistical forecast distribution is
 
 | Scenario ID | Shock or condition | Expected CPI channel |
 |---|---|---|
-| SC001 | Services inflation and rents remain persistent | Core CPI declines slowly |
-| SC002 | Goods and supply-chain inflation falls rapidly | Core CPI disinflation accelerates |
-| SC003 | Demand and labor tightness persist | Core CPI remains elevated |
-| SC004 | Recession weakens demand | Core CPI slows as output gaps widen |
-| SC005 | Inflation expectations unanchor | Wage and price-setting feedback can raise CPI |
-| SC006 | Large supply shock | CPI outcome depends on persistence and policy |
+| SC001 | Services inflation and rents remain persistent | Core CPI declines slowly | Proved
+| SC002 | Goods and supply-chain inflation falls rapidly | Core CPI disinflation accelerates | Proved
+| SC003 | Demand and labor tightness persist | Core CPI remains elevated | Proved
+| SC004 | Recession weakens demand | Core CPI slows as output gaps widen | Econ
+| SC005 | Inflation expectations unanchor | Wage and price-setting feedback can raise CPI | Econ
+| SC006 | Large supply shock | CPI outcome depends on persistence and policy | Proved
 
 Forecast models should include ARIMA, VAR, Phillips-curve, factor inflation, term-structure and regime-switching models. Models require a vintage and no future-information leakage.
 
@@ -254,11 +254,11 @@ Forecast models should include ARIMA, VAR, Phillips-curve, factor inflation, ter
 
 | Evidence ID | Source or title | Evidence use | Limitations |
 |---|---|---|---|
-| ev_bls_cpi | BLS CPI release and methodology | Index construction, weights and publication | Revisions and seasonal adjustment |
-| ev_bls_cpi_tables | BLS CPI detailed tables | Component-level shelter, goods and services evidence | Aggregated category definitions |
-| ev_fred_cpilfesl | FRED CPILFESL | Time-series distribution and metadata | FRED is a distributor, not the collecting agency |
-| ev_fomc_policy | FOMC policy statements and SEP | Policy goals and inflation framework | Policy communication not an identified estimate |
-| ev_academic_phillips | Academic Phillips-curve and inflation research | Demand, slack and inflation relationships | Estimates vary by sample and specification |
+| ev_bls_cpi | BLS CPI release and methodology | Index construction, weights and publication | Revisions and seasonal adjustment | P
+| ev_bls_cpi_tables | BLS CPI detailed tables | Component-level shelter, goods and services evidence | Aggregated category definitions |P
+| ev_fred_cpilfesl | FRED CPILFESL | Time-series distribution and metadata | FRED is a distributor, not the collecting agency | P
+| ev_fomc_policy | FOMC policy statements and SEP | Policy goals and inflation framework | Policy communication not an identified estimate | P
+| ev_academic_phillips | Academic Phillips-curve and inflation research | Demand, slack and inflation relationships | Estimates vary by sample and specification | Improve
 
 ## 11. Investment actions
 

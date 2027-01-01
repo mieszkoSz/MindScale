@@ -114,7 +114,7 @@ The following observations summarize the supplied UST_1M data.
 - Cause: FOMC decision or guidance changes expected overnight policy rates.
 - Effect: UST_1M rises or falls quickly.
 - Channel: Policy communication → futures and OIS repricing → Treasury bill and curve yields.
-- Status: EMPIRICALLY IDENTIFIED in high-frequency event studies when properly identified.
+- Status: EMPIRICALLY IDENTIFIED in high-frequency event studies when properly identified. Proved,j
 
 ### M002 — Inflation and policy expectations
 
@@ -122,12 +122,14 @@ The following observations summarize the supplied UST_1M data.
 - Effect: UST_1M may rise if tighter policy is expected.
 - Moderators: Credibility and labor-market strength.
 - Status: STATISTICAL_ASSOCIATION or THEORETICAL_MECHANISM.
+Proved,j
 
 ### M003 — Growth and labor-market surprise
 
 - Cause: Strong or weak growth releases alter policy expectations.
 - Effect: Short yields usually respond to revised policy-path expectations.
 - Status: STATISTICAL_ASSOCIATION.
+Proved,j
 
 ### M004 — Money-market liquidity
 
@@ -135,30 +137,35 @@ The following observations summarize the supplied UST_1M data.
 - Effect: Short Treasury yields and spreads can dislocate.
 - Moderators: Federal Reserve facilities and dealer capacity.
 - Status: THEORETICAL_MECHANISM.
+Econ
 
 ### M005 — Treasury cash-management and bill supply
 
 - Cause: Treasury changes bill issuance or cash-balance policy.
 - Effect: Short-bill supply-demand balance can affect UST_1M.
 - Status: CONTRACTUAL_MECHANISM plus market effect.
+Econ
 
 ### M006 — Reverse repo and reserve-facility operations
 
 - Cause: Policy implementation tools and usage change.
 - Effect: Money-market demand and short yields adjust.
 - Status: CONTRACTUAL_MECHANISM.
+Proved,j
 
 ### M007 — Safe-haven demand
 
 - Cause: Risk-off stress or funding uncertainty.
 - Effect: Treasury bill demand can lower yields, but market dysfunction can also create dislocations.
 - Status: THEORETICAL_MECHANISM.
+Proved,j
 
 ### M008 — Roll-down and maturity structure
 
 - Cause: Time to maturity shortens and the curve changes.
 - Effect: Constant-maturity 1-month yields reflect a rolling short-rate point.
 - Status: MATHEMATICAL_IDENTITY.
+Proved,j
 
 ### M009 — Corporate cash allocation
 
@@ -166,12 +173,15 @@ The following observations summarize the supplied UST_1M data.
 - Effect: Corporate and money-fund cash benchmarks change.
 - Channel: Higher short yield → higher interest income on cash.
 - Status: MARKET TRANSMISSION.
+Proved,j
 
 ### M010 — Currency and global funding
 
 - Cause: Dollar funding stress or foreign demand.
 - Effect: Short Treasury yields may move relative to policy benchmarks.
 - Status: STATISTICAL_ASSOCIATION.
+
+Econ
 
 ## 6. Conditionality
 
@@ -197,13 +207,13 @@ The following observations summarize the supplied UST_1M data.
 
 | Path ID | Ordered transmission | Net direction | Conditions |
 |---|---|---|---|
-| PATH001 | FOMC surprise → policy and OIS repricing → UST_1M | Same direction as surprise | Shock is not already priced |
-| PATH002 | Inflation surprise → policy expectations ↑ → UST_1M ↑ | UST_1M ↑ | Inflation persistence and credibility |
-| PATH003 | Growth weakness → easing expectations → UST_1M ↓ | UST_1M ↓ | Weak labor and demand |
-| PATH004 | Repo stress → funding demand and liquidity effects → short spreads and UST_1M dislocation | Ambiguous | Dealer capacity and facility access |
-| PATH005 | Treasury bill supply ↑ → market absorption → short yield concessions | UST_1M potentially ↑ | Demand elasticity |
-| PATH006 | UST_1M ↑ → money-fund and corporate cash yields ↑ → interest income ↑ | Income ↑ | Cash balances and floating resets |
-| PATH007 | Safe-haven shock → Treasury demand ↑ → UST_1M ↓ | UST_1M ↓ | Safe-haven demand dominates dysfunction |
+| PATH001 | FOMC surprise → policy and OIS repricing → UST_1M | Same direction as surprise | Shock is not already priced | P
+| PATH002 | Inflation surprise → policy expectations ↑ → UST_1M ↑ | UST_1M ↑ | Inflation persistence and credibility | Econ
+| PATH003 | Growth weakness → easing expectations → UST_1M ↓ | UST_1M ↓ | Weak labor and demand | Econ
+| PATH004 | Repo stress → funding demand and liquidity effects → short spreads and UST_1M dislocation | Ambiguous | Dealer capacity and facility access | Econ
+| PATH005 | Treasury bill supply ↑ → market absorption → short yield concessions | UST_1M potentially ↑ | P
+| PATH006 | UST_1M ↑ → money-fund and corporate cash yields ↑ → interest income ↑ | Income ↑ | Cash balances and floating resets | P
+| PATH007 | Safe-haven shock → Treasury demand ↑ → UST_1M ↓ | P
 
 ## 8. Temporality
 
@@ -222,24 +232,24 @@ Probabilities remain unspecified.
 
 | Scenario ID | Shock or condition | Expected UST_1M channel |
 |---|---|---|
-| SC001 | Hawkish policy surprise | UST_1M rises if not priced |
-| SC002 | Dovish easing surprise | UST_1M falls |
-| SC003 | Persistent inflation | Policy repricing can keep UST_1M elevated |
-| SC004 | Recession | Safe-haven demand and easing expectations lower UST_1M |
-| SC005 | Treasury bill supply shock | Short yield may rise under weak absorption |
-| SC006 | Repo or funding stress | Temporary yield dislocation |
-| SC007 | Stable policy and low volatility | UST_1M follows overnight policy expectations |
-| SC008 | Foreign demand shock | Short yields and spreads may react through global funding |
+| SC001 | Hawkish policy surprise | UST_1M rises if not priced | P
+| SC002 | Dovish easing surprise | UST_1M falls | P
+| SC003 | Persistent inflation | Policy repricing can keep UST_1M elevated | P
+| SC004 | Recession | Safe-haven demand and easing expectations lower UST_1M | P
+| SC005 | Treasury bill supply shock | Short yield may rise under weak absorption | Econ
+| SC006 | Repo or funding stress | Temporary yield dislocation | P
+| SC007 | Stable policy and low volatility | UST_1M follows overnight policy expectations | P
+| SC008 | Foreign demand shock | Short yields and spreads may react through global funding | Econ
 
 ## 10. Evidence
 
 | Evidence ID | Source or title | Evidence use | Limitations |
 |---|---|---|---|
-| ev_treasury_curve_method | U.S. Treasury daily Treasury yield curve methodology | 1-month curve construction | Fitted curve, not a security-level transaction yield |
-| ev_treasury_xml | U.S. Treasury XML daily interest-rate feed | Dataset provenance | Not a complete historical revision database |
-| ev_fed_policy | Federal Reserve policy statements and implementation framework | Policy-rate and reserve-market mechanisms | Communication is not a causal estimate |
-| ev_fed_ois | OIS and policy-expectation research | Short-rate repricing evidence | Market pricing and realized policy differ |
-| ev_fed_repo | Federal Reserve repo and funding research | Short-rate dislocations and liquidity | Regime-specific |
+| ev_treasury_curve_method | U.S. Treasury daily Treasury yield curve methodology | 1-month curve construction | Fitted curve, not a security-level transaction yield | Needs improvement
+| ev_treasury_xml | U.S. Treasury XML daily interest-rate feed | Dataset provenance | Not a complete historical revision database | P
+| ev_fed_policy | Federal Reserve policy statements and implementation framework | Policy-rate and reserve-market mechanisms | Communication is not a causal estimate | P
+| ev_fed_ois | OIS and policy-expectation research | Short-rate repricing evidence | Market pricing and realized policy differ | P
+| ev_fed_repo | Federal Reserve repo and funding research | Short-rate dislocations and liquidity | Regime-specific | P
 
 ## 11. Investment actions
 
